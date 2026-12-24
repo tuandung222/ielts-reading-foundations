@@ -1,0 +1,32 @@
+# Kiến trúc, đô thị và giao thông
+> Từ mô tả công trình, thành phố và cách di chuyển.
+urban | adj | thuộc đô thị | Foxes have learned to live in *urban* areas. | of the city, city
+suburb | n | vùng ngoại ô | Many families moved to the *suburbs*. | outer area of a city
+infrastructure | n | cơ sở hạ tầng | The country needs better *infrastructure*. | roads, railways, power and water systems
+architect | n | kiến trúc sư | The *architect* wanted the building to look light. | building designer
+structure | n | công trình; cấu trúc | The dome is the largest *structure* of its kind. | building; arrangement
+foundation | n | nền móng; nền tảng; quỹ | The *foundations* are twenty metres deep. | base, basis
+column | n | cột | The roof is supported by stone *columns*. | pillar, tall support
+support | v, n | chống đỡ; ủng hộ | Six walls *support* the roof. | hold up; help, back
+interior | n, adj | bên trong | The *interior* of the church is very dark. | inside
+exterior | n, adj | bên ngoài | The *exterior* is covered with white stone. | outside
+spacious | adj | rộng rãi | The new flats are light and *spacious*. | large, roomy
+housing | n | nhà ở (nói chung) | The city could not build enough *housing*. | homes, places to live
+residential | adj | thuộc khu dân cư | The factory is close to a *residential* area. | where people live
+resident | n | cư dân | *Residents* complained about the noise. | person who lives there, inhabitant
+construction | n | sự xây dựng | The *construction* of the tower took five years. | building
+demolish | v | phá dỡ | The old station was *demolished* in 1962. | knock down, pull down, destroy
+renovate | v | cải tạo, tân trang | They *renovated* the house room by room. | repair, modernise, restore
+facility | n | cơ sở vật chất, tiện nghi | The village has no sports *facilities*. | building or service, amenity
+congestion | n | tắc nghẽn | The new line has reduced traffic *congestion*. | overcrowding, traffic jams
+commute | v, n | đi làm hằng ngày | Many people *commute* two hours a day. | travel to work
+vehicle | n | xe cộ, phương tiện | No *vehicles* are allowed in the old town. | car, bus, truck
+transport | n, v | giao thông; vận chuyển | Public *transport* is cheap and clean. | travel system; carry, move
+route | n | tuyến đường | The *route* passes through three countries. | way, road, path
+pedestrian | n, adj | người đi bộ | The street is safer for *pedestrians*. | person on foot, walker
+passenger | n | hành khách | The ship carried 2,000 *passengers*. | traveller
+canal | n | kênh đào | Goods were moved along the *canal*. | man-made waterway
+tunnel | n | đường hầm | The *tunnel* runs under the mountain. | underground passage
+accessible | adj | dễ tiếp cận | The island is *accessible* only by boat. | easy to reach, available
+accommodate | v | chứa được; đáp ứng | The hall can *accommodate* 900 people. | hold, have room for
+convenient | adj | thuận tiện | Trams are fast and *convenient*. | easy to use, handy

@@ -1,0 +1,131 @@
+site_name: IELTS Reading Foundations
+site_description: Giáo trình tiếng Việt về IELTS Academic Reading, lấy từ vựng làm trọng tâm, có thẻ ôn từ, 11 dạng câu hỏi, 6 bài đọc tăng dần và 2 đề đủ 40 câu.
+site_url: https://tuandung222.github.io/ielts-reading-foundations/
+repo_url: https://github.com/tuandung222/ielts-reading-foundations
+repo_name: ielts-reading-foundations
+
+theme:
+  name: material
+  language: vi
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - toc.follow
+    - search.suggest
+    - search.highlight
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Chế độ tối
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Chế độ sáng
+  icon:
+    repo: fontawesome/brands/github
+
+validation:
+  links:
+    anchors: warn
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - nl2br
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+
+extra_javascript:
+  - javascripts/app.js
+extra_css:
+  - stylesheets/extra.css
+
+nav:
+  - Trang chủ:
+      - index.md
+      - Lộ trình: lo-trinh.md
+      - Nguồn và giới hạn: nguon.md
+  - Đề thi:
+      - Cấu trúc đề: de-thi/01-cau-truc.md
+      - Số câu đúng và band: de-thi/02-diem.md
+      - Kiểm tra đầu vào: de-thi/03-dau-vao.md
+  - Từ vựng:
+      - tu-vung/index.md
+      - Ôn từ mỗi ngày: tu-vung/on-moi-ngay.md
+      - Từ đã lưu: tu-vung/cua-toi.md
+      - Kỹ năng với từ:
+          - Nhận ra ý được viết lại: tu-vung/dien-dat-lai.md
+          - Đoán từ qua cấu tạo: tu-vung/cau-tao-tu.md
+          - Đoán nghĩa từ lạ: tu-vung/doan-nghia.md
+          - Từ quen mà nghĩa lạ: tu-vung/nhieu-nghia.md
+      - Nhóm nền:
+          - 01. Nối ý: tu-vung/01-noi-y.md
+          - 02. Số lượng, mức độ: tu-vung/02-muc-do.md
+          - 03. Nêu ý kiến: tu-vung/03-lap-luan.md
+          - 04. Thay đổi, nhân quả: tu-vung/04-thay-doi.md
+          - 05. Nghiên cứu: tu-vung/05-nghien-cuu.md
+          - 06. Danh từ khái quát: tu-vung/06-danh-tu-khung.md
+          - 07. Tính từ đánh giá: tu-vung/07-tinh-tu.md
+          - 08. Động từ học thuật: tu-vung/08-dong-tu.md
+          - 24. Cụm động từ: tu-vung/24-cum-tu.md
+          - 25. Từ phổ quát 1: tu-vung/25-pho-quat-1.md
+          - 26. Từ phổ quát 2: tu-vung/26-pho-quat-2.md
+      - Nhóm chủ đề:
+          - 09. Động vật: tu-vung/09-dong-vat.md
+          - 10. Thực vật, nông nghiệp: tu-vung/10-thuc-vat.md
+          - 11. Môi trường: tu-vung/11-moi-truong.md
+          - 12. Trái Đất, đại dương: tu-vung/12-trai-dat.md
+          - 13. Năng lượng, vật liệu: tu-vung/13-nang-luong.md
+          - 14. Công nghệ: tu-vung/14-cong-nghe.md
+          - 15. Lịch sử: tu-vung/15-lich-su.md
+          - 16. Đô thị: tu-vung/16-do-thi.md
+          - 17. Kinh tế: tu-vung/17-kinh-te.md
+          - 18. Tâm lý: tu-vung/18-tam-ly.md
+          - 19. Giáo dục, ngôn ngữ: tu-vung/19-giao-duc.md
+          - 20. Y học: tu-vung/20-y-hoc.md
+          - 21. Xã hội: tu-vung/21-xa-hoi.md
+          - 22. Văn hóa: tu-vung/22-van-hoa.md
+          - 23. Vật lý, không gian: tu-vung/23-khoa-hoc.md
+  - Câu dài: cau-dai.md
+  - Dạng câu hỏi:
+      - dang/index.md
+      - 1. Trắc nghiệm: dang/01-trac-nghiem.md
+      - 2. True, False, Not Given: dang/02-tfng.md
+      - 3. Yes, No, Not Given: dang/03-ynng.md
+      - 4. Tìm đoạn: dang/04-tim-doan.md
+      - 5. Nối tiêu đề: dang/05-noi-tieu-de.md
+      - 6. Nối đặc điểm: dang/06-noi-dac-diem.md
+      - 7. Nối đuôi câu: dang/07-noi-duoi-cau.md
+      - 8. Hoàn thành câu: dang/08-hoan-thanh-cau.md
+      - 9. Tóm tắt, bảng, quy trình: dang/09-tom-tat.md
+      - 10. Dán nhãn sơ đồ: dang/10-so-do.md
+      - 11. Trả lời ngắn: dang/11-tra-loi-ngan.md
+  - Chiến thuật:
+      - Chia 60 phút: chien-thuat/01-thoi-gian.md
+      - Các kiểu bẫy: chien-thuat/02-bay.md
+      - Thi trên máy: chien-thuat/03-thi-tren-may.md
+  - Luyện đọc:
+      - luyen/index.md
+      - Bậc 1. Ong ở thành phố: luyen/bac-1.md
+      - Bậc 2. Kho hạt giống: luyen/bac-2.md
+      - Bậc 3. Bác sĩ rửa tay: luyen/bac-3.md
+      - Bậc 4. Nông trại nhiều tầng: luyen/bac-4.md
+      - Bậc 5. Bụi sa mạc: luyen/bac-5.md
+      - Bậc 6. Hoa tulip: luyen/bac-6.md
+      - Đề 1: luyen/de-1.md
+      - Đề 2: luyen/de-2.md
+      - Nhật ký lỗi: luyen/nhat-ky.md

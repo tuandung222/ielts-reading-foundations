@@ -1,0 +1,32 @@
+# Y học, sức khỏe và cơ thể
+> Từ dùng trong bài về bệnh tật, thuốc và cơ thể người.
+disease | n | bệnh | The *disease* is spread by mosquitoes. | illness, sickness
+infection | n | sự nhiễm trùng | Clean hands prevent *infection*. | disease caused by germs
+infectious | adj | truyền nhiễm | The illness is highly *infectious*. | easily passed on, contagious
+bacteria | n | vi khuẩn | Some *bacteria* help us to digest food. | very small living things, germs
+epidemic | n | dịch bệnh | The *epidemic* killed a third of the town. | outbreak, rapid spread of disease
+symptom | n | triệu chứng | The first *symptom* is a high fever. | sign of illness
+diagnose | v | chẩn đoán | The condition is hard to *diagnose* in children. | identify an illness
+treatment | n | sự điều trị; cách xử lý | The *treatment* lasts six weeks. | medical care, therapy
+treat | v | điều trị; đối xử; xử lý | The plant was used to *treat* headaches. | give medical care to; deal with
+cure | n, v | thuốc chữa khỏi; chữa khỏi | There is still no *cure* for the common cold. | remedy; make healthy again
+medicine | n | thuốc; y học | The *medicine* must be taken with food. | drug, medication
+drug | n | thuốc; ma túy | The *drug* was tested on 200 volunteers. | medicine
+patient | n, adj | bệnh nhân; kiên nhẫn | Each *patient* received the same care. | sick person being treated
+surgery | n | phẫu thuật | The eye can be repaired by *surgery*. | operation
+physician | n | bác sĩ (không phải nhà vật lý) | A Greek *physician* described the illness. | doctor
+injury | n | chấn thương | Running shoes do not always prevent *injury*. | harm, damage, wound
+wound | n | vết thương | Honey was put on the *wound*. | cut, injury
+pain | n | cơn đau | The drug reduces *pain* but not fever. | suffering, ache
+disorder | n | sự rối loạn, chứng bệnh | Sleep *disorders* are more common in cities. | illness, medical problem
+immune | adj | miễn dịch | People who had had cowpox were *immune* to smallpox. | protected against, resistant
+resistant | adj | kháng, chống chịu được | Some insects have become *resistant* to the poison. | not affected by, able to withstand
+nutrition | n | dinh dưỡng | Poor *nutrition* slows a child's growth. | food, diet
+nutrient | n | chất dinh dưỡng | Boiling destroys some of the *nutrients*. | substance needed for growth
+diet | n | chế độ ăn | Fish is a large part of their *diet*. | food usually eaten
+digest | v | tiêu hóa | Cows can *digest* grass, but humans cannot. | break down food
+muscle | n | cơ bắp | The heart is a *muscle*. | body tissue that moves
+nerve | n | dây thần kinh | The *nerve* carries signals to the brain. | fibre that carries messages
+breathe | v | thở | Whales come up to *breathe*. | take in air
+physical | adj | thuộc thể chất, vật lý | *Physical* activity improves sleep. | of the body, bodily
+well-being | n | sự khỏe mạnh, an lạc | Contact with nature improves *well-being*. | health and happiness

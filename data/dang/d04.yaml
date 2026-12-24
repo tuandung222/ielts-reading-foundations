@@ -1,0 +1,42 @@
+title: A short history of coffee
+minutes: 7
+paras:
+  - |
+    The coffee plant grows wild in the forests of Ethiopia. A popular story tells of a goat herder who noticed that his animals became unusually lively after eating the red fruit of a certain bush. The tale was first written down centuries after the events it describes, and few historians take it seriously.
+  - |
+    What is certain is that by the fifteenth century coffee was being prepared as a drink in Yemen, on the other side of the Red Sea. Members of religious groups there drank it in order to stay awake during their night prayers. From Yemen the habit spread to Mecca, Cairo and Istanbul.
+  - |
+    Coffee reached western Europe in the seventeenth century, and special houses were opened for drinking it. In London a customer could sit all day for the price of a single cup, reading newspapers and listening to discussions. Because entry cost only a penny, people called these places "penny universities". Some rulers were less pleased. In 1675 King Charles II of England tried to close the coffee houses, fearing that his enemies were meeting there, but the public reaction was so angry that he changed his mind within days.
+  - |
+    Today coffee is grown in a wide band of countries on both sides of the equator. Most of it is produced on small family farms. The growers receive only a small share of the price that is paid in a city café, and a sudden fall in world prices can leave them unable to cover their costs.
+groups:
+  - type: info
+    note: You may choose any paragraph more than once.
+    options: [A, B, C, D]
+    items:
+      - q: a reference to a political decision that was quickly reversed
+        a: C
+        ev: he changed his mind within days
+        why: "Nhà vua ra lệnh đóng quán rồi đổi ý sau vài ngày. Changed his mind chính là reversed."
+        pp: [[political decision, tried to close the coffee houses], [quickly reversed, changed his mind within days]]
+      - q: a reason for doubting a well-known account
+        a: A
+        ev: The tale was first written down centuries after the events it describes
+        why: "Account ở đây nghĩa là câu chuyện, lời kể. Lý do nghi ngờ là chuyện được chép lại nhiều thế kỷ sau."
+        pp: [[well-known account, popular story], [doubting, few historians take it seriously]]
+      - q: an explanation of how coffee helped people to carry out a duty
+        a: B
+        ev: drank it in order to stay awake during their night prayers
+        why: "Duty là việc cầu nguyện ban đêm. Từ duty không xuất hiện trong bài, phải hiểu nghĩa mới thấy."
+        pp: [[duty, night prayers]]
+      - q: a mention of the financial difficulties of producers
+        a: D
+        ev: leave them unable to cover their costs
+        why: "Không đủ bù chi phí là khó khăn tài chính. Producers là growers."
+        pp: [[producers, growers], [financial difficulties, unable to cover their costs]]
+      - q: the origin of a nickname
+        a: C
+        ev: people called these places "penny universities"
+        why: "Nickname là biệt danh. Lý do có biệt danh: vào cửa chỉ mất một xu. Đoạn C được chọn hai lần, đề cho phép vì có câu You may choose any paragraph more than once."
+        pp: [[nickname, people called these places]]
+gloss: {herder: người chăn, lively: hoạt bát, bush: bụi cây, tale: câu chuyện, prayers: lời cầu nguyện, penny: đồng xu Anh, rulers: người cai trị, reaction: phản ứng, equator: xích đạo, share: phần, cover their costs: bù đủ chi phí}

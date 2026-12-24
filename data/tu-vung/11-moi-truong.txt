@@ -1,0 +1,32 @@
+# Môi trường và khí hậu
+> Từ vựng về ô nhiễm, khí hậu và bảo vệ thiên nhiên.
+environment | n | môi trường | Factories must limit the damage to the *environment*. | natural world, surroundings
+climate | n | khí hậu | Grapes grow well in a warm, dry *climate*. | typical weather
+emission | n | sự thải ra, khí thải | The aim is to cut carbon *emissions* by half. | gas released, output
+pollution | n | ô nhiễm | Air *pollution* is worst in the winter months. | contamination, dirty air or water
+contaminate | v | làm nhiễm bẩn | Oil has *contaminated* the drinking water. | pollute, make dirty
+toxic | adj | độc hại | The paint contained *toxic* metals. | poisonous, harmful
+waste | n, v | rác thải; lãng phí | Most household *waste* is burned. | rubbish, garbage; use badly
+dispose of | phr | vứt bỏ, xử lý (rác) | It is difficult to *dispose of* old batteries safely. | get rid of, throw away
+landfill | n | bãi chôn rác | Most of the clothes end up in *landfill*. | place where rubbish is buried
+recycle | v | tái chế | Glass can be *recycled* many times. | use again, reprocess
+sustainable | adj | bền vững | Bamboo is a *sustainable* building material. | not harmful in the long term
+resource | n | tài nguyên, nguồn lực | Water is the country's most valuable *resource*. | supply, natural wealth
+deplete | v | làm cạn kiệt | Overfishing has *depleted* the stocks of cod. | use up, reduce greatly
+deforestation | n | nạn phá rừng | *Deforestation* has made the floods worse. | cutting down of forests
+biodiversity | n | đa dạng sinh học | Old forests have a high level of *biodiversity*. | variety of living things
+ecosystem | n | hệ sinh thái | One new species can upset the whole *ecosystem*. | natural community of plants and animals
+atmosphere | n | khí quyển; bầu không khí | The gas stays in the *atmosphere* for decades. | air around the Earth; mood
+temperature | n | nhiệt độ | The *temperature* inside the cave never changes. | degree of heat
+humid | adj | ẩm | The disease spreads quickly in *humid* weather. | damp, wet and warm
+moisture | n | hơi ẩm, độ ẩm | The leaves take *moisture* from the air. | water, dampness
+absorb | v | hấp thụ | Forests *absorb* carbon dioxide. | take in, soak up
+release | v | thải ra, giải phóng; phát hành | Burning coal *releases* harmful gases. | give off, let out, set free
+melt | v | tan chảy | The ice *melts* a little earlier each year. | turn to liquid
+flood | n, v | lũ lụt; làm ngập | The *flood* destroyed two hundred homes. | overflow of water
+disaster | n | thảm họa | It was the worst natural *disaster* in the country's history. | catastrophe, terrible event
+degrade | v | làm suy thoái, phân hủy | Heavy machines *degrade* the soil. | damage, break down
+erosion | n | xói mòn | Tree roots protect the hillside from *erosion*. | wearing away of land
+offset | v | bù lại | The savings *offset* the high cost of the machine. | balance, make up for
+native | adj, n | bản địa | The rabbit is not *native* to Australia. | local, originally from a place
+invasive | adj | xâm lấn (loài ngoại lai) | *Invasive* plants have covered the lake. | spreading and harmful

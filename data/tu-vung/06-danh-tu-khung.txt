@@ -1,0 +1,32 @@
+# Danh từ khái quát trong câu hỏi và tiêu đề
+> Tiêu đề và câu hỏi hay dùng danh từ khái quát như "drawback" hay "attempt". Bài đọc thì nêu ví dụ cụ thể. Phải biết từ khái quát mới nối được hai bên.
+feature | n, v | đặc điểm; có (điều gì nổi bật) | The most striking *feature* of the house is its round roof. | characteristic, aspect, quality
+characteristic | n | đặc trưng | Large ears are a *characteristic* of desert foxes. | feature, trait, quality
+aspect | n | khía cạnh | The book covers every *aspect* of life on a ship. | side, part, feature
+factor | n | yếu tố | Cost was the main *factor* in the decision. | element, influence, reason
+trend | n | xu hướng | The *trend* towards smaller families began in the cities. | tendency, movement, pattern
+tendency | n | khuynh hướng | People have a *tendency* to remember bad news. | inclination, habit, trend
+pattern | n | khuôn mẫu, quy luật lặp lại | The birds follow the same *pattern* every year. | regular arrangement, trend
+benefit | n, v | lợi ích; được lợi | One *benefit* of the system is that it uses no electricity. | advantage, good point, gain
+drawback | n | nhược điểm | The main *drawback* of the battery is its weight. | disadvantage, downside, weakness
+obstacle | n | trở ngại | Lack of money was the biggest *obstacle* to the plan. | barrier, difficulty, problem
+barrier | n | rào cản | High mountains form a natural *barrier* between the two countries. | obstacle, block
+threat | n | mối đe dọa | Plastic is a serious *threat* to sea turtles. | danger, risk
+hazard | n | mối nguy hiểm | Loose wires are a fire *hazard*. | danger, risk
+risk | n, v | nguy cơ, rủi ro | Smoking increases the *risk* of heart disease. | danger, chance, possibility
+issue | n | vấn đề; số báo | Parking is a difficult *issue* in most old towns. | problem, question, matter
+dilemma | n | thế tiến thoái lưỡng nan | The museum faced a *dilemma*: sell the painting or close. | difficult choice
+solution | n | giải pháp | Planting trees is a cheap *solution* to the heat problem. | answer, way of dealing with
+strategy | n | chiến lược, cách làm có tính toán | Each animal has its own *strategy* for surviving the winter. | plan, approach, method
+attempt | n, v | nỗ lực, lần thử | The first *attempt* to cross the desert failed. | effort, try
+achievement | n | thành tựu | Building the canal was a remarkable *achievement*. | accomplishment, success
+failure | n | thất bại; sự hỏng hóc | The *failure* of the bridge was caused by a single bolt. | lack of success, collapse
+purpose | n | mục đích | The *purpose* of the stone circle is still unknown. | aim, function, goal
+function | n, v | chức năng; hoạt động | The main *function* of the tail is to keep balance. | role, purpose; work, operate
+origin | n | nguồn gốc | The *origin* of the custom is not clear. | beginning, source, root
+process | n | quá trình, quy trình | Making the paper is a long and complicated *process*. | series of steps, procedure
+principle | n | nguyên lý, nguyên tắc | The machine works on a very simple *principle*. | basic idea, rule
+priority | n | ưu tiên | Safety must be the first *priority*. | most important thing
+alternative | n, adj | lựa chọn khác, thay thế | Trains are a cleaner *alternative* to planes. | other option, substitute
+range | n, v | phạm vi, nhiều loại; dao động từ ... tới | The shop sells a wide *range* of tools. | variety, selection; vary
+circumstances | n | hoàn cảnh | In normal *circumstances* the animal avoids people. | conditions, situation

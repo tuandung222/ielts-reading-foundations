@@ -1,0 +1,32 @@
+# Thực vật và nông nghiệp
+> Bài về cây trồng thường kể lịch sử một loại cây hoặc một cách canh tác mới.
+crop | n | cây trồng, vụ mùa | Wheat is the main *crop* in this region. | plant grown for food
+harvest | n, v | vụ thu hoạch; thu hoạch | A bad *harvest* led to hunger. | gathering of crops, yield
+soil | n | đất trồng | The *soil* near the volcano is very rich. | earth, ground
+fertile | adj | màu mỡ | The river leaves *fertile* mud on the fields. | rich, productive
+fertiliser | n | phân bón | Too much *fertiliser* pollutes the rivers. | substance that feeds plants
+pesticide | n | thuốc trừ sâu | Some *pesticides* also kill useful insects. | chemical that kills pests
+pest | n | sâu bọ, loài gây hại | The beetle is a serious *pest* in potato fields. | harmful insect or animal
+weed | n, v | cỏ dại; nhổ cỏ | Farmers remove the *weeds* by hand. | unwanted plant
+seed | n | hạt giống | Birds carry the *seeds* to new places. | grain, part that grows into a plant
+root | n | rễ; nguồn gốc | The *roots* go ten metres into the ground. | underground part; origin, cause
+stem | n | thân cây | Water travels up the *stem* to the leaves. | stalk, main part of a plant
+bark | n | vỏ cây | The medicine is made from the *bark* of a tree. | outer covering of a tree
+branch | n | cành; chi nhánh, ngành | Monkeys sleep on the highest *branches*. | arm of a tree; section, division
+grain | n | ngũ cốc, hạt | The *grain* was stored in tall towers. | cereal, wheat, corn or rice
+cultivate | v | trồng trọt, canh tác | Tea was first *cultivated* in China. | grow, farm
+yield | n, v | sản lượng; cho ra; nhường | The new seeds doubled the *yield* of rice. | amount produced, output
+livestock | n | gia súc, vật nuôi | The land is used mainly for *livestock*. | farm animals, cattle
+graze | v | gặm cỏ, chăn thả | Sheep *graze* on the hills all year. | feed on grass
+irrigation | n | tưới tiêu | Without *irrigation*, nothing would grow here. | supply of water to land
+pollinate | v | thụ phấn | Many fruit trees are *pollinated* by bees. | help plants to make seeds
+organic | adj | hữu cơ | *Organic* farms do not use artificial chemicals. | natural, without chemicals
+plantation | n | đồn điền | Large rubber *plantations* replaced the forest. | large farm with one crop
+timber | n | gỗ (để xây dựng) | The ships were built with local *timber*. | wood for building
+clear | v, adj | phát quang; rõ ràng | Farmers *cleared* the forest to grow coffee. | cut down, remove trees
+greenhouse | n | nhà kính | Tomatoes are grown in heated *greenhouses*. | glass building for plants
+drought | n | hạn hán | The *drought* lasted for three years. | long period without rain
+famine | n | nạn đói | Thousands of people died in the *famine*. | extreme shortage of food
+surplus | n | phần dư thừa | The farm sold its *surplus* at the market. | extra amount, excess
+ripe | adj | chín | The fruit is picked before it is *ripe*. | ready to eat
+rural | adj | thuộc nông thôn | Many *rural* areas still have no doctor. | in the countryside, not urban

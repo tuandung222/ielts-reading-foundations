@@ -1,0 +1,32 @@
+# Nối ý và quan hệ logic
+> Nhóm này cho biết hai ý thuận nhau hay ngược nhau. Hiểu sai một từ ở đây là hiểu ngược cả câu, nên học trước tiên.
+although | conj | mặc dù | *Although* the plant is small, it produces a huge number of seeds. | though, even though, while
+despite | prep | bất chấp, mặc dù (đi với danh từ hoặc V-ing) | *Despite* the high price, the product sold out within a week. | in spite of, notwithstanding
+whereas | conj | trong khi đó, còn (đối chiếu hai vế) | Lions live in groups, *whereas* tigers usually live alone. | while, by contrast
+however | adv | tuy nhiên | The first test failed. The second one, *however*, was a success. | but, yet, nevertheless
+nevertheless | adv | dù vậy, tuy thế | The evidence was weak. *Nevertheless*, many people believed the story. | even so, nonetheless, still
+therefore | adv | vì vậy | The river froze every winter, and *therefore* boats could not be used. | so, thus, consequently
+thus | adv | do đó; bằng cách đó | The walls are thick, *thus* keeping the rooms cool in summer. | therefore, in this way
+hence | adv | do đó, vì thế | The valley gets almost no rain, *hence* its name, the Dry Valley. | for this reason, therefore
+consequently | adv | hậu quả là, do đó | Fuel became expensive and, *consequently*, fewer people travelled by car. | as a result, therefore
+moreover | adv | hơn nữa (thêm ý cùng chiều) | The material is cheap. *Moreover*, it can be recycled. | furthermore, in addition, besides
+furthermore | adv | hơn nữa | The method is slow and, *furthermore*, it damages the soil. | moreover, what is more
+likewise | adv | tương tự, cũng vậy | Children copied the adults. *Likewise*, young chimps copied their mothers. | similarly, in the same way
+otherwise | adv | nếu không thì; khác đi; ngoài điểm đó ra | The seeds must be kept dry; *otherwise* they will rot. | or else, if not
+instead | adv | thay vào đó | They did not build a new road. *Instead*, they improved the railway. | as an alternative
+rather than | phr | thay vì, chứ không phải | The birds follow the coast *rather than* flying over the open sea. | instead of, as opposed to
+unless | conj | trừ khi | The fruit is poisonous *unless* it is cooked. | if ... not, except if
+provided that | phr | miễn là, với điều kiện là | Visitors may take photographs, *provided that* they do not use flash. | as long as, on condition that
+regardless of | phr | bất kể | All workers received the same pay, *regardless of* age. | no matter what, irrespective of
+due to | phr | do, bởi vì | The delay was *due to* a shortage of steel. | because of, owing to, caused by
+owing to | phr | do, bởi vì | *Owing to* heavy rain, the bridge was closed for two days. | because of, due to
+in contrast | phr | ngược lại, trái lại | City birds sing loudly. *In contrast*, forest birds of the same kind sing softly. | by comparison, on the other hand
+apart from | phr | ngoài ... ra; trừ | *Apart from* a few small islands, the lake is completely empty. | except for, besides, other than
+in addition to | phr | ngoài ... còn | *In addition to* producing honey, bees help plants to reproduce. | as well as, besides
+meanwhile | adv | trong lúc đó | Food prices rose. *Meanwhile*, wages stayed the same. | at the same time
+namely | adv | cụ thể là, tức là | The colour depends on two things, *namely* light and temperature. | specifically, that is
+respectively | adv | lần lượt theo thứ tự đã nêu | The two towers are 60 and 85 metres high *respectively*. | in that order
+the former | phr | cái, người được nhắc trước (trong hai) | Of wood and stone, *the former* is easier to cut. | the first one
+the latter | phr | cái, người được nhắc sau (trong hai) | Of wood and stone, *the latter* lasts longer. | the second one
+in terms of | phr | xét về mặt | *In terms of* cost, the train is the better choice. | regarding, with respect to
+whether | conj | liệu có ... hay không | Scientists do not know *whether* the animals can feel pain. | if

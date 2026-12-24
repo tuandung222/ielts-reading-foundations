@@ -1,0 +1,47 @@
+title: The stone that can be poured
+minutes: 18
+paras:
+  - |
+    After water, no substance is used by human beings in larger quantities than concrete. It is cheap, it can be made almost anywhere, and while it is wet it will take any shape that a builder desires. It is also widely disliked, as the material of motorways, car parks and gloomy housing blocks. Few people who walk past it every day are aware that its history goes back more than two thousand years, or that for much of that time the secret of making it well was lost.
+  - |
+    The Romans were not the first to mix burnt limestone with sand and water, but they made a discovery that changed everything. Near the town of Pozzuoli, close to Naples, they found a volcanic ash which, when it was added to the mixture, produced a material of exceptional strength. Even more usefully, it became hard under water. This allowed Roman engineers to build harbours on open coasts where nature had provided none. On land it allowed them to cover huge spaces without columns. The dome of the Pantheon in Rome, completed in about AD 126, measures 43 metres across. To reduce its weight, the builders used heavy rock in the lower parts and pumice, a volcanic stone so light that it floats, near the top. It is still the largest dome in the world made of concrete without metal supports.
+  - |
+    As the empire declined, so did the demand for great public buildings, and the technique gradually disappeared. Medieval builders returned to cut stone held together by weak mortar. The road back began in the 1750s, when the English engineer John Smeaton was asked to build a lighthouse on a rock that was covered by the sea twice a day. Searching for a mortar that would harden in such a place, he tested limestone from many parts of the country and found that the best results came from stone that contained a certain amount of clay. In 1824 a bricklayer from Leeds, Joseph Aspdin, obtained a patent for a powder made by heating limestone and clay together. He called it Portland cement, because he thought that the finished product resembled Portland stone, which was then the most fashionable building material in London. Cement of this general type is the basis of almost all concrete today.
+  - |
+    Concrete has one serious weakness. It can carry enormous loads that press down on it, but it breaks easily when it is stretched or bent. The remedy came from an unexpected direction. Joseph Monier was a French gardener who was tired of replacing broken flower pots. He tried placing a net of iron wire inside the concrete, and in 1867 he took out a patent for the idea, which he soon extended to pipes and bridges. The combination works because the metal resists stretching while the concrete resists pressure, and because, by a lucky chance, the two materials expand by almost the same amount when they become warm. Without reinforced concrete the modern city would be unthinkable.
+  - |
+    Yet the metal that gives modern concrete its strength also limits its life. Sooner or later water finds its way in through tiny cracks. The steel rusts, and since rust takes up more space than steel, it splits the concrete from within. Many structures of the twentieth century were designed to last for between fifty and a hundred years, and a large number of them are now in urgent need of repair. Roman harbour walls, which contain no steel, have stood in salt water for two thousand.
+  - |
+    Part of their secret may have been discovered only recently. Roman concrete is full of small white lumps of lime, which were long assumed to be a sign of careless mixing. In 2023 a team led by Admir Masic of the Massachusetts Institute of Technology proposed that they were put there on purpose, or were at least the result of a deliberate method in which dry lime was added and the mixture became very hot. When a crack forms, it tends to pass through these lumps. Rainwater then dissolves some of the lime and carries it into the crack, where it hardens again and closes the gap. The team made blocks by the ancient method, broke them and let water run through. Within two weeks the cracks had sealed themselves. In ordinary modern blocks they never did.
+  - |
+    The discovery matters for more than historical reasons. The production of cement is responsible for about 8 per cent of the world's emissions of carbon dioxide. Part of this comes from the fuel that is burned to heat the ovens, but more than half is released by the limestone itself as it breaks down, so that cleaner energy alone cannot solve the problem. Engineers are therefore looking for ways to use less cement, or to replace some of it with other materials, among them volcanic ash. The simplest measure of all would be to make buildings that do not have to be replaced so often. In that respect, the Romans still have something to teach.
+groups:
+  - type: short
+    limit: NO MORE THAN TWO WORDS
+    items:
+      - {q: "What did the Romans add to their mixture to make it stronger?", a: [volcanic ash, ash], ev: "they found a volcanic ash which, when it was added to the mixture, produced a material of exceptional strength", why: "Exceptional strength là rất bền, khớp với stronger.", pp: [[stronger, exceptional strength]]}
+      - {q: "What kind of structure could Roman engineers build in the sea because of the new material?", a: [harbours, harbour, harbors, harbor walls, harbour walls], ev: "This allowed Roman engineers to build harbours on open coasts", why: "This chỉ việc vật liệu đông cứng được dưới nước.", pp: [[in the sea, under water]]}
+      - {q: "Which light material was used in the upper part of the Pantheon's dome?", a: [pumice], ev: "pumice, a volcanic stone so light that it floats, near the top", why: "Từ lạ pumice được giải thích ngay sau dấu phẩy, không cần biết trước.", pp: [[upper part, near the top]]}
+      - {q: "What did Smeaton have to build?", a: [lighthouse, "a lighthouse"], ev: "asked to build a lighthouse on a rock", why: "Dò tên riêng Smeaton là tới đúng câu."}
+  - type: tfng
+    items:
+      - {q: "Medieval builders used the same type of concrete as the Romans.", a: "FALSE", ev: "Medieval builders returned to cut stone held together by weak mortar", why: "Kỹ thuật đã mất dần, thợ thời Trung cổ quay lại dùng đá đẽo."}
+      - {q: "Aspdin's cement was named after a type of stone.", a: "TRUE", ev: "because he thought that the finished product resembled Portland stone", why: "Đặt tên theo đá Portland vì trông giống.", pp: [[named after, called it ... because]]}
+      - {q: "Monier had his idea while he was building a bridge.", a: "FALSE", ev: "Joseph Monier was a French gardener who was tired of replacing broken flower pots", why: "Ý tưởng bắt đầu từ chậu hoa. Cầu và ống chỉ có về sau (soon extended to)."}
+      - {q: "Monier's flower pots were sold in several countries.", a: "NOT GIVEN", ev: "he took out a patent for the idea, which he soon extended to pipes and bridges", why: "Bài không nói gì về việc bán chậu hoa."}
+      - {q: "Most of the carbon dioxide from cement production is caused by burning fuel.", a: "FALSE", ev: "more than half is released by the limestone itself as it breaks down", why: "Hơn một nửa đến từ đá vôi, nên phần của nhiên liệu ít hơn một nửa.", pp: [[most, more than half]]}
+  - type: summary
+    form: flow
+    limit: ONE WORD ONLY
+    title: How Roman concrete may repair itself
+    text: |
+      Dry lime is added, the mixture becomes very hot, and white {} are left in the concrete.
+      A {} appears and passes through them.
+      Water {} some of the lime and carries it along.
+      The lime {} again and fills the gap.
+    items:
+      - {a: [lumps], ev: "Roman concrete is full of small white lumps of lime", why: "Danh từ đứng sau white. Dạng số nhiều."}
+      - {a: [crack], ev: "When a crack forms, it tends to pass through these lumps", why: "Sau A cần danh từ số ít.", pp: [[appears, forms]]}
+      - {a: [dissolves], ev: "Rainwater then dissolves some of the lime and carries it into the crack", why: "Cần động từ chia theo water, giữ nguyên dạng có s."}
+      - {a: [hardens], ev: "where it hardens again and closes the gap", why: "Sau chủ ngữ the lime cần động từ có s. Chép đúng dạng hardens trong bài.", pp: [[fills the gap, closes the gap]]}
+gloss: {gloomy: ảm đạm, burnt: đã nung, limestone: đá vôi, harbours: bến cảng, dome: mái vòm, across: tính theo đường kính, pumice: đá bọt, mortar: vữa, lighthouse: hải đăng, harden: đông cứng, bricklayer: thợ xây, powder: bột, cement: xi măng, fashionable: thời thượng, loads: tải trọng, bent: bị uốn, remedy: cách khắc phục, net: lưới, took out a patent: xin cấp bằng sáng chế, extended: mở rộng, resists: chịu được, by a lucky chance: may mắn thay, expand: nở ra, reinforced: có cốt thép, unthinkable: không thể hình dung, rusts: gỉ, splits: làm nứt toác, urgent: khẩn cấp, lumps: cục nhỏ, lime: vôi, careless: cẩu thả, on purpose: cố ý, deliberate: có chủ ý, dissolves: hòa tan, sealed: bịt kín, in that respect: về mặt đó, sooner or later: sớm hay muộn}

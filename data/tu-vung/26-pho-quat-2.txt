@@ -1,0 +1,32 @@
+# Từ phổ quát (2): danh từ và tính từ
+> Cũng chọn bằng cách đếm như nhóm 25. Đây là các danh từ và tính từ có mặt ở hầu hết các chủ đề.
+concept | n | khái niệm | The *concept* of a weekend is fairly recent. | idea, notion
+context | n | bối cảnh, ngữ cảnh | The letter must be read in its historical *context*. | situation, background
+category | n | loại, hạng mục | The books are divided into four *categories*. | group, class, type
+task | n | nhiệm vụ, việc | The *task* took each student ten minutes. | job, piece of work
+variation | n | sự khác nhau, mức chênh lệch; biến thể | There is great *variation* in the size of the eggs. | difference, change, range
+presence | n | sự có mặt | The *presence* of water suggests that life is possible. | existence, being there
+absence | n | sự vắng mặt, sự thiếu | In the *absence* of trees, the birds nest on the ground. | lack, not being there
+cycle | n | chu kỳ, chu trình | The whole *cycle* takes about a year. | repeated series of events
+phase | n | giai đoạn | The first *phase* of the work is complete. | stage, period, step
+formation | n | sự hình thành | The *formation* of ice blocked the pipes. | creation, development
+reduction | n | sự giảm | There was a sharp *reduction* in noise. | decrease, cut, fall
+reaction | n | phản ứng | The public *reaction* was mostly positive. | response, answer
+transition | n | sự chuyển tiếp | The *transition* from hunting to farming was slow. | change, move, shift
+perspective | n | góc nhìn, quan điểm | The book is written from the *perspective* of a child. | point of view, angle
+sequence | n | trình tự, chuỗi | The pictures must be seen in the correct *sequence*. | order, series
+boundary | n | ranh giới | The river forms the northern *boundary* of the park. | border, limit, edge
+portion | n | phần | A large *portion* of the money was wasted. | part, share, section
+core | n, adj | lõi; cốt lõi | The *core* of the argument is simple. | centre, most important part
+broad | adj | rộng, khái quát | The course covers a *broad* range of subjects. | wide, general
+vast | adj | mênh mông, rất lớn | A *vast* area of forest was destroyed. | huge, enormous, very large
+diverse | adj | đa dạng | The city has a *diverse* population. | varied, of many kinds
+dominant | adj | thống trị, nổi trội | English is the *dominant* language of science. | main, most powerful, leading
+consistent | adj | nhất quán, ổn định | The results were *consistent* across all age groups. | steady, the same every time
+severe | adj | nghiêm trọng, khắc nghiệt | The winter of 1709 was exceptionally *severe*. | serious, harsh, extreme
+stable | adj | ổn định | The number of birds has remained *stable*. | steady, not changing
+internal | adj | bên trong | The *internal* walls are made of wood. | inside, inner
+external | adj | bên ngoài | The plan depended on *external* support. | outside, from elsewhere
+relative | adj, n | tương đối, so với nhau; họ hàng | The writer weighs the *relative* advantages of both systems. | compared with each other; family member
+critical | adj | then chốt; mang tính phê phán | The first year is *critical* for the young birds. | crucial, very important; finding fault
+equivalent | adj, n | tương đương | One bag is *equivalent* to three days' wages. | equal, the same as

@@ -1,0 +1,23 @@
+[project]
+name = "ielts-reading-foundations"
+version = "0.1.0"
+description = "Giáo trình tiếng Việt về IELTS Academic Reading, lấy từ vựng làm trọng tâm"
+readme = "README.X.md"
+requires-python = ">=3.12,<3.14"
+dependencies = ["mkdocs==1.6.1", "mkdocs-material==9.8.3", "pyyaml>=6.0"]
+
+[dependency-groups]
+dev = ["pytest>=8.3.0", "ruff>=0.8.0"]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

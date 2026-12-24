@@ -1,0 +1,56 @@
+title: The machine that shortened distances
+minutes: 18
+paras:
+  - |
+    In the summer of 1817 a German baron named Karl von Drais rode out of the city of Mannheim on a machine of his own invention. It had two wheels, a wooden frame, a padded seat and a handle for steering, but no pedals. The rider simply pushed himself along with his feet. Drais covered about thirteen kilometres in less than an hour, faster than the coach that carried the post. Some historians have suggested that he was looking for a substitute for the horse, since a series of bad harvests had made oats extremely expensive, but there is no direct evidence that this was his motive.
+  - |
+    The running machine enjoyed a short period of popularity among wealthy young men, first in Germany and then in Paris and London. It soon went out of fashion, however. The roads of the time were so rough that riders preferred to use the pavements, and several cities responded by banning the machines altogether.
+  - |
+    Little progress was made for the next four decades. Then, in Paris in the 1860s, pedals were attached to the front wheel. Exactly who had the idea is still disputed, but the machines were soon being manufactured in large numbers. They were made of iron and wood, and they shook their riders so badly on stone streets that the British called them "boneshakers".
+  - |
+    Because the pedals were fixed directly to the front wheel, one turn of the pedals produced one turn of the wheel. The only way to go faster was therefore to make the wheel larger. By the 1870s front wheels had grown to a metre and a half in height, while the back wheel had shrunk in order to save weight. The "penny-farthing", which took its name from the largest and smallest British copper coins, was light, elegant and fast. It was also dangerous. The rider sat almost directly above the front wheel, and any stone in the road could throw him over the handlebars head first. Cycling at this time was a sport for athletic young men, and most other people regarded it with a mixture of admiration and alarm.
+  - |
+    The solution came from the English city of Coventry, where many former makers of sewing machines had turned to bicycles. In 1885 John Kemp Starley introduced the Rover, which had two wheels of similar size and a chain that carried power from the pedals to the back wheel. As the chain could turn the wheel several times for each turn of the pedals, a large wheel was no longer needed. The rider now sat low enough to put both feet on the ground. Manufacturers called it the "safety bicycle", and its basic shape has hardly changed since.
+  - |
+    Smaller wheels had one disadvantage: they made the ride even less comfortable. This was solved within three years, and by an outsider. John Boyd Dunlop was a Scottish vet working in Belfast. His young son complained that his tricycle was uncomfortable on the city's rough streets, and Dunlop replaced its solid tyres with rubber tubes filled with air. Racing cyclists laughed at the fat tyres until they saw them win. By the middle of the 1890s almost every new bicycle had them.
+  - |
+    What followed was a boom without equal. Prices fell as factories copied the methods of mass production, and a second-hand bicycle came within reach of an ordinary worker. Clerks moved out of crowded city centres and rode to work. Doctors, postmen and police officers adopted the machine. In the countryside, where most people had rarely travelled further than they could walk, the effect was greater still. Marriage records from rural England show that, from the end of the century, people increasingly chose partners from outside their own village. The railway and the newspaper no doubt played a part, but the bicycle is usually given some of the credit.
+  - |
+    Its influence on the lives of women attracted the most attention. A woman with a bicycle could go where she liked without asking anyone to take her, and the long heavy skirts of the period were obviously unsuitable for riding. Doctors warned that cycling would ruin women's health, and newspapers printed jokes about their clothes. Women rode anyway. In 1896 the American campaigner Susan B. Anthony declared that the bicycle had done more for the freedom of women than anything else in the world.
+  - |
+    The boom ended almost as suddenly as it had begun. By 1900 there were far more bicycles than buyers, and hundreds of companies failed. Yet the industry left a remarkable inheritance. Cyclists had campaigned for smooth roads long before there were cars to use them. Many early car makers had started out by repairing bicycles, and in Ohio Wilbur and Orville Wright paid for their experiments in flight with the profits of their bicycle shop.
+groups:
+  - type: tfng
+    items:
+      - {q: "It has been proved that Drais built his machine because of the high cost of feeding horses.", a: "FALSE", ev: "there is no direct evidence that this was his motive", why: "Bài nêu giả thuyết của một số nhà sử học rồi nói không có bằng chứng trực tiếp. It has been proved trái với điều đó.", pp: [[proved, direct evidence], [high cost of feeding horses, oats extremely expensive]]}
+      - {q: "Some cities did not allow people to use the running machine.", a: "TRUE", ev: "several cities responded by banning the machines altogether", why: "Ban là cấm, bằng did not allow.", pp: [[did not allow, banning], [some, several]]}
+      - {q: "The inventor of the pedal-driven bicycle became rich.", a: "NOT GIVEN", ev: "Exactly who had the idea is still disputed", why: "Chưa rõ ai nghĩ ra, và bài cũng không nói gì về tiền bạc của người đó."}
+      - {q: "The penny-farthing was popular with people of all ages.", a: "FALSE", ev: "Cycling at this time was a sport for athletic young men", why: "Chỉ dành cho nam thanh niên khỏe, còn đa số nhìn nó vừa phục vừa sợ."}
+      - {q: "The Rover's design is similar to that of a modern bicycle.", a: "TRUE", ev: "its basic shape has hardly changed since", why: "Hardly changed là hầu như không đổi. Đọc lướt chỉ thấy chữ changed thì sẽ hiểu ngược.", pp: [[similar to, hardly changed]]}
+      - {q: "Dunlop had previously worked in the bicycle industry.", a: "FALSE", ev: "This was solved within three years, and by an outsider", why: "Outsider là người ngoài ngành. Câu sau cho biết ông là bác sĩ thú y (vet)."}
+  - type: summary
+    form: notes
+    limit: ONE WORD ONLY
+    title: The effects of the bicycle
+    text: |
+      The boom of the 1890s
+      - prices dropped because of new factory methods
+      - people working in offices no longer had to live in crowded city {}
+      - in the countryside, marriage {} show that people met partners from further away
+      Women
+      - could travel independently
+      - long {} were not suitable for cycling
+      - {} said that cycling was bad for women
+      Legacy
+      - cyclists asked for better {} before motor vehicles existed
+      - some makers of {} had first worked with bicycles
+      - {} from a bicycle shop paid for the first experiments in flight
+    items:
+      - {a: [centres], ev: "Clerks moved out of crowded city centres and rode to work", why: "Clerks là nhân viên văn phòng. Chép đúng dạng số nhiều centres như trong bài.", pp: [[people working in offices, clerks], [no longer had to live in, moved out of]]}
+      - {a: [records], ev: "Marriage records from rural England show that", why: "Danh từ đứng sau marriage và trước động từ show.", pp: [[from further away, from outside their own village]]}
+      - {a: [skirts], ev: "the long heavy skirts of the period were obviously unsuitable for riding", why: "Not suitable là unsuitable, cycling là riding.", pp: [[not suitable, unsuitable]]}
+      - {a: [doctors], ev: "Doctors warned that cycling would ruin women's health", why: "Newspapers là bẫy: báo chí chỉ in chuyện cười về quần áo.", pp: [[bad for, would ruin]]}
+      - {a: [roads], ev: "Cyclists had campaigned for smooth roads long before there were cars to use them", why: "Better là smooth.", pp: [[asked for, campaigned for], [better, smooth]]}
+      - {a: [cars], ev: "Many early car makers had started out by repairing bicycles", why: "Trong bài là car makers, trong đề là makers of cars. Sau makers of cần danh từ số nhiều. Dạng cars có sẵn ở câu ngay trước đó.", pp: [[had first worked with, had started out by repairing]]}
+      - {a: [profits], ev: "with the profits of their bicycle shop", why: "Thứ dùng để trả tiền cho thí nghiệm.", pp: [[paid for, paid for their experiments]]}
+gloss: {baron: nam tước, padded: có lót đệm, steering: lái, pedals: bàn đạp, coach: xe ngựa, oats: yến mạch, motive: động cơ (lý do), substitute: vật thay thế, went out of fashion: hết mốt, pavements: vỉa hè, altogether: hoàn toàn, attached: gắn vào, elegant: thanh nhã, handlebars: tay lái, athletic: khỏe mạnh có thể lực, admiration: sự thán phục, alarm: sự lo sợ, sewing machines: máy khâu, turned to: chuyển sang làm, chain: dây xích, vet: bác sĩ thú y, tricycle: xe ba bánh, tyres: lốp xe, tubes: ống, boom: thời kỳ bùng nổ, without equal: không gì sánh bằng, second-hand: đã qua sử dụng, within reach of: trong tầm với của, clerks: nhân viên văn phòng, credit: công lao, skirts: váy, campaigner: nhà vận động, declared: tuyên bố, inheritance: di sản để lại, outsider: người ngoài ngành, smooth: bằng phẳng, bones: xương, shook: làm rung lắc}

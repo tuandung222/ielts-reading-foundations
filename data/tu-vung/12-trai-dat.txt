@@ -1,0 +1,32 @@
+# Trái Đất, đại dương và địa lý
+> Từ mô tả địa hình, nước và những hiện tượng địa chất.
+surface | n | bề mặt | Only a third of the ship is above the *surface*. | outside, top layer
+depth | n | độ sâu | The animal lives at a *depth* of 800 metres. | distance down
+layer | n | lớp | The bones lay under a thick *layer* of ash. | sheet, level, coating
+coast | n | bờ biển | Most of the towns are on the *coast*. | seaside, shore
+shore | n | bờ (biển, hồ) | The waves carried the bottle to the *shore*. | beach, edge of the sea
+tide | n | thủy triều | The island can be reached at low *tide*. | rise and fall of the sea
+current | n, adj | dòng chảy; hiện tại | A cold *current* flows along the coast of Chile. | flow of water; present
+ocean floor | phr | đáy đại dương | Less than a third of the *ocean floor* has been mapped in detail. | seabed, bottom of the sea
+marine | adj | thuộc về biển | Noise from ships disturbs *marine* life. | of the sea, ocean
+coral reef | phr | rạn san hô | A *coral reef* is home to thousands of fish. | underwater structure of tiny animals
+glacier | n | sông băng | The *glacier* moves a few centimetres a day. | slowly moving river of ice
+volcano | n | núi lửa | The *volcano* has been quiet for 300 years. | mountain that can erupt
+erupt | v | phun trào | The volcano *erupted* without warning. | explode, throw out lava
+earthquake | n | động đất | Wooden houses are safer in an *earthquake*. | shaking of the ground
+continent | n | lục địa | Africa is the second largest *continent*. | large mass of land
+desert | n, v | sa mạc; bỏ đi, bỏ rơi | Plants in the *desert* must store water. | dry, empty land; abandon
+slope | n | sườn dốc | Tea is grown on the steep *slopes*. | hillside, side of a mountain
+valley | n | thung lũng | A road was built through the *valley*. | low land between hills
+stream | n | dòng suối | The village gets its water from a small *stream*. | small river
+flow | v, n | chảy; dòng chảy | The river *flows* north into the lake. | run, move; current
+altitude | n | độ cao (so với mực nước biển) | Few trees grow at this *altitude*. | height above sea level
+region | n | vùng | The *region* is famous for its cheese. | area, district, part
+remote | adj | xa xôi, hẻo lánh | The school is in a *remote* mountain village. | far away, isolated
+isolated | adj | bị cô lập, tách biệt | The tribe lived *isolated* from the outside world. | cut off, separate, remote
+landscape | n | cảnh quan, địa hình | Mining has changed the *landscape* completely. | scenery, countryside
+mineral | n | khoáng chất, khoáng sản | Plants take *minerals* from the soil. | natural substance from the ground
+fossil | n | hóa thạch | The *fossil* shows the shape of the wing. | remains of an ancient animal or plant
+ancient | adj | cổ xưa | The *ancient* road is still used today. | very old
+sediment | n | trầm tích, cặn lắng | Rivers carry *sediment* down to the sea. | sand, mud and small stones
+collide | v | va chạm | Mountains form when two plates *collide*. | crash into each other, hit

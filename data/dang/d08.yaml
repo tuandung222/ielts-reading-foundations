@@ -1,0 +1,21 @@
+title: Forests that stand in the sea
+minutes: 7
+paras:
+  - |
+    Mangroves are trees that grow where few others could survive, on muddy tropical coasts that are covered by salt water twice a day. Some species keep most of the salt out at the roots. Others take it in and then push it out through their leaves, which are often covered in tiny white crystals.
+  - |
+    The mud in which they stand contains almost no oxygen. Many mangroves therefore send up special roots, like thin fingers, that take in air directly when the tide is low. Other roots curve down from the trunk and hold the tree firmly in the soft ground.
+  - |
+    This tangle of roots is of great value to other living things. Young fish hide there from larger ones, and many of the species caught by local fishing boats spend the first months of their lives among mangroves. The trees also protect people. In a storm they reduce the height of the waves, and the villages behind them suffer less damage.
+  - |
+    Even so, large areas have been cut down since the 1980s, above all to make ponds for shrimp farming. The ponds are often abandoned after a few years because of disease, and by then the soil may be too acid for the trees to return without help.
+groups:
+  - type: sentence
+    limit: ONE WORD ONLY
+    items:
+      - {q: "Some mangroves remove salt from their bodies through their {}.", a: [leaves], ev: "push it out through their leaves", why: "Remove khớp với push out. Roots là bẫy: rễ ngăn muối vào (keep out), không phải thải ra.", pp: [[remove, push it out]]}
+      - {q: "Special roots provide the trees with {} at low tide.", a: [air, oxygen], ev: "take in air directly when the tide is low", why: "Take in nghĩa là lấy vào. Oxygen cũng đúng nghĩa và có trong bài, nhưng câu làm bằng chứng dùng từ air.", pp: [[provide the trees with, take in], [at low tide, when the tide is low]]}
+      - {q: "Mangrove roots offer a safe place for young {}.", a: [fish], ev: "Young fish hide there from larger ones", why: "Safe place là nơi để trốn (hide).", pp: [[a safe place, hide there]]}
+      - {q: "Mangroves protect villages by making {} smaller during storms.", a: [waves], ev: "they reduce the height of the waves", why: "Chỗ trống cần danh từ số nhiều vì theo sau là smaller và bài viết waves. Ghi wave là mất điểm.", pp: [[making ... smaller, reduce the height of]]}
+      - {q: "Mangroves are cut down mainly so that {} can be farmed.", a: [shrimp], ev: "above all to make ponds for shrimp farming", why: "Above all là mainly. Ponds là nơi nuôi, không phải thứ được nuôi.", pp: [[mainly, above all]]}
+gloss: {muddy: lầy bùn, tropical: thuộc nhiệt đới, crystals: tinh thể, trunk: thân cây, tangle: mớ đan vào nhau, ponds: ao, shrimp: tôm, above all: trước hết là, acid: chua (có tính axit), curve down: cong xuống}

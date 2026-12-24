@@ -1,0 +1,32 @@
+# Tính từ đánh giá và mô tả
+> Thái độ của người viết thường nằm trong một tính từ. Nhóm này dùng nhiều cho Yes/No/Not Given và câu hỏi về quan điểm.
+crucial | adj | cực kỳ quan trọng, then chốt | Water is *crucial* to the survival of the plant. | vital, essential, very important
+essential | adj | thiết yếu | Sleep is *essential* for good health. | necessary, vital, crucial
+vital | adj | sống còn, thiết yếu | Insects play a *vital* role in farming. | essential, crucial, key
+beneficial | adj | có lợi | A short walk is *beneficial* to both body and mind. | helpful, good for, useful
+harmful | adj | có hại | Some of the chemicals are *harmful* to fish. | damaging, dangerous
+effective | adj | có hiệu quả | The treatment is most *effective* in young children. | successful, that works well
+efficient | adj | hiệu suất cao, ít hao phí | Modern lamps are far more *efficient* than old ones. | economical, not wasteful
+complex | adj, n | phức tạp; khu phức hợp | Ants live in large and *complex* societies. | complicated, not simple
+sophisticated | adj | tinh vi, phức tạp | The Romans had a *sophisticated* system of roads. | advanced, complex, refined
+primitive | adj | thô sơ, nguyên thủy | Early bicycles had only *primitive* brakes. | basic, simple, crude
+obvious | adj | hiển nhiên, rõ ràng | There was no *obvious* reason for the change. | clear, evident, plain
+subtle | adj | tinh tế, khó nhận ra | There are *subtle* differences between the two songs. | slight, not obvious
+rapid | adj | nhanh chóng | The *rapid* growth of the city caused many problems. | fast, quick, swift
+steady | adj | đều đặn, ổn định | There has been a *steady* rise in temperature. | constant, regular, gradual
+remarkable | adj | đáng chú ý, phi thường | The bird has a *remarkable* memory for places. | extraordinary, impressive, striking
+unprecedented | adj | chưa từng có | The storm caused *unprecedented* damage. | never seen before, unique
+conventional | adj | thông thường, truyền thống | The new lamp uses half the power of a *conventional* one. | traditional, usual, standard
+widespread | adj | lan rộng, phổ biến | The habit is *widespread* among teenagers. | common, general, extensive
+prominent | adj | nổi bật, có tiếng | She became a *prominent* figure in the art world. | well known, important, noticeable
+appropriate | adj | phù hợp | The book is *appropriate* for young readers. | suitable, right, fitting
+reluctant | adj | miễn cưỡng, không muốn | Farmers were *reluctant* to try the new seeds. | unwilling, hesitant
+aware | adj | nhận thức được | Few visitors are *aware* of the history of the place. | conscious, informed
+capable | adj | có khả năng | The machine is *capable* of lifting ten tonnes. | able to, with the ability to
+vulnerable | adj | dễ bị tổn hại | Young birds are *vulnerable* to attack by cats. | at risk, easily harmed
+distinct | adj | khác biệt rõ; rõ ràng | The two islands have *distinct* cultures. | different, separate, clear
+similar | adj | tương tự | The two languages have *similar* grammar. | alike, comparable
+initial | adj | ban đầu | The *initial* plan was to build ten houses. | first, original, early
+subsequent | adj | sau đó, tiếp theo | *Subsequent* research showed that he had been right. | later, following
+contemporary | adj | đương thời; đương đại | *Contemporary* letters describe the fire in detail. | of that time; modern
+permanent | adj | vĩnh viễn, lâu dài | The accident caused *permanent* damage to his hearing. | lasting, never-ending

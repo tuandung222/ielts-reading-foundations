@@ -1,0 +1,32 @@
+# Thay đổi, nguyên nhân và kết quả
+> Bài đọc học thuật thường kể một thứ thay đổi ra sao và vì sao. Hãy để ý động từ nào chỉ tăng, động từ nào chỉ giảm.
+decline | v, n | giảm, suy giảm; từ chối | The number of farmers has *declined* since 1950. | fall, decrease, drop
+diminish | v | giảm bớt, thu nhỏ | Interest in the sport *diminished* after the war. | decrease, lessen, shrink
+expand | v | mở rộng | The city *expanded* rapidly in the nineteenth century. | grow, spread, extend
+accelerate | v | tăng tốc | Warmer water *accelerates* the melting of the ice. | speed up, quicken
+fluctuate | v | dao động lên xuống | The price of oil *fluctuates* from month to month. | vary, go up and down
+soar | v | tăng vọt | House prices *soared* after the railway arrived. | rise sharply, shoot up
+transform | v | biến đổi hoàn toàn | Electricity *transformed* life in the countryside. | change completely, revolutionise
+alter | v | thay đổi, làm thay đổi | Dams can *alter* the temperature of a river. | change, modify
+modify | v | chỉnh sửa, thay đổi một phần | Engineers *modified* the engine to use less fuel. | adjust, change slightly, adapt
+convert | v | chuyển đổi (từ dạng này sang dạng khác) | The old factory was *converted* into flats. | turn into, change into
+replace | v | thay thế | Plastic gradually *replaced* glass in food packaging. | take the place of, substitute for
+eliminate | v | loại bỏ hoàn toàn | The vaccine has *eliminated* the disease in many countries. | remove, get rid of, wipe out
+emerge | v | xuất hiện, nổi lên | A new type of school *emerged* in the 1920s. | appear, come into being, arise
+vanish | v | biến mất | Entire villages *vanished* under the sand. | disappear, be lost
+persist | v | kéo dài dai dẳng | The belief *persists* although it was proved wrong long ago. | continue, last, survive
+trigger | v | kích hoạt, gây ra | A small earthquake *triggered* the landslide. | cause, set off, start
+generate | v | tạo ra, sinh ra | Tourism *generates* most of the island's income. | produce, create
+contribute to | phr | góp phần gây ra, góp phần vào | Poor diet *contributes to* heart disease. | play a part in, help to cause
+result in | phr | dẫn đến (kết quả đứng sau) | The new law *resulted in* cleaner air. | lead to, cause, bring about
+stem from | phr | bắt nguồn từ (nguyên nhân đứng sau) | Many of the problems *stem from* a lack of planning. | come from, be caused by, arise from
+affect | v | ảnh hưởng tới | Noise *affects* the way that whales communicate. | have an impact on, influence
+impact | n | tác động | The *impact* of tourism on the village was enormous. | effect, influence
+consequence | n | hậu quả, hệ quả | One *consequence* of the war was a shortage of paper. | result, effect, outcome
+outcome | n | kết quả cuối cùng | Nobody could predict the *outcome* of the experiment. | result, end product
+prevent | v | ngăn chặn | A layer of oil *prevents* the metal from rusting. | stop, keep from
+hinder | v | cản trở | Heavy snow *hindered* the search for the missing climbers. | hold back, obstruct, slow down
+encourage | v | khuyến khích, thúc đẩy | Lower fares *encouraged* people to use the bus. | promote, stimulate, urge
+enable | v | cho phép, giúp làm được | The telescope *enabled* him to see the moons of Jupiter. | allow, make it possible for
+enhance | v | nâng cao, tăng cường | Background music can *enhance* the taste of food. | improve, strengthen, boost
+deteriorate | v | xấu đi, xuống cấp | The paintings *deteriorated* because of damp air. | get worse, decay, worsen

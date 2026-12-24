@@ -1,0 +1,32 @@
+# Năng lượng và vật liệu
+> Bài về vật liệu thường có sơ đồ hoặc quy trình, đi kèm dạng điền từ.
+fuel | n, v | nhiên liệu; tiếp sức | Wood was the only *fuel* they had. | substance burned for energy
+coal | n | than đá | The first engines burned *coal*. | black fuel from the ground
+renewable | adj | tái tạo được | Wind is a *renewable* source of energy. | that will not run out
+electricity | n | điện | The dam produces *electricity* for two cities. | power, current
+turbine | n | tua-bin | The wind turns the blades of the *turbine*. | machine turned by wind or water
+storage | n | sự lưu trữ | The *storage* of electricity is still expensive. | keeping, holding for later
+consumption | n | sự tiêu thụ | Meat *consumption* per person has almost doubled since 1960. | use, eating
+consume | v | tiêu thụ | Old fridges *consume* a lot of power. | use, eat
+shortage | n | sự thiếu hụt | A *shortage* of wood forced builders to use brick. | lack, not enough of
+demand | n, v | nhu cầu; đòi hỏi | The *demand* for paper grew quickly. | need, call for
+supply | n, v | nguồn cung; cung cấp | The town had a good *supply* of clean water. | amount available; provide
+material | n | vật liệu, chất liệu | Straw is a light and cheap building *material*. | substance
+substance | n | chất | The spider produces a sticky *substance*. | material, matter
+liquid | n, adj | chất lỏng | The *liquid* turns solid when it cools. | fluid
+solid | adj, n | rắn, đặc; chất rắn | The boat was cut from one *solid* piece of wood. | hard, firm
+raw material | phr | nguyên liệu thô | Cotton was the main *raw material* of the factory. | basic substance used to make things
+metal | n | kim loại | Copper was the first *metal* used for tools. | iron, copper, gold and so on
+iron | n | sắt | The bridge is made of *iron*. | strong grey metal
+steel | n | thép | *Steel* made very tall buildings possible. | strong metal made from iron
+brick | n | gạch | The walls are built of red *brick*. | block of baked clay
+clay | n | đất sét | The pots were made from local *clay*. | sticky earth used for pots
+fibre | n | sợi, chất xơ | The *fibres* are twisted to make rope. | thread
+durable | adj | bền | Leather is more *durable* than paper. | long-lasting, strong
+flexible | adj | dẻo, linh hoạt | Bamboo is strong but *flexible*. | that bends easily; adaptable
+fragile | adj | dễ vỡ, mong manh | The old glass is extremely *fragile*. | easily broken, delicate
+dense | adj | đặc, dày đặc | The wood is so *dense* that it sinks in water. | thick, heavy, crowded
+transparent | adj | trong suốt | The young fish are almost *transparent*. | see-through, clear
+waterproof | adj | chống thấm nước | The seeds have a *waterproof* skin. | that keeps water out
+extract | v | chiết xuất, khai thác | Oil is *extracted* from the seeds. | take out, remove, get from
+manufacture | v, n | sản xuất (công nghiệp) | The company *manufactures* car parts. | make, produce

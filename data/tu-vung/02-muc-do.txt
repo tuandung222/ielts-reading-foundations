@@ -1,0 +1,32 @@
+# Số lượng, mức độ, tần suất và sự chắc chắn
+> Các từ này tạo ra phần lớn bẫy của True/False/Not Given. "Some" khác "most", "may" khác "will".
+majority | n | phần lớn, đa số | The *majority* of the workers were under thirty. | most, more than half
+minority | n | thiểu số, số ít | Only a small *minority* of patients had side effects. | a small number, few
+proportion | n | tỉ lệ, phần | A large *proportion* of the forest has been cut down. | share, percentage, part
+a handful of | phr | một nhúm, rất ít | Only *a handful of* people still speak the language. | very few, a small number of
+numerous | adj | nhiều | *Numerous* studies have looked at this question. | many, countless
+considerable | adj | đáng kể, khá lớn | The project required a *considerable* amount of money. | substantial, significant, large
+substantial | adj | đáng kể, lớn | There was a *substantial* increase in the number of visitors. | considerable, large, sizeable
+sufficient | adj | đủ | The rainfall is *sufficient* for growing rice. | enough, adequate
+adequate | adj | đủ, tạm ổn | Many homes did not have *adequate* heating. | sufficient, good enough
+excessive | adj | quá mức | *Excessive* use of water has lowered the level of the lake. | too much, more than necessary
+scarce | adj | khan hiếm | Fresh water is *scarce* on the island. | rare, in short supply, limited
+abundant | adj | dồi dào | Fish were once *abundant* in this river. | plentiful, in large quantities
+entire | adj | toàn bộ | The *entire* village was covered in ash. | whole, complete
+virtually | adv | gần như, hầu như | The disease has *virtually* disappeared from Europe. | almost, nearly, practically
+approximately | adv | xấp xỉ | The tunnel is *approximately* 50 kilometres long. | about, roughly, around
+merely | adv | chỉ, đơn thuần là | The change was not *merely* a question of money. | only, just, simply
+solely | adv | chỉ duy nhất | The decision was not based *solely* on cost. | only, exclusively
+barely | adv | hầu như không, vừa đủ | The writing on the stone was *barely* visible. | hardly, scarcely, only just
+hardly | adv | hầu như không (không phải "chăm chỉ") | There was *hardly* any difference between the two groups. | almost no, barely, scarcely
+seldom | adv | hiếm khi | These animals are *seldom* seen during the day. | rarely, hardly ever
+frequently | adv | thường xuyên | The machine *frequently* broke down. | often, regularly, repeatedly
+occasionally | adv | thỉnh thoảng | Wolves *occasionally* attack farm animals. | sometimes, from time to time
+gradually | adv | dần dần | The town *gradually* grew into a city. | slowly, little by little, over time
+roughly | adv | khoảng chừng, đại khái | *Roughly* half of the energy is lost as heat. | about, approximately
+likely | adj | có khả năng xảy ra | Older buildings are more *likely* to be damaged in an earthquake. | probable, expected to
+inevitable | adj | không thể tránh khỏi | Some mistakes are *inevitable* in a project of this size. | unavoidable, certain to happen
+potential | adj | tiềm năng, có thể xảy ra | The team studied the *potential* dangers of the new drug. | possible, future
+apparently | adv | có vẻ như, nghe nói là | The ship *apparently* sank in a storm, but no one is certain. | it seems that, seemingly
+precisely | adv | một cách chính xác | Nobody knows *precisely* when the temple was built. | exactly, accurately
+to some extent | phr | ở một mức độ nào đó | Personality is *to some extent* passed on from parents. | partly, in part, up to a point

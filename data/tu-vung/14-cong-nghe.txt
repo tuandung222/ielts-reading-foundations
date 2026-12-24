@@ -1,0 +1,32 @@
+# Công nghệ, máy móc và phát minh
+> Lịch sử một phát minh là chủ đề quen thuộc của Passage 1.
+invention | n | phát minh | The *invention* of the clock changed working life. | new device, creation
+device | n | thiết bị | The *device* is small enough to fit in a pocket. | tool, machine, gadget
+equipment | n | trang thiết bị (không đếm được) | The hospital needs new *equipment*. | tools, machines
+tool | n | công cụ | Early humans made *tools* from stone. | instrument, implement
+instrument | n | dụng cụ, nhạc cụ | The *instrument* measures air pressure. | tool, device
+machinery | n | máy móc (nói chung) | Farm *machinery* replaced horses. | machines, equipment
+engine | n | động cơ | The *engine* was too heavy for a small boat. | motor
+component | n | bộ phận, thành phần | Each *component* is tested before use. | part, element
+mechanism | n | cơ chế | The *mechanism* of the lock is very simple. | system, way something works
+technique | n | kỹ thuật, cách làm | The *technique* was invented by Italian glass makers. | method, way of doing
+method | n | phương pháp | This *method* saves both time and water. | way, approach, technique
+innovation | n | sự đổi mới, sáng kiến | The greatest *innovation* was the use of glass walls. | new idea, invention
+breakthrough | n | bước đột phá | The *breakthrough* came in 1928. | important discovery, major advance
+advance | n, v | tiến bộ; tiến lên | *Advances* in medicine have saved many lives. | progress, development
+progress | n | tiến triển | The team made slow *progress* in the first year. | advance, improvement
+version | n | phiên bản | An earlier *version* of the machine had only two wheels. | form, model
+operate | v | vận hành, hoạt động | One person can *operate* the crane. | run, work, control
+automatic | adj | tự động | The doors are *automatic*. | working by itself
+artificial | adj | nhân tạo | The plants grow under *artificial* light. | man-made, not natural
+digital | adj | kỹ thuật số | Most libraries now offer *digital* books. | electronic, online
+software | n | phần mềm | The *software* recognises faces. | computer programs
+data | n | dữ liệu | The *data* were collected over ten years. | information, facts, figures
+network | n | mạng lưới | The city has a large *network* of canals. | system of connected parts
+transmit | v | truyền | The disease is *transmitted* by insects. | send, pass on, spread
+signal | n, v | tín hiệu | The satellite sends a *signal* every second. | message, sign
+capture | v | bắt, thu được | The camera *captures* very fast movements. | catch, record, take
+display | v, n | trưng bày, hiển thị | The jewels are *displayed* in a glass case. | show, exhibit
+patent | n, v | bằng sáng chế | He received a *patent* for his design in 1885. | legal right to an invention
+obsolete | adj | lỗi thời | The new machine made the old ones *obsolete*. | out of date, no longer used
+commercial | adj | thương mại | The first *commercial* flight took place in 1914. | for business, for profit

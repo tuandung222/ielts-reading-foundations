@@ -1,0 +1,32 @@
+# Nghiên cứu và bằng chứng
+> Hầu như đề nào cũng có một bài nhắc tới thí nghiệm. Nhóm này giúp nhận ra ai làm gì, đo cái gì và tìm thấy gì.
+evidence | n | bằng chứng (không đếm được) | There is little *evidence* that the drug works. | proof, data, support
+hypothesis | n | giả thuyết | The team tested the *hypothesis* that colour affects appetite. | theory, idea to be tested
+theory | n | lý thuyết, học thuyết | His *theory* explained why the ice ages had happened. | explanation, model
+findings | n | kết quả tìm được | The *findings* were published in a medical journal. | results, conclusions, discoveries
+participant | n | người tham gia (nghiên cứu) | Each *participant* was asked to remember twenty words. | subject, volunteer
+sample | n | mẫu | The *sample* was too small to be reliable. | selected group, specimen
+survey | n | cuộc khảo sát | In a *survey* of 2,000 adults, half said they slept badly. | poll, questionnaire, study
+investigate | v | điều tra, nghiên cứu | The study *investigated* how babies learn to talk. | examine, look into, explore
+examine | v | xem xét, kiểm tra kỹ | Experts *examined* the bones under a microscope. | study, inspect, analyse
+observe | v | quan sát | She *observed* the gorillas for more than ten years. | watch, monitor, notice
+conduct | v | tiến hành | The experiment was *conducted* in a quiet room. | carry out, perform, do
+measure | v, n | đo; biện pháp | They *measured* the speed of the wind every hour. | calculate, record; step, action
+estimate | v, n | ước tính | Scientists *estimate* that the tree is 4,000 years old. | calculate roughly, put at
+indicate | v | cho thấy, chỉ ra | The marks on the wall *indicate* the height of the flood. | show, suggest, point to
+reveal | v | hé lộ, cho thấy | X-rays *revealed* another picture under the paint. | show, uncover, make known
+detect | v | phát hiện ra | Dogs can *detect* smells that humans cannot. | notice, discover, sense
+identify | v | nhận diện, xác định | Researchers have *identified* the gene that causes the disease. | recognise, find, pinpoint
+determine | v | xác định; quyết định | The temperature *determines* whether the eggs become male or female. | decide, establish, find out
+link | v, n | liên hệ, mối liên quan | Several studies *link* noise with poor sleep. | connect, associate, relate
+associate | v | liên hệ, gắn với | The disease is *associated* with dirty water. | connect, link
+correlation | n | tương quan (không có nghĩa là nguyên nhân) | There is a strong *correlation* between income and health. | relationship, link, connection
+reliable | adj | đáng tin cậy | Memory is not always a *reliable* guide to the past. | dependable, trustworthy, accurate
+accurate | adj | chính xác | The first maps of the coast were not very *accurate*. | correct, exact, precise
+valid | adj | có cơ sở, hợp lệ | The writer raises a *valid* point about safety. | sound, reasonable, legitimate
+significant | adj | đáng kể; có ý nghĩa | There was no *significant* difference between the groups. | important, considerable, marked
+experiment | n, v | thí nghiệm | In the first *experiment*, rats were given sweet water. | test, trial
+approach | n | cách tiếp cận | A different *approach* is needed to solve the problem. | method, way, strategy
+analyse | v | phân tích | They *analysed* soil from twelve farms. | examine, study in detail
+replicate | v | lặp lại (thí nghiệm) để kiểm chứng | Other laboratories failed to *replicate* the result. | repeat, reproduce, copy
+source | n | nguồn | Letters are an important *source* of information about the period. | origin, supply

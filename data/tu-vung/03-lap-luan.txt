@@ -1,0 +1,32 @@
+# Động từ nêu ý kiến và lập luận
+> Động từ cho biết người được nhắc tới tin, nghi ngờ hay bác bỏ điều gì. Dạng Yes/No/Not Given và nối tên người dựa hẳn vào nhóm này.
+claim | v | khẳng định (người viết chưa chắc đồng ý) | The company *claims* that its product is completely safe. | say, state, assert
+argue | v | lập luận rằng | Some economists *argue* that the tax hurts poor families. | maintain, contend, reason
+suggest | v | cho thấy; gợi ý rằng | The results *suggest* that sleep improves memory. | indicate, imply, point to
+imply | v | ngụ ý, hàm ý | The report *implies* that the accident could have been avoided. | suggest, hint
+maintain | v | khăng khăng cho rằng; duy trì, bảo trì | He *maintains* that the painting is a fake. | insist, argue; keep, preserve
+insist | v | quả quyết, nhất định đòi | She *insisted* that the figures were correct. | maintain, demand
+assume | v | cho là đúng, giả định | People often *assume* that expensive wine tastes better. | suppose, take for granted
+acknowledge | v | thừa nhận | The author *acknowledges* that the study was small. | admit, accept, recognise
+concede | v | miễn cưỡng thừa nhận | Critics *concede* that the plan has reduced traffic. | admit, acknowledge
+deny | v | phủ nhận | The factory *denied* that it had polluted the river. | reject, dispute
+dispute | v | tranh cãi, không công nhận | Several historians *dispute* this version of events. | question, challenge, disagree with
+challenge | v | phản bác, đặt lại vấn đề | New evidence *challenges* the old theory. | question, dispute, cast doubt on
+reject | v | bác bỏ, từ chối | Most scientists at the time *rejected* his idea. | turn down, dismiss, refuse to accept
+dismiss | v | gạt đi, coi là không đáng xét | Her warning was *dismissed* as nonsense. | reject, ignore, brush aside
+criticise | v | phê phán | The design was *criticised* for being too expensive. | find fault with, attack
+advocate | v | ủng hộ, cổ vũ (một chủ trương) | Many doctors *advocate* walking for thirty minutes a day. | support, recommend, promote
+emphasise | v | nhấn mạnh | The report *emphasises* the importance of clean water. | stress, highlight, underline
+highlight | v | làm nổi bật | The survey *highlights* the gap between rich and poor areas. | emphasise, draw attention to
+propose | v | đề xuất | In 1915 he *proposed* that the continents had once been joined. | put forward, suggest
+conclude | v | kết luận | The researchers *concluded* that the diet had no effect. | decide, come to the view that
+predict | v | dự đoán | Experts *predicted* that the city would run out of water. | forecast, expect, foresee
+speculate | v | phỏng đoán (thiếu bằng chứng) | Some writers *speculate* that the king was murdered. | guess, theorise
+demonstrate | v | chứng minh, cho thấy rõ | The experiment *demonstrated* that crows can solve problems. | show, prove, illustrate
+confirm | v | xác nhận | Later tests *confirmed* the result. | support, verify, prove
+contradict | v | mâu thuẫn với | The new data *contradict* what the textbooks say. | go against, conflict with
+regard | v | coi, xem là | The bridge is *regarded* as his greatest work. | consider, see, view
+attribute | v | quy cho (nguyên nhân, tác giả) | She *attributes* her success to hard work. | put down to, credit to
+object | v | phản đối | Local people *objected* to the building of the dam. | oppose, protest against
+sceptical | adj | hoài nghi | Many teachers were *sceptical* about the new method. | doubtful, unconvinced
+controversial | adj | gây tranh cãi | The decision to move the statue was highly *controversial*. | disputed, much debated

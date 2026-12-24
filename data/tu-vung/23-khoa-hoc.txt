@@ -1,0 +1,32 @@
+# Vật lý, không gian và phép đo
+> Từ mô tả hiện tượng, hình dạng, khoảng cách và sự chuyển động.
+universe | n | vũ trụ | The *universe* contains billions of galaxies. | all of space, cosmos
+planet | n | hành tinh | The *planet* has no atmosphere. | world, body moving round a star
+satellite | n | vệ tinh | The *satellite* takes pictures of the ice. | object that moves round a planet
+orbit | n, v | quỹ đạo; bay quanh | The station *orbits* the Earth sixteen times a day. | circle, go round
+gravity | n | trọng lực | Plants use *gravity* to decide which way to grow. | force that pulls things down
+telescope | n | kính thiên văn | The *telescope* is on a high mountain. | instrument for looking at far objects
+microscope | n | kính hiển vi | The cells can only be seen under a *microscope*. | instrument for looking at tiny objects
+explore | v | khám phá, tìm hiểu | The book *explores* the history of sleep. | look into, examine, travel through
+exploration | n | sự thám hiểm | Space *exploration* is extremely expensive. | travel to unknown places
+phenomenon | n | hiện tượng | The *phenomenon* was first described by sailors. | event, thing that happens
+visible | adj | nhìn thấy được | The wall is *visible* from the hill. | that can be seen, clear
+invisible | adj | không nhìn thấy được | The gas is *invisible* and has no smell. | that cannot be seen, hidden
+distance | n | khoảng cách | The birds fly a *distance* of 11,000 kilometres. | length, space between
+height | n | chiều cao | The tree can reach a *height* of ninety metres. | how tall something is
+width | n | chiều rộng | The *width* of the street was fixed by law. | how wide something is
+weight | n | cân nặng, trọng lượng | The bridge could not carry the *weight* of the train. | heaviness, load
+speed | n, v | tốc độ | The *speed* of the machine can be changed. | rate, pace
+rate | n | tốc độ, tỉ lệ | The *rate* of growth has slowed. | speed, percentage
+pressure | n | áp lực, áp suất | Water *pressure* increases with depth. | force; stress
+force | n, v | lực; ép buộc | The *force* of the wind bent the tower. | power, strength; make someone do
+wave | n | sóng | Sound travels through the air in *waves*. | regular movement
+particle | n | hạt (rất nhỏ) | Smoke *particles* damage the lungs. | very small piece
+reflect | v | phản chiếu; phản ánh | White roofs *reflect* sunlight. | send back; show
+rotate | v | xoay, luân phiên | The upper part of the building *rotates*. | turn, spin
+shrink | v | co lại, thu nhỏ | Wool *shrinks* in hot water. | become smaller, reduce
+stretch | v | kéo dài, trải dài | The desert *stretches* for 900 kilometres. | extend, spread
+float | v | nổi, trôi | Ice *floats* because it is less dense than water. | stay on the surface
+sink | v | chìm | The ship *sank* in two hours. | go down below the surface
+balance | n, v | sự cân bằng | The new species upset the *balance* of nature. | equal state, stability
+calculate | v | tính toán | He *calculated* the size of the Earth. | work out, measure

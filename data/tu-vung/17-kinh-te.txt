@@ -1,0 +1,32 @@
+# Kinh tế, kinh doanh và lao động
+> Từ dùng trong bài về công ty, người tiêu dùng, quảng cáo và việc làm.
+economy | n | nền kinh tế | The island's *economy* depends on fishing. | system of trade and industry
+industry | n | ngành công nghiệp, ngành | The fashion *industry* uses huge amounts of water. | business, sector
+profit | n | lợi nhuận | The shop made a *profit* in its first year. | money gained, earnings
+revenue | n | doanh thu | Ticket sales are the museum's main source of *revenue*. | income, money received
+income | n | thu nhập | Families on a low *income* spend a larger share of it on food. | earnings, money earned
+expense | n | chi phí | Heating is the largest *expense* in winter. | cost, spending
+expenditure | n | khoản chi, mức chi tiêu | Government *expenditure* on schools has fallen. | spending
+afford | v | đủ tiền để mua | Most families could not *afford* a car. | have enough money for
+affordable | adj | giá phải chăng | The city needs more *affordable* homes. | cheap, reasonably priced
+purchase | v, n | mua | Customers *purchase* more when music is slow. | buy
+goods | n | hàng hóa | The *goods* were sent by sea. | products, items for sale
+product | n | sản phẩm | The *product* failed because of its name. | item, goods
+consumer | n | người tiêu dùng | *Consumers* prefer simple packaging. | buyer, customer, shopper
+retail | n, adj | bán lẻ | The *retail* price is twice the cost of production. | selling to the public
+brand | n | thương hiệu | Shoppers trust a well-known *brand*. | make, name of a product
+advertise | v | quảng cáo | The drink was *advertised* as a medicine. | promote, publicise
+promote | v | quảng bá; thúc đẩy; thăng chức | The campaign *promotes* healthy eating. | encourage, advertise, support
+compete | v | cạnh tranh | Small shops cannot *compete* with large ones. | try to beat others
+rival | n, adj | đối thủ | The company bought its main *rival*. | competitor, opponent
+invest | v | đầu tư | The firm *invested* heavily in new machines. | put money into
+fund | v, n | cấp vốn; quỹ | The research was *funded* by the government. | pay for, finance
+wealthy | adj | giàu có | Only *wealthy* people could buy sugar. | rich, well off
+poverty | n | sự nghèo đói | Education can lift families out of *poverty*. | being poor, lack of money
+employee | n | nhân viên | *Employees* who slept well made fewer mistakes. | worker, member of staff
+employ | v | thuê; sử dụng (phương pháp) | The factory *employed* 600 women. | hire; use
+workforce | n | lực lượng lao động | A third of the *workforce* is over fifty. | workers, staff
+labour | n | lao động, nhân công | *Labour* was cheaper in the villages. | work, workers
+wage | n | tiền công | *Wages* rose faster than prices. | pay, earnings
+productivity | n | năng suất | Shorter hours can improve *productivity*. | output per worker, efficiency
+output | n | sản lượng | The factory doubled its *output* in two years. | production, amount produced

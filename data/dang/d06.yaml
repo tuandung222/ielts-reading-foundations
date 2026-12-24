@@ -1,0 +1,20 @@
+title: Three people who improved the clock
+minutes: 7
+paras:
+  - |
+    The mechanical clocks of the Middle Ages were impressive machines, but they could be wrong by a quarter of an hour a day. The first great improvement came in 1656, when the Dutch scientist Christiaan Huygens built a clock controlled by a swinging pendulum. Galileo had already noticed that a pendulum swings very regularly, but he never completed a working clock. Huygens's design reduced the error to less than a minute a day.
+  - |
+    A pendulum is useless on a moving ship, and sailors badly needed an accurate clock in order to work out how far east or west they had travelled. The British government offered a large prize for a solution. John Harrison, a carpenter who had taught himself to make clocks, worked on the problem for most of his life. On a voyage to Jamaica that began in 1761, his fourth sea clock, which looked like a large pocket watch, lost only a few seconds. Even so, he had to struggle for years to receive the money he was owed.
+  - |
+    The next leap forward came from a telephone company. In 1927 Warren Marrison, an engineer at Bell Laboratories in the United States, built a clock that used the vibrations of a quartz crystal. He had not been trying to change the way people told the time. His job was to find a reliable standard for radio and telephone signals. Decades later, when the technology had become small and cheap, quartz took over the watch industry.
+groups:
+  - type: feature
+    note: You may use any letter more than once.
+    options: ["Christiaan Huygens", "John Harrison", "Warren Marrison"]
+    items:
+      - {q: "He made his invention while working on a different problem.", a: C, ev: "He had not been trying to change the way people told the time", why: "Việc của ông là tìm chuẩn cho tín hiệu radio và điện thoại, đồng hồ là kết quả đi kèm.", pp: [[a different problem, "a reliable standard for radio and telephone signals"]]}
+      - {q: "He had difficulty in obtaining a reward.", a: B, ev: "he had to struggle for years to receive the money he was owed", why: "Reward là giải thưởng mà chính phủ hứa trả.", pp: [[had difficulty, had to struggle], [obtaining a reward, receive the money he was owed]]}
+      - {q: "He succeeded in using a principle that someone else had noticed earlier.", a: A, ev: "Galileo had already noticed that a pendulum swings very regularly, but he never completed a working clock", why: "Tên Galileo có trong bài nhưng không có trong danh sách. Người dùng được ý đó để làm ra đồng hồ là Huygens.", pp: [[someone else had noticed earlier, Galileo had already noticed]]}
+      - {q: "He had no formal training in his field.", a: B, ev: "a carpenter who had taught himself to make clocks", why: "Tự học nghề nghĩa là không được đào tạo bài bản.", pp: [[no formal training, had taught himself]]}
+      - {q: "His work affected ordinary products only many years later.", a: C, ev: "Decades later, when the technology had become small and cheap, quartz took over the watch industry", why: "Decades later là nhiều chục năm sau, ordinary products là đồng hồ đeo tay.", pp: [[many years later, decades later]]}
+gloss: {pendulum: con lắc, swinging: đung đưa, carpenter: thợ mộc, voyage: chuyến đi biển, struggle: chật vật, owed: đáng được nhận, leap forward: bước nhảy vọt, vibrations: dao động, quartz crystal: tinh thể thạch anh, took over: chiếm lĩnh, mechanical: cơ khí}

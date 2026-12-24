@@ -1,0 +1,45 @@
+title: Learning that lasts
+minutes: 20
+paras:
+  - |
+    In 1880 a German scholar named Hermann Ebbinghaus shut himself in a room and began to memorise nonsense. He had made up more than two thousand meaningless syllables, such as "wid" and "zof", so that nothing he already knew could help him. He was his own and only subject. He learned lists of these syllables by heart, waited, and measured how much time he saved when he learned the same list again. The results, published in 1885, showed that forgetting is not a steady process. More than half of what he had learned was gone within about an hour. After that, the loss became slower and slower, and what was still there after a day was mostly still there after a week.
+  - |
+    Ebbinghaus also noticed something more encouraging. Repetition brought the memory back, but its effect depended on timing. A list that he had gone over many times in one day was forgotten sooner than a list to which he had given the same number of repetitions spread over three days. This has been confirmed so often since that few findings in psychology are more secure. In 2008 a team led by Nicholas Cepeda taught facts to more than 1,350 people over the internet, let them review the facts once after a gap, and tested them up to a year later. There was no single best gap. For a test in a week's time, a review after a day or two was ideal. For a test in a year's time, it was better to wait for about three weeks.
+  - |
+    If timing is the first principle of lasting memory, effort is the second. Most students prepare for an examination by reading their notes again. In an experiment at Washington University in St Louis, Henry Roediger and Jeffrey Karpicke asked one group to read a short text four times. Another group read it once and then tried three times to write down everything that they could remember, without looking back. When both were tested after five minutes, the readers did slightly better. A week later the position was reversed. Those who had practised remembering could recall 61 per cent of the text, the others only 40 per cent. Taking a test, it seems, does not merely measure what is in the memory. It changes it.
+  - |
+    A third principle is variety. In 2008 Nate Kornell and Robert Bjork showed volunteers paintings by twelve artists whose work was not well known. Some artists were presented in blocks, six pictures by the same person one after another. The works of others were mixed together. The volunteers were then shown new paintings and asked who had made them. They were more successful with the artists whose work had been mixed. Seeing different styles side by side had apparently taught them what made each one distinct.
+  - |
+    The most revealing part of that study came at the end. The volunteers were asked which method had helped them more, and most of them chose the blocks, even though their own results had just shown the opposite. Bjork believes that this is the central problem of learning. Reading a page for the third time feels easy, and we take that ease as a sign that we know the material. In fact we have only learned to recognise it. Methods that work feel slow and are full of mistakes. He calls them "desirable difficulties", and he suspects that many people give them up because of the very effort that makes them effective.
+  - |
+    How far can these principles be taken? They have been tested mainly with facts, words and pictures, and with volunteers who had little reason to care about them. A teacher with thirty pupils has other things to think about, such as whether anyone is interested. Nor do the methods replace understanding, since a person can practise remembering something that makes no sense at all, as Ebbinghaus proved. Used with care, however, they cost nothing. A student who closes the book, asks what it said, and does so again two days later is making better use of an hour than one who reads it twice with a coloured pen.
+groups:
+  - type: info
+    note: You may choose any paragraph more than once.
+    options: [A, B, C, D, E, F]
+    items:
+      - {q: "a mention of the limits of the research", a: F, ev: "They have been tested mainly with facts, words and pictures", why: "How far can these principles be taken? báo hiệu đoạn nói về giới hạn.", pp: [[limits, how far can these principles be taken]]}
+      - {q: "a description of material that was specially created for a study", a: A, ev: "He had made up more than two thousand meaningless syllables", why: "Made up ở đây là tự đặt ra.", pp: [[specially created, made up]]}
+      - {q: "an explanation of why people prefer methods that do not work well", a: E, ev: "Reading a page for the third time feels easy, and we take that ease as a sign that we know the material", why: "Vì thấy dễ nên tưởng là đã thuộc."}
+      - {q: "a result that changed when the test was given later", a: C, ev: "A week later the position was reversed", why: "Sau năm phút nhóm đọc lại hơn, sau một tuần thì ngược lại.", pp: [[changed, was reversed], [later, a week later]]}
+      - {q: "advice about timing that depends on the date of a test", a: B, ev: "For a test in a week's time, a review after a day or two was ideal", why: "Khoảng cách ôn tùy vào ngày thi: một tuần thì ôn sau một hai ngày, một năm thì sau khoảng ba tuần."}
+  - type: feature
+    note: You may use any letter more than once.
+    options: ["Hermann Ebbinghaus", "Nicholas Cepeda", "Roediger and Karpicke", "Kornell and Bjork"]
+    items:
+      - {q: "They found that people can be wrong about which method helps them.", a: D, ev: "most of them chose the blocks, even though their own results had just shown the opposite", why: "Người tham gia chọn cách xem theo khối dù kết quả của chính họ cho thấy ngược lại.", pp: [[wrong, shown the opposite]]}
+      - {q: "The research was carried out on one person.", a: A, ev: "He was his own and only subject", why: "Subject ở đây là người được thí nghiệm, không phải môn học hay chủ đề.", pp: [[one person, his own and only subject]]}
+      - {q: "They compared reading with trying to remember.", a: C, ev: "tried three times to write down everything that they could remember, without looking back", why: "Một nhóm đọc bốn lần, nhóm kia đọc một lần rồi tự nhớ lại."}
+      - {q: "The participants were taught online.", a: B, ev: "taught facts to more than 1,350 people over the internet", why: "Over the internet là online.", pp: [[online, over the internet]]}
+  - type: summary
+    form: summary
+    limit: ONE WORD ONLY
+    title: Desirable difficulties
+    text: |
+      When people read a text several times, it begins to feel {}. They believe that they know it, but they are only able to {} it. Better methods seem slow, and learners make many {}. For this reason, people often stop using them. According to the writer, one advantage is that these methods cost {}.
+    items:
+      - {a: [easy], ev: "Reading a page for the third time feels easy", why: "Sau feel cần tính từ. Ease là danh từ nên không vừa.", pp: [[several times, for the third time]]}
+      - {a: [recognise, recognize], ev: "we have only learned to recognise it", why: "Nhận ra khác với nhớ lại (recall, remember). Đây là ý chính của đoạn."}
+      - {a: [mistakes], ev: "are full of mistakes", why: "Many đi với danh từ số nhiều.", pp: [[many, full of]]}
+      - {a: [nothing], ev: "Used with care, however, they cost nothing", why: "Đoạn cuối, sau however."}
+gloss: {scholar: học giả, memorise: học thuộc, nonsense: thứ vô nghĩa, made up: tự đặt ra, syllables: âm tiết, meaningless: vô nghĩa, by heart: thuộc lòng, encouraging: đáng mừng, repetition: sự lặp lại, gone over: ôn lại, spread over: trải ra trong, secure: chắc chắn, review: ôn lại, gap: khoảng cách, ideal: lý tưởng, reversed: đảo ngược, volunteers: tình nguyện viên, blocks: khối, side by side: cạnh nhau, revealing: cho biết nhiều điều, ease: sự dễ dàng, desirable: đáng mong muốn, suspects: ngờ rằng, the very effort: chính sự vất vả đó, pupils: học sinh, makes no sense: vô nghĩa, slightly: một chút}
