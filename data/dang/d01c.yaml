@@ -1,0 +1,91 @@
+title: "Chocolate: from drink to bar"
+minutes: 10
+paras:
+  - |
+    For most of its long history, chocolate was something to drink, not something to eat. The Maya and, later, the Aztecs crushed the roasted seeds of the cacao tree and mixed them with water, chilli and other spices. The result was bitter, with a thick foam on top. These seeds, or beans, were so highly valued that the Aztecs also used them as money.
+  - |
+    Spanish travellers carried the drink home in the sixteenth century. There it was sweetened with sugar and spread slowly through the courts of Europe. It is often said that Europeans fell in love with chocolate at once, but in fact, for more than two hundred years, it remained a luxury that only the rich could afford. It was also heavy. Roughly half of a cacao bean is fat, known as cocoa butter, which made the drink oily and hard to digest.
+  - |
+    In 1828 the van Houten company of Amsterdam patented a press that squeezed much of the butter out of the roasted beans. What remained could be ground into a fine powder, cocoa, which mixed easily with water or milk. The van Houtens were trying to make a better drink, and they succeeded. They could not have guessed that the butter removed by their machine, at first an unwanted by-product, would turn out to matter more.
+  - |
+    In 1847 the English firm of Fry and Sons found that if some of this butter was melted and stirred back into cocoa powder and sugar, the mixture could be poured into a mould, where it cooled into a solid bar. The first bars were dark, bitter and rather rough in the mouth. Milk chocolate came later still, in 1875, when Daniel Peter in Switzerland managed to combine chocolate with condensed milk. Four years later another Swiss maker, Rodolphe Lindt, built a machine that stirred liquid chocolate for many hours until it was perfectly smooth.
+  - |
+    Within about fifty years, then, a drink for kings had become a snack that a factory worker could afford. It is tempting to give the credit to a few clever inventors. Yet none of them could have succeeded without cheap sugar, steam-powered factories and railways. Chocolate as we know it is not so much an invention as a product of the industrial age.
+vi:
+  - "Trong phần lớn lịch sử lâu dài của mình, sô-cô-la là thứ để uống chứ không phải để ăn. Người Maya, và về sau là người Aztec, nghiền hạt đã rang của cây ca cao rồi trộn với nước, ớt và các gia vị khác. Thứ nước thu được có vị đắng, bên trên phủ một lớp bọt dày. Loại hạt này, còn gọi là hạt đậu ca cao, quý tới mức người Aztec còn dùng nó làm tiền."
+  - "Những người Tây Ban Nha đi xa mang thứ đồ uống này về nước vào thế kỷ 16. Ở đó nó được thêm đường cho ngọt rồi lan chậm qua các triều đình châu Âu. Người ta hay nói rằng người châu Âu mê sô-cô-la ngay lập tức, nhưng trên thực tế, suốt hơn hai trăm năm, nó vẫn là món xa xỉ chỉ người giàu mới mua nổi. Nó cũng nặng bụng. Khoảng một nửa hạt ca cao là chất béo, gọi là bơ ca cao, khiến thứ đồ uống này nhiều dầu và khó tiêu."
+  - "Năm 1828, công ty van Houten ở Amsterdam đăng ký sáng chế một máy ép, ép được phần lớn bơ ra khỏi hạt đã rang. Phần còn lại có thể nghiền thành một thứ bột mịn là bột ca cao, dễ hòa với nước hoặc sữa. Nhà van Houten muốn làm ra một thứ đồ uống ngon hơn, và họ đã thành công. Họ không thể ngờ rằng phần bơ bị máy của họ ép ra, lúc đầu là một phụ phẩm không ai cần, rồi sẽ thành thứ quan trọng hơn."
+  - "Năm 1847, hãng Fry and Sons của Anh phát hiện rằng nếu đun chảy một phần bơ này rồi khuấy trở lại vào bột ca cao và đường thì hỗn hợp có thể đổ vào khuôn, ở đó nó nguội lại thành một thanh rắn. Những thanh đầu tiên có màu sẫm, vị đắng và khá sạn trong miệng. Sô-cô-la sữa còn ra đời muộn hơn nữa, vào năm 1875, khi Daniel Peter ở Thụy Sĩ tìm được cách kết hợp sô-cô-la với sữa đặc. Bốn năm sau, một nhà sản xuất Thụy Sĩ khác là Rodolphe Lindt chế tạo một chiếc máy khuấy sô-cô-la lỏng suốt nhiều giờ cho tới khi nó mịn hoàn toàn."
+  - "Như vậy, chỉ trong khoảng năm mươi năm, một thứ đồ uống của vua chúa đã thành món ăn vặt mà một công nhân nhà máy cũng mua nổi. Người ta dễ muốn ghi công cho vài nhà phát minh tài giỏi. Thế nhưng không ai trong số họ có thể thành công nếu thiếu đường giá rẻ, các nhà máy chạy bằng hơi nước và đường sắt. Sô-cô-la như ngày nay là sản phẩm của thời đại công nghiệp nhiều hơn là một phát minh."
+groups:
+  - type: mc
+    items:
+      - q: "What point does the writer make about chocolate after it reached Europe?"
+        o:
+          - "It kept the taste that it had had in America."
+          - "It quickly became popular with people of all classes."
+          - "It was used at first mainly as a medicine."
+          - "It stayed out of reach of ordinary people for a long time."
+        a: "D"
+        ev: "it remained a luxury that only the rich could afford"
+        why: "B là ý mà người ta hay nói (It is often said), và người viết bác ý đó ngay sau chữ but. Ý của người viết nằm sau in fact: hơn hai trăm năm chỉ người giàu mua nổi. A trái với bài vì ở châu Âu người ta thêm đường. C không có trong bài."
+        pp: [["out of reach of ordinary people", "a luxury that only the rich could afford"], ["for a long time", "for more than two hundred years"]]
+      - q: "The press patented in 1828 was intended to"
+        o:
+          - "improve chocolate as a drink."
+          - "produce chocolate that could be eaten."
+          - "find a use for cocoa butter."
+          - "allow chocolate to be mixed with milk for the first time."
+        a: "A"
+        ev: "The van Houtens were trying to make a better drink"
+        why: "Câu hỏi hỏi mục đích lúc đầu (intended to), không hỏi điều xảy ra về sau. B là kết quả mười chín năm sau, điều mà nhà van Houten không thể ngờ (could not have guessed). C trái với bài: bơ lúc đầu là phụ phẩm không ai cần. D thêm ý for the first time mà bài không nói."
+        pp: [["was intended to", "were trying to"], ["improve chocolate as a drink", "make a better drink"]]
+      - q: "Why does the writer describe cocoa butter as 'an unwanted by-product'?"
+        o:
+          - "to explain why cocoa powder was cheap"
+          - "to show that the new press worked badly"
+          - "to stress how unexpected its later importance was"
+          - "to suggest that the van Houtens were careless"
+        a: "C"
+        ev: "at first an unwanted by-product, would turn out to matter more"
+        why: "Cụm at first đặt cạnh would turn out to matter more tạo thế đối lập: lúc đầu bị bỏ đi, về sau lại quan trọng hơn. Người viết nhắc chi tiết này để nhấn vào sự bất ngờ đó. B trái với bài vì máy ép đạt đúng mục đích (they succeeded). A và D không có trong bài."
+        pp: [["later importance", "would turn out to matter more"], ["unexpected", "could not have guessed"]]
+      - q: "What is the writer's main point in the passage as a whole?"
+        o:
+          - "Chocolate was valued more highly in America than it ever was in Europe."
+          - "Chocolate for eating appeared late and depended on more than the ideas of a few individuals."
+          - "The modern chocolate bar was the achievement of a few clever inventors."
+          - "Swiss makers deserve most of the credit for modern chocolate."
+        a: "B"
+        ev: "Chocolate as we know it is not so much an invention as a product of the industrial age"
+        why: "Câu mở bài nói sô-cô-la vốn là đồ uống, câu kết nói thanh sô-cô-la là sản phẩm của thời đại công nghiệp. B gom được cả hai ý. C là ý mà người viết nêu ra để bác (It is tempting ... Yet). D chỉ đúng với hai câu ở đoạn 4, quá hẹp so với cả bài. A là một phép so sánh bài không hề làm."
+        pp: [["depended on more than the ideas of a few individuals", "none of them could have succeeded without"], ["appeared late", "For most of its long history ... something to drink"]]
+  - type: mc2
+    items:
+      - q: "Which TWO statements about the chocolate bars of 1847 are made in the passage?"
+        o:
+          - "They contained milk."
+          - "They were made by a company in England."
+          - "They felt smooth in the mouth."
+          - "They included fat that had been pressed out of cacao beans."
+          - "They cost less than cocoa powder."
+        a: ["B", "D"]
+        ev: ["In 1847 the English firm of Fry and Sons found", "some of this butter was melted and stirred back into cocoa powder and sugar"]
+        why: "Xét từng phương án như một câu True, False, Not Given. A và C trái với bài: sữa tới năm 1875 mới được thêm vào, còn độ mịn là nhờ máy của Lindt, các thanh đầu tiên thì rather rough. Đây là bẫy ghép nhầm mốc thời gian. E không có trong bài. This butter ở D chính là phần bơ bị máy ép lấy ra ở đoạn 3."
+        pp: [["a company in England", "the English firm"], ["fat that had been pressed out", "this butter ... squeezed much of the butter out"]]
+gloss:
+  roasted: "đã rang"
+  spices: "gia vị"
+  foam: "bọt"
+  sweetened: "được làm cho ngọt"
+  courts: "triều đình"
+  luxury: "món xa xỉ"
+  digest: "tiêu hóa"
+  squeezed: "ép, vắt"
+  ground: "được nghiền (quá khứ của grind)"
+  by-product: "phụ phẩm"
+  stirred: "khuấy"
+  mould: "cái khuôn"
+  condensed milk: "sữa đặc"
+  tempting: "dễ khiến người ta muốn làm"
+  give the credit to: "ghi công cho"

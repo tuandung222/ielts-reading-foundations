@@ -12,8 +12,8 @@ WORDS = [(g["id"], w) for g in GROUPS for w in g["tu"]]
 
 
 def test_so_luong():
-    assert len(GROUPS) == 26
-    assert sorted(ORDER) == list(range(1, 27))
+    assert len(GROUPS) == 40
+    assert sorted(ORDER) == list(range(1, 41))
     assert {len(g["tu"]) for g in GROUPS} == {30}
 
 

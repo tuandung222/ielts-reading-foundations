@@ -4,14 +4,15 @@ Giáo trình tiếng Việt về IELTS Academic Reading, dành cho người đan
 
 ## Nội dung
 
-- **780 từ và cụm từ** chia 26 nhóm. Mỗi nhóm có nghĩa, câu ví dụ, cách nói khác, chỗ dễ nhầm và một đoạn văn dùng chính các từ đó. Thẻ ôn tự xếp lịch theo ngày.
-- **Kỹ năng với từ**: nhận ra ý được viết lại, đoán nghĩa, cấu tạo từ, từ quen mà nghĩa lạ.
-- **Đọc câu dài**: tám cấu trúc hay gây lạc.
-- **11 dạng câu hỏi**, mỗi dạng một bài giảng có ví dụ giải từng bước và một bài tập có chữa.
-- **6 bài đọc tăng dần** từ 4.5 tới 6.5, có bản dịch, và **2 đề đủ 40 câu** làm trong 60 phút.
-- **Lộ trình** 3, 7 và 14 ngày.
+- **1.200 từ và cụm từ** chia 40 nhóm. Mỗi nhóm có nghĩa, câu ví dụ, cách nói khác, chỗ dễ nhầm và một đoạn văn dùng chính các từ đó. Thẻ ôn tự xếp lịch theo ngày.
+- **6 bài về cách xử lý từ**: nhận ra ý được viết lại, đoán nghĩa, cấu tạo từ, từ quen mà nghĩa lạ, cặp từ dễ nhầm, cụm từ đi liền nhau.
+- **11 bài kỹ năng đọc**: từ đọc lướt, đọc quét, câu chủ đề tới cách tách một câu dài.
+- **11 dạng câu hỏi**, mỗi dạng một bài giảng có ví dụ giải từng bước và ba bài tập khó dần.
+- **6 bài chiến thuật**: chia giờ, bẫy, thi trên máy, chép đáp án, xử lý bài khó, chữa đề.
+- **12 bài đọc tăng dần** từ 4.5 tới 6.5 và **4 đề đủ 40 câu** làm trong 60 phút.
+- **Lộ trình** 3 ngày, 7 ngày, 14 ngày và 4 tuần.
 
-Mọi câu hỏi đều có câu trích làm bằng chứng, lời giải thích và bảng đối chiếu cách nói trong đề với cách nói trong bài. Tiến độ lưu trong trình duyệt, không gửi đi đâu.
+Mọi câu hỏi đều có câu trích làm bằng chứng và lời giải thích, phần lớn có thêm bảng đối chiếu cách nói trong đề với cách nói trong bài. Mọi bài đọc đều có bản dịch từng đoạn. Tiến độ lưu trong trình duyệt, không gửi đi đâu.
 
 Bắt đầu từ [docs/index.md](docs/index.md).
 

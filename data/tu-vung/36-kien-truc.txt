@@ -1,0 +1,32 @@
+# Kiến trúc, xây dựng
+> Bài đọc về một công trình nổi tiếng, nhà ở truyền thống hay kỹ thuật xây dựng thường đi kèm dạng dán nhãn sơ đồ. Muốn điền đúng nhãn thì phải biết tên các bộ phận của tòa nhà.
+dwelling | n | nơi ở, nhà ở | The earliest *dwellings* in the valley were made of mud and grass. | home, house, place to live
+premises | n | nhà và đất của một cơ sở (cửa hàng, công ty, trường) | The company moved to larger *premises* near the station. | buildings, site
+property | n | nhà đất, tài sản; tính chất | *Property* in the city centre is too expensive for most families. | buildings and land, real estate; quality
+skyscraper | n | nhà chọc trời | The first *skyscrapers* were built in Chicago in the 1880s. | very tall building, tower
+storey | n | tầng (nhà) | The new library has four *storeys* and a roof garden. | floor, level
+landmark | n | công trình nổi bật, dễ nhận ra; cột mốc | The Eiffel Tower is the best-known *landmark* in Paris. | famous building; milestone
+site | n | địa điểm, khu đất; công trường | Workers on the building *site* must wear helmets. | location, place
+blueprint | n | bản vẽ thiết kế; kế hoạch chi tiết | The builders followed the architect's *blueprint* exactly. | plan, design, drawing
+layout | n | cách bố trí, sơ đồ mặt bằng | The *layout* of the house puts the kitchen at the centre. | arrangement, plan
+facade | n | mặt tiền; vẻ bề ngoài | The *facade* of the theatre faces the main square. | front; outward appearance
+pillar | n | cột, trụ | Four stone *pillars* hold up the roof of the temple. | column, post, support
+beam | n | xà, dầm; tia sáng | Thick wooden *beams* run across the room and carry the floor above. | bar, long support; ray
+arch | n | vòm cuốn, cổng vòm | The Romans used stone *arches* to build bridges. | curved structure
+dome | n | mái vòm tròn | The *dome* of the cathedral can be seen across the city. | rounded roof
+ceiling | n | trần nhà; mức trần | The rooms have high *ceilings* and large windows. | top of a room; upper limit
+corridor | n | hành lang | A long *corridor* connects the two wings of the hospital. | passage, hallway
+courtyard | n | sân trong | All the rooms open onto a *courtyard* in the middle of the house. | inner yard, enclosed yard
+concrete | n, adj | bê tông; cụ thể | The bridge is made of steel and *concrete*. | building material; specific, definite
+cement | n | xi măng | *Cement* is mixed with sand, stones and water to make concrete. | grey powder that hardens
+marble | n | đá cẩm thạch, đá hoa | The floor of the palace is made of white *marble*. | hard decorative stone
+vertical | adj | thẳng đứng | *Vertical* posts carry the weight of the roof down to the ground. | upright, straight up
+horizontal | adj | nằm ngang | A *horizontal* beam rests on top of the two posts. | level, flat
+rigid | adj | cứng, không uốn được; cứng nhắc | A *rigid* building may break when the ground shakes. | stiff, inflexible; strict
+erect | v | dựng lên, xây | The workers *erected* a steel frame in only six weeks. | build, put up, construct
+reinforce | v | gia cố; củng cố | Steel bars are used to *reinforce* the concrete walls. | strengthen, support
+dismantle | v | tháo dỡ | The wooden house was *dismantled* and rebuilt in a museum. | take apart, take down
+insulate | v | cách nhiệt, cách âm, cách điện | Thick walls *insulate* the house against the winter cold. | protect from heat, cold or sound
+ventilation | n | sự thông gió | Good *ventilation* keeps the air inside the building fresh. | air flow, supply of fresh air
+crack | n, v | vết nứt; nứt | After the earthquake, long *cracks* appeared in the walls. | split, narrow gap; break
+occupy | v | ở, sử dụng (nhà, phòng); chiếm | The same family has *occupied* the house for sixty years. | live in, use; take up, take over

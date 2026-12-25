@@ -1,0 +1,32 @@
+# Luật, chính quyền
+> Bài đọc về giao thông, môi trường, y tế hay giáo dục thường có đoạn kể nhà nước đã làm gì: ra luật, cấm, phạt, đánh thuế, trợ cấp. Nhóm này giúp đọc đúng ai quyết định và quyết định ấy bắt buộc tới mức nào.
+state | n, v | nhà nước, bang, trạng thái; nêu rõ, tuyên bố | In many countries the *state* pays for primary education. | government, nation, condition; say
+parliament | n | quốc hội, nghị viện | The new law must be approved by *parliament*. | national law-making body
+council | n | hội đồng (thành phố, địa phương) | The city *council* decided to close the road to cars. | local government, committee
+minister | n | bộ trưởng | The health *minister* promised to build three new hospitals. | senior member of the government
+official | n, adj | quan chức, viên chức; chính thức | Government *officials* visited the factory to check its safety. | officer, representative; formal, approved
+democracy | n | nền dân chủ; nước dân chủ | In a *democracy*, people choose their leaders by voting. | government by the people
+election | n | cuộc bầu cử | The party lost the *election*, and a new government was formed. | vote, poll
+vote | v, n | bỏ phiếu; lá phiếu, cuộc bỏ phiếu | In 1893 women in New Zealand won the right to *vote*. | choose in an election; ballot
+bill | n | dự luật; hóa đơn | The *bill* became law after a long debate in parliament. | proposed law, draft law; invoice
+reform | n, v | cải cách | The *reform* of the tax system made it much simpler. | improvement, change; improve
+abolish | v | bãi bỏ, xóa bỏ | Britain *abolished* slavery in most of its colonies in the 1830s. | end, get rid of, scrap
+legal | adj | hợp pháp; thuộc về pháp luật | Hunting the birds was *legal* until the law changed. | lawful, allowed by law
+mandatory | adj | bắt buộc | Wearing a seat belt is *mandatory* in most countries. | compulsory, required, obligatory
+prohibit | v | cấm | The law *prohibits* smoking in restaurants and offices. | ban, forbid, not allow
+licence | n | giấy phép | Fishermen need a *licence* to work in these waters. | permit, official permission
+comply with | phr | tuân thủ, làm đúng theo | Factories must *comply with* strict rules on pollution. | obey, follow, keep to
+violate | v | vi phạm | Drivers who *violate* the speed limit must pay a fine. | break, disobey
+offence | n | hành vi phạm pháp; sự xúc phạm | Dropping litter is an *offence* that can lead to a fine. | crime, illegal act; insult
+court | n | tòa án; sân (quần vợt, bóng rổ) | The *court* ordered the company to clean the river. | law court, tribunal
+trial | n | phiên tòa xét xử; cuộc thử nghiệm | The *trial* lasted three weeks and ended without a decision. | court case, hearing; test
+guilty | adj | có tội; thấy có lỗi | The court found the driver *guilty* of causing the accident. | responsible for a crime; ashamed
+sentence | n, v | bản án, câu; kết án | The judge gave him a *sentence* of two years in prison. | punishment; condemn
+penalty | n | hình phạt, tiền phạt | There are heavy *penalties* for hunting protected animals. | punishment, fine
+fine | n, v | tiền phạt; phạt tiền | Companies that pollute the lake must pay a large *fine*. | money paid as punishment; punish
+deter | v | làm cho ngại, khiến không dám làm | High fines are meant to *deter* drivers from speeding. | discourage, put off
+tax | n, v | thuế; đánh thuế | The government raised the *tax* on sugary drinks. | charge, duty, levy
+subsidy | n | tiền trợ cấp, tiền trợ giá (của nhà nước) | Farmers receive a *subsidy* for each hectare of rice. | government payment, financial support
+welfare | n | phúc lợi xã hội; sự an lành | People without work can receive money from the *welfare* system. | social support, benefits; well-being
+duty | n | nghĩa vụ, nhiệm vụ; thuế (hàng hóa) | Parents have a legal *duty* to send their children to school. | obligation, responsibility; tax
+right | n | quyền | Every child has the *right* to a free education. | entitlement, freedom

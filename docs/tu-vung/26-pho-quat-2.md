@@ -60,7 +60,7 @@ Cũng chọn bằng cách đếm như nhóm 25. Đây là các danh từ và tí
 
 **Broad và vast.** *Broad* nói về phạm vi chủ đề. *Vast* nói về độ lớn.
 
-**Danh từ hóa.** *The formation of ice* là *ice forms*. *A reduction in noise* là *there is less noise*. Đổi danh từ về động từ trước khi so với câu hỏi. Kỹ thuật này được tập kỹ ở bài [Đọc câu dài](../cau-dai.md).
+**Danh từ hóa.** *The formation of ice* là *ice forms*. *A reduction in noise* là *there is less noise*. Đổi danh từ về động từ trước khi so với câu hỏi. Kỹ thuật này được tập kỹ ở bài [Bị động, danh từ hóa, phủ định](../ky-nang/10-cau-dai-2.md).
 
 ## Đọc trong ngữ cảnh
 

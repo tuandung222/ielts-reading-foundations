@@ -1,0 +1,32 @@
+# Thể thao, vận động
+> Bài đọc về thể thao thường bàn tới giới hạn của cơ thể, cách tập luyện và lợi ích của vận động đối với sức khỏe. Nhóm này gồm từ về thi đấu và từ về thể lực.
+athlete | n | vận động viên | Top *athletes* train for several hours every day. | sportsperson, competitor
+amateur | n, adj | người chơi nghiệp dư; nghiệp dư | For many years, only *amateurs* could take part in the Olympic Games. | non-professional, unpaid player
+elite | adj, n | hàng đầu, ưu tú; nhóm giỏi nhất | *Elite* runners finish a marathon in just over two hours. | top-level, best; top group
+coach | n, v | huấn luyện viên, xe khách đường dài; huấn luyện | The *coach* changed the team's training plan before the final. | trainer, instructor; train
+opponent | n | đối thủ; người phản đối | She beat her *opponent* easily in the first round. | rival, competitor, the other side
+referee | n | trọng tài | The *referee* stopped the match because of heavy rain. | match official, judge
+spectator | n | khán giả (xem tại chỗ) | The stadium can hold eighty thousand *spectators*. | person watching, member of the crowd
+tournament | n | giải đấu | Thirty-two teams took part in the *tournament*. | competition, championship
+venue | n | địa điểm tổ chức | The new stadium was the main *venue* for the Games. | place where an event is held, location
+host | v, n | đăng cai, tổ chức; nước chủ nhà, chủ nhà | Tokyo *hosted* the Olympic Games in 1964. | hold, stage; home country
+qualify | v | giành quyền tham dự; đủ điều kiện | Only the eight fastest runners *qualify* for the final. | earn a place, be eligible
+record | n, v | kỷ lục, hồ sơ; ghi lại | She broke the world *record* by half a second. | best result ever, written account; note down
+victory | n | chiến thắng | The team celebrated its first *victory* of the season. | win, success
+defeat | n, v | thất bại, trận thua; đánh bại | After three *defeats*, the club changed its coach. | loss; beat
+tactic | n | chiến thuật | The team's *tactic* was to defend and wait for mistakes. | plan, method, strategy
+fitness | n | thể lực, sự khỏe mạnh | Swimming is a good way to improve your *fitness*. | physical condition, health
+endurance | n | sức bền, sức chịu đựng | Long-distance cycling is a test of *endurance*. | stamina, staying power
+stamina | n | sức bền, sự dẻo dai | Players need *stamina* to keep running for ninety minutes. | endurance, lasting energy
+aerobic | adj | (bài tập) làm tim và phổi hoạt động mạnh, dùng nhiều ô-xy | Running and swimming are forms of *aerobic* exercise. | using oxygen, raising the heart rate
+vigorous | adj | mạnh, dùng nhiều sức | After ten minutes of *vigorous* exercise, most people are out of breath. | energetic, strong, intense
+strenuous | adj | nặng nhọc, đòi hỏi nhiều sức | Doctors told him to avoid *strenuous* activity after the operation. | hard, demanding, tiring
+exertion | n | sự gắng sức | The heart beats faster during physical *exertion*. | effort, hard physical work
+sedentary | adj | ít vận động, ngồi nhiều | Office workers with *sedentary* jobs should walk more. | inactive, sitting a lot
+warm up | phr | khởi động (trước khi tập) | Players *warm up* for ten minutes before every match. | prepare the body, loosen up
+sweat | n, v | mồ hôi; đổ mồ hôi | The body *sweats* in order to cool itself. | perspire, lose water through the skin
+dehydrated | adj | bị mất nước | Runners become *dehydrated* if they do not drink enough. | short of water, lacking water
+heart rate | n | nhịp tim | A fit person's *heart rate* returns to normal quickly after exercise. | pulse, number of heartbeats per minute
+strain | n, v | chấn thương do căng cơ, sức ép; làm căng, làm quá sức | Lifting heavy weights can *strain* the muscles of the back. | injury, pressure; overwork, damage
+exhausted | adj | kiệt sức | The climbers were *exhausted* after twelve hours on the mountain. | very tired, worn out
+recover | v | hồi phục; lấy lại | Muscles need a day or two to *recover* after hard training. | get better, heal; get back

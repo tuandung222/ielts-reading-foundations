@@ -1,0 +1,32 @@
+# Công việc, kinh doanh
+> Nhóm này nối tiếp nhóm kinh tế, thêm từ về người đi làm, điều kiện làm việc và cách một công ty vận hành. Bài đọc về quản lý, động lực làm việc hay lịch sử một doanh nghiệp dùng chúng rất nhiều.
+employer | n | chủ lao động, bên thuê người làm | The factory is the largest *employer* in the town. | company that gives work, boss
+personnel | n | nhân sự, toàn bộ nhân viên | Only trained *personnel* may enter the laboratory. | staff, employees, workers
+executive | n, adj | lãnh đạo cấp cao của công ty; thuộc điều hành | Senior *executives* meet every Monday to plan the week. | senior manager, director
+entrepreneur | n | người lập và điều hành doanh nghiệp riêng | The young *entrepreneur* started her first company at nineteen. | business founder, business owner
+client | n | khách hàng (của dịch vụ chuyên môn) | The lawyer meets her *clients* in a small office. | customer, user of a service
+recruit | v, n | tuyển dụng; người mới được tuyển | The hospital plans to *recruit* fifty new nurses. | hire, take on, employ
+vacancy | n | vị trí còn trống (việc làm); phòng trống | The school has a *vacancy* for a science teacher. | job opening, unfilled post
+qualification | n | bằng cấp, chứng chỉ; trình độ chuyên môn | The job requires a *qualification* in accounting. | certificate, diploma, degree
+expertise | n | kiến thức, kỹ năng chuyên môn | The company brought in engineers with *expertise* in bridge design. | specialist knowledge, skill
+occupation | n | nghề nghiệp; sự chiếm đóng | Farming was the main *occupation* in the valley. | job, profession, line of work
+retire | v | nghỉ hưu | She *retired* at sixty and moved to the coast. | stop working, give up work
+pension | n | lương hưu | After forty years in the mine, he lived on a small *pension*. | retirement income, retirement pay
+redundant | adj | bị cho thôi việc vì không còn cần; thừa | Two hundred workers were made *redundant* when the factory closed. | out of work, laid off; unnecessary
+lay off | phr | cho (nhân viên) nghỉ việc vì thiếu việc | The airline *laid off* a third of its staff. | make redundant, dismiss, let go
+incentive | n | điều khuyến khích, động lực (thường là tiền thưởng) | Extra pay is an *incentive* to work at night. | encouragement, motivation, reward
+overtime | n | giờ làm thêm; tiền làm thêm giờ | Staff are paid extra for working *overtime*. | extra hours, additional hours
+workload | n | khối lượng công việc | Nurses complain that their *workload* has doubled. | amount of work, duties
+morale | n | tinh thần, nhuệ khí (của một tập thể) | *Morale* fell when the staff heard about the pay cut. | spirits, confidence, mood
+manual | adj, n | (làm) bằng tay, chân tay; sách hướng dẫn | Machines have replaced much *manual* work on farms. | physical, done by hand; handbook
+collaborate | v | hợp tác, cùng làm | The two universities *collaborated* on the research project. | work together, cooperate, join forces
+firm | n, adj | công ty; chắc chắn, vững | She works for a small *firm* that makes furniture. | company, business; solid, definite
+enterprise | n | doanh nghiệp; tinh thần dám nghĩ dám làm | The government offers loans to help small *enterprises* grow. | company, business, firm
+sector | n | khu vực, lĩnh vực (của nền kinh tế) | Tourism is the fastest-growing *sector* of the island's economy. | area, part, branch
+headquarters | n | trụ sở chính | The bank moved its *headquarters* from London to Paris. | head office, main office, base
+merge | v | sáp nhập, hợp lại thành một | The two airlines *merged* to form a single company. | join together, combine, unite
+launch | v, n | tung ra, ra mắt (sản phẩm); phóng (tên lửa, tàu) | The company will *launch* its new phone next spring. | introduce, release, bring out
+bankrupt | adj | phá sản | The shop went *bankrupt* after two years of falling sales. | out of business, ruined, unable to pay its debts
+turnover | n | doanh thu; tỉ lệ nhân viên nghỉ việc | The firm has an annual *turnover* of two million pounds. | sales, revenue; rate of staff leaving
+budget | n | ngân sách, khoản tiền dự tính chi | The film was made on a very small *budget*. | spending plan, money available
+asset | n | tài sản; thứ có giá trị, điểm mạnh | The company sold its *assets*, including two factories, to pay its debts. | property, possessions; advantage

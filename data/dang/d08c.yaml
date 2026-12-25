@@ -1,0 +1,73 @@
+title: Power from the tides
+minutes: 10
+paras:
+  - |
+    Twice a day, on most coasts, the sea rises and falls. The movement is caused chiefly by the pull of the Moon, with a smaller contribution from the Sun. When the Sun, the Earth and the Moon lie in a straight line, which happens at full moon and at new moon, the two forces act together and produce the unusually large spring tides. Despite their name, these have nothing to do with the season. About a week later the Sun and the Moon pull at right angles to each other, and the result is the much weaker neap tides.
+  - |
+    The difference in height between high and low water also depends on the shape of the coast. In the open ocean it is usually less than a metre. In a narrowing bay, however, the water is squeezed upwards, and in the Bay of Fundy in Canada the sea can rise by as much as sixteen metres.
+  - |
+    People have long made use of this energy. In medieval Europe, tide mills trapped the rising water in a pond behind a gate and later let it out past a wheel, which turned the stones that ground grain into flour. The same principle was applied on a far larger scale in 1966, when France opened a power station on the River Rance. A dam crosses the mouth of the river, and the water passes through twenty-four turbines as the tide flows in and out.
+  - |
+    Few countries have followed the French example. A dam of this kind is extremely expensive, and it changes the movement of water in the river mouth, with effects on fish and birds. Engineers have therefore turned to a different design: turbines fixed to the seabed in places where the tide runs fast, rather like windmills under water. Because sea water is more than eight hundred times denser than air, their blades can be far shorter than those of a wind turbine and still produce useful power while turning slowly.
+  - |
+    Such machines are costly to maintain, since salt slowly eats into metal and repairs must be carried out at sea. Supporters point out, however, that tidal power has one advantage which wind and solar power lack. The wind may drop and clouds may hide the sun, but the times of the tides can be calculated years in advance.
+vi:
+  - "Mỗi ngày hai lần, ở phần lớn các bờ biển, nước biển dâng lên rồi rút xuống. Chuyển động này chủ yếu do sức hút của Mặt Trăng gây ra, Mặt Trời góp một phần nhỏ hơn. Khi Mặt Trời, Trái Đất và Mặt Trăng nằm trên một đường thẳng, tức vào lúc trăng tròn và lúc trăng non, hai lực cộng lại và tạo ra những đợt triều cường lớn khác thường (spring tides). Dù mang tên như vậy, chúng không liên quan gì tới mùa. Khoảng một tuần sau, Mặt Trời và Mặt Trăng kéo theo hai hướng vuông góc với nhau, và kết quả là những đợt triều kém yếu hơn nhiều (neap tides)."
+  - "Mức chênh giữa lúc nước lên và lúc nước xuống còn tùy vào hình dạng bờ biển. Ngoài đại dương, mức chênh này thường chưa tới một mét. Nhưng trong một vịnh hẹp dần, nước bị ép dâng lên cao, và ở vịnh Fundy của Canada mặt biển có thể dâng tới mười sáu mét."
+  - "Con người đã tận dụng nguồn năng lượng này từ lâu. Ở châu Âu thời trung cổ, các cối xay chạy bằng thủy triều giữ nước đang lên trong một cái ao phía sau cửa chắn, rồi sau đó xả nước chảy qua một bánh xe, bánh xe làm quay những phiến đá nghiền hạt thành bột. Nguyên lý ấy được áp dụng ở quy mô lớn hơn nhiều vào năm 1966, khi Pháp mở một nhà máy điện trên sông Rance. Một con đập chắn ngang cửa sông, và nước chảy qua hai mươi bốn tua-bin mỗi khi triều lên xuống."
+  - "Ít nước làm theo Pháp. Một con đập kiểu này cực kỳ đắt, và nó làm thay đổi dòng chảy ở cửa sông, gây ảnh hưởng tới cá và chim. Vì thế các kỹ sư chuyển sang một thiết kế khác: tua-bin gắn xuống đáy biển ở những nơi triều chảy xiết, khá giống cối xay gió đặt dưới nước. Vì nước biển đặc hơn không khí hơn tám trăm lần, cánh của chúng có thể ngắn hơn nhiều so với cánh tua-bin gió mà vẫn tạo ra lượng điện đáng kể dù quay chậm."
+  - "Những cỗ máy như vậy tốn kém khi bảo dưỡng, vì muối ăn mòn kim loại dần dần và việc sửa chữa phải làm ngoài biển. Tuy nhiên, những người ủng hộ chỉ ra rằng điện thủy triều có một lợi thế mà điện gió và điện mặt trời không có. Gió có thể lặng và mây có thể che mặt trời, nhưng giờ thủy triều lên xuống thì tính trước được nhiều năm."
+groups:
+  - type: sentence
+    limit: NO MORE THAN TWO WORDS AND/OR A NUMBER
+    items:
+      - q: "Spring tides occur when the Earth, the Moon and the Sun form a {}."
+        a: [straight line, line]
+        ev: "lie in a straight line"
+        why: "Form là lie in. Trước chỗ trống đã có a, nên chép thêm a là thừa mạo từ và thành ba từ, vượt giới hạn. Right angles nằm ở câu sau và thuộc về neap tides."
+        pp: [["form", "lie in"], ["occur", "produce"]]
+      - q: "The name of the spring tides is not connected with any {}."
+        a: [season]
+        ev: "these have nothing to do with the season"
+        why: "Is not connected with là have nothing to do with. Sau any cần một danh từ. These ở đầu câu bằng chứng chỉ spring tides ở câu trước."
+        pp: [["is not connected with", "have nothing to do with"]]
+      - q: "The weaker tides that follow about a week later are called {}."
+        a: [neap tides]
+        ev: "the result is the much weaker neap tides"
+        why: "Bài có hai tên gọi: spring tides đi với unusually large, neap tides đi với much weaker. Câu hỏi hỏi loại yếu hơn, đến sau khoảng một tuần. Chép đủ hai từ, giữ s ở cuối."
+        pp: [["weaker", "much weaker"], ["follow about a week later", "About a week later"]]
+      - q: "In one bay in Canada, the level of the sea may go up by {}."
+        a: [sixteen metres, 16 metres]
+        ev: "the sea can rise by as much as sixteen metres"
+        why: "Go up là rise. Phải ghi cả đơn vị metres: chỉ ghi sixteen thì câu go up by sixteen chưa đủ nghĩa. Less than a metre là con số của đại dương, không phải của vịnh."
+        pp: [["go up", "rise"], ["one bay in Canada", "the Bay of Fundy in Canada"]]
+      - q: "Before it reached the wheel of a tide mill, the water was held in a {}."
+        a: [pond]
+        ev: "trapped the rising water in a pond behind a gate"
+        why: "Câu hỏi nhắc bánh xe trước, còn bài nhắc bánh xe sau. Was held là trapped. Nước được giữ trong pond. Gate là thứ chắn phía trước ao, nước không nằm trong gate."
+        pp: [["was held", "trapped"], ["before it reached the wheel", "later let it out past a wheel"]]
+      - q: "The power station on the River Rance has {} turbines."
+        a: [twenty-four, "24"]
+        ev: "the water passes through twenty-four turbines"
+        why: "Chỗ trống đứng trước danh từ số nhiều turbines nên cần một con số. 1966 là năm mở cửa, không phải số tua-bin. Twenty-four có gạch nối, tính là một từ."
+      - q: "Turbines on the seabed can have short blades because of the density of {}."
+        a: [sea water, water]
+        ev: "Because sea water is more than eight hundred times denser than air"
+        why: "Density là danh từ của denser. Bài so sánh hai thứ: thứ đặc hơn là sea water, air chỉ là mốc để so. Cánh ngắn được là nhờ nước đặc, nên điền air là ngược ý."
+        pp: [["the density of", "denser than"], ["short blades", "blades can be far shorter"]]
+gloss:
+  chiefly: "chủ yếu"
+  contribution: "phần góp vào"
+  spring tides: "triều cường"
+  neap tides: "triều kém"
+  at right angles: "vuông góc"
+  squeezed: "bị ép"
+  tide mills: "cối xay chạy bằng thủy triều"
+  trapped: "giữ lại, nhốt lại"
+  ground: "nghiền (quá khứ của grind)"
+  turbines: "tua-bin"
+  seabed: "đáy biển"
+  denser: "đặc hơn"
+  blades: "cánh (quạt, tua-bin)"
+  maintain: "bảo dưỡng"
+  in advance: "từ trước"

@@ -1,6 +1,6 @@
 # Mười một dạng câu hỏi
 
-Mỗi bài trong phần này đi theo cùng một trình tự: đề trông thế nào, câu hỏi thật ra kiểm tra điều gì, một ví dụ giải từng bước, các bẫy, rồi một bài tập ngắn có chữa.
+Mỗi bài trong phần này đi theo cùng một trình tự: vấn đề hay gặp ở dạng đó, đề trông thế nào, cách làm từng bước, ba ví dụ giải chi tiết từ dễ tới khó, các bẫy, bảng lỗi hay gặp, rồi ba bài tập khó dần có chữa từng câu.
 
 ## Ba nhóm lớn
 

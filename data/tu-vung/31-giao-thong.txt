@@ -1,0 +1,32 @@
+# Giao thông, du lịch
+> Bài về thành phố, buôn bán đường biển, thám hiểm và du lịch đều dùng nhóm từ này. Nhiều từ là cách gọi của tiếng Anh Anh, khác với từ quen nghe trong phim Mỹ, nên gặp trong bài dễ thấy lạ.
+freight | n | hàng hóa vận chuyển (bằng tàu, xe, máy bay) | Trains carry passengers by day and *freight* at night. | goods, cargo
+cargo | n | hàng hóa chở trên tàu, máy bay | The ship was carrying a *cargo* of tea and silk. | load, goods, freight
+vessel | n | tàu, thuyền lớn; bình chứa | Fishing *vessels* leave the harbour before sunrise. | ship, boat, craft
+aircraft | n | máy bay, phương tiện bay (số nhiều không đổi) | The airline has ordered twenty new *aircraft*. | plane, aeroplane
+aviation | n | ngành hàng không | The first powered flight in 1903 opened the age of *aviation*. | flying, air travel
+carriage | n | toa tàu chở khách; xe ngựa | The train had eight *carriages*, and every seat was taken. | coach, car (of a train)
+lorry | n | xe tải (tiếng Anh Anh) | Large *lorries* are not allowed to drive through the village. | truck, heavy goods vehicle
+motorway | n | đường cao tốc (tiếng Anh Anh) | The new *motorway* cut the journey time by an hour. | highway, expressway, major road
+junction | n | nút giao, chỗ các con đường gặp nhau | Accidents often happen at the *junction* of the two main roads. | crossing, intersection, crossroads
+pavement | n | vỉa hè (tiếng Anh Anh) | Cyclists must not ride on the *pavement*. | footpath, sidewalk
+rush hour | n | giờ cao điểm | Trains are crowded during the morning *rush hour*. | peak time, busiest time of day
+fare | n | tiền vé (tàu, xe, máy bay) | Children under five travel free, and students pay half the *fare*. | ticket price, charge
+toll | n | phí qua đường, qua cầu; số người thiệt mạng | Drivers pay a *toll* to cross the bridge. | charge, fee; number of deaths
+transit | n | sự vận chuyển, quá cảnh; giao thông công cộng | Several boxes were damaged in *transit*. | transport, movement; (in transit) on the way
+mobility | n | khả năng đi lại, di chuyển | Cheap cars gave ordinary families far greater *mobility*. | ability to move, freedom of movement
+destination | n | điểm đến | The island is a popular holiday *destination*. | place to go, journey's end
+depart | v | khởi hành, rời đi | The ferry *departs* from the harbour at six each morning. | leave, set off
+voyage | n | chuyến đi dài bằng tàu biển hoặc tàu vũ trụ | The *voyage* across the Atlantic took five weeks. | sea journey, crossing
+expedition | n | chuyến thám hiểm, chuyến đi có tổ chức | The *expedition* reached the South Pole in December 1911. | journey of discovery, organised trip
+navigate | v | tìm đường, định hướng; đi qua (vùng khó đi) | Sailors once used the stars to *navigate*. | find the way, steer
+itinerary | n | lịch trình chuyến đi | The *itinerary* includes two days in Rome and three in Venice. | travel plan, route, schedule
+overseas | adj, adv | (ở, từ, tới) nước ngoài | Most of the hotel's guests are *overseas* visitors. | foreign, from abroad; abroad
+customs | n | hải quan; thuế hải quan | Every bag is checked at *customs* when you enter the country. | border control, import checks
+accommodation | n | chỗ ở, nơi lưu trú | The price includes flights and *accommodation* for seven nights. | place to stay, lodging, housing
+resort | n | khu nghỉ dưỡng, nơi nghỉ mát | The fishing village has grown into a busy seaside *resort*. | holiday town, holiday centre
+hospitality | n | lòng hiếu khách; ngành khách sạn, nhà hàng | Thousands of local people work in the *hospitality* industry. | hotel and restaurant (industry); welcome
+scenery | n | phong cảnh, cảnh thiên nhiên | Tourists come for the mountain *scenery* and the clean air. | landscape, views, countryside
+ecotourism | n | du lịch sinh thái | *Ecotourism* aims to bring money to villages without harming nature. | nature tourism, green tourism, responsible travel
+overcrowded | adj | quá đông, quá tải | In summer the beaches are so *overcrowded* that locals stay away. | too full, packed
+unspoilt | adj | còn nguyên sơ, chưa bị tàn phá (tiếng Anh Anh) | The north coast is still *unspoilt*, with no hotels or roads. | untouched, unchanged, natural

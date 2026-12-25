@@ -1,0 +1,32 @@
+# Thời gian và trình tự
+> Bài kể lịch sử, mô tả quy trình hay thuật lại một nghiên cứu đều dựa vào từ chỉ trước sau, dài ngắn và còn hay hết. Đề hay đảo thứ tự hai sự việc hoặc đổi "tạm thời" thành "lâu dài" để hỏi True, False, Not Given.
+prior to | phr | trước, trước khi | *Prior to* the invention of printing, books were copied by hand. | before, earlier than
+beforehand | adv | trước đó, từ trước | Visitors must book their tickets *beforehand* because places are limited. | in advance, earlier, ahead of time
+precede | v | đi trước, xảy ra trước | Several weeks of heavy rain *preceded* the flood. | come before, go before
+formerly | adv | trước đây (nay không còn như vậy) | The museum was *formerly* a railway station. | previously, once, in the past
+thereafter | adv | sau đó, từ đó về sau | The factory closed in 1980, and the town declined rapidly *thereafter*. | afterwards, after that, from then on
+eventually | adv | cuối cùng, rốt cuộc (sau một thời gian dài) | After years of failed attempts, the team *eventually* found a solution. | finally, in the end, at last
+shortly | adv | ngay, chẳng bao lâu (trước hoặc sau) | The ship sank *shortly* after leaving the port. | soon, not long
+to date | phr | cho tới nay | *To date*, no cure for the disease has been found. | so far, up to now, until now
+once | conj, adv | một khi, ngay khi; trước kia đã từng | *Once* the paint is dry, a second layer is added. | as soon as, when; formerly
+simultaneously | adv | cùng một lúc, đồng thời | The film was released *simultaneously* in thirty countries. | at the same time, at once, together
+coincide | v | xảy ra cùng lúc; trùng khớp (coincide with) | The festival *coincides* with the start of the rainy season. | happen at the same time as, match
+throughout | prep, adv | trong suốt (thời gian); khắp (nơi) | The shop stays open *throughout* the year. | during the whole of, all through
+duration | n | khoảng thời gian một việc kéo dài, thời lượng | Passengers must stay seated for the *duration* of the flight. | length, whole period
+span | n, v | khoảng thời gian; kéo dài suốt | Her career *spanned* four decades. | cover, last, extend over; period
+millennium | n | thiên niên kỷ, một nghìn năm (số nhiều: millennia) | People have grown rice in Asia for several *millennia*. | a thousand years, thousands of years (millennia)
+last | v | kéo dài, tồn tại được (bao lâu) | The storm *lasted* three days and destroyed most of the crops. | continue, go on
+interval | n | khoảng thời gian giữa hai lần; khoảng cách | There was a long *interval* between the first and second experiments. | gap, break, pause
+brief | adj | ngắn (về thời gian), ngắn gọn | After a *brief* rest, the climbers continued to the top. | short, quick
+prolonged | adj | kéo dài (lâu hơn bình thường) | A *prolonged* drought forced many farmers to leave the area. | long, lengthy, extended
+temporary | adj | tạm thời | The families lived in *temporary* homes until the village was rebuilt. | short-term, not permanent
+long-term | adj | dài hạn, lâu dài | The *long-term* effects of the new drug are still unknown. | lasting, over many years
+ongoing | adj | đang tiếp diễn, chưa kết thúc | Research into the cause of the illness is still *ongoing*. | continuing, in progress
+commence | v | bắt đầu (từ trang trọng) | Building work will *commence* in March and take two years. | begin, start
+cease | v | ngừng, chấm dứt | The mine *ceased* production when the coal ran out. | stop, end, halt
+resume | v | tiếp tục lại (sau khi tạm ngừng) | Classes *resumed* after the summer holiday. | start again, continue, restart
+postpone | v | hoãn lại (sang lúc khác) | The launch was *postponed* until the weather improved. | delay, put off, put back
+annual | adj | hằng năm, mỗi năm một lần; tính theo cả năm | The *annual* meeting takes place every January. | yearly, once a year
+periodically | adv | theo từng đợt, cứ một thời gian lại có | The river *periodically* floods the fields along its banks. | from time to time, every so often, at intervals
+constant | adj | liên tục, không ngừng; không đổi | The machines need *constant* attention from the workers. | continuous, non-stop; unchanging, steady
+consecutive | adj | liên tiếp, liền nhau | It rained for five *consecutive* days. | successive, in a row, one after another

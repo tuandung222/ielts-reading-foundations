@@ -1,4 +1,4 @@
-"""Sinh dữ liệu cho trang luyện tập và 26 trang từ vựng từ thư mục data/.
+"""Sinh dữ liệu cho trang luyện tập và các trang nhóm từ vựng từ thư mục data/.
 
 Chạy: uv run python scripts/build.py
 """
@@ -24,34 +24,9 @@ POS = {
     "phr": "cụm từ",
 }
 # Nhóm nền và nhóm phổ quát học trước, nhóm chủ đề học sau.
-ORDER = [
-    1,
-    2,
-    4,
-    3,
-    5,
-    25,
-    6,
-    8,
-    7,
-    26,
-    24,
-    11,
-    18,
-    9,
-    17,
-    14,
-    15,
-    20,
-    21,
-    16,
-    19,
-    10,
-    13,
-    12,
-    23,
-    22,
-]
+ORDER = [1, 2, 4, 3, 5, 25, 6, 8, 7, 26, 24, 27, 28, 29, 30]
+ORDER += [11, 18, 9, 17, 14, 15, 20, 21, 16, 19, 10, 13, 12, 23, 22]
+ORDER += [32, 38, 35, 31, 34, 39, 33, 36, 37, 40]
 
 
 def pos_vi(pos: str) -> str:

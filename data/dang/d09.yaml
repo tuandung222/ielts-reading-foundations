@@ -9,6 +9,11 @@ paras:
     The work is done in early summer, when the bark comes away most easily. Workers use a small axe, and the job demands great skill, because a cut that goes too deep will injure the tree. For this reason it has never been taken over by machines, and the workers are among the best paid in farming. When the bark has been removed, a number is painted on the trunk to show the year.
   - |
     The sheets of bark are left in the open air for several months. They are then boiled, which cleans them and makes them flat and flexible. Stoppers are punched out of the sheets, and nothing is wasted: the material that is left over is ground up and pressed into floor tiles and shoe soles.
+vi:
+  - "Bần là lớp vỏ ngoài của một loài cây sồi mọc quanh vùng tây Địa Trung Hải. Khoảng một nửa nguồn cung của thế giới đến từ Bồ Đào Nha. Điều làm loài cây này khác thường là có thể bóc vỏ của nó mà không làm cây chết. Một lớp mới sau đó bắt đầu hình thành ngay."
+  - "Tuy nhiên cần có sự kiên nhẫn. Cây phải được khoảng hai mươi lăm tuổi mới được cắt lần đầu, và lớp vỏ đầu tiên này quá cứng và không đều nên không làm nút chai được. Sau đó, cứ chín năm vỏ được lấy một lần. Chỉ từ lần thu hoạch thứ ba trở đi, khi cây đã hơn bốn mươi tuổi, chất lượng mới đủ tốt để dùng cho rượu vang. Một cây khỏe mạnh có thể được thu hoạch suốt hai thế kỷ."
+  - "Công việc được làm vào đầu mùa hè, khi vỏ dễ bong ra nhất. Thợ dùng một chiếc rìu nhỏ, và việc này đòi hỏi tay nghề rất cao, vì một nhát cắt quá sâu sẽ làm cây bị thương. Vì lý do này, việc này chưa bao giờ bị máy móc làm thay, và những người thợ thuộc nhóm được trả công cao nhất trong ngành nông nghiệp. Khi vỏ đã được bóc, một con số được sơn lên thân cây để cho biết năm."
+  - "Các tấm vỏ được để ngoài trời trong vài tháng. Sau đó chúng được luộc, việc này làm sạch chúng và khiến chúng phẳng, dẻo. Nút chai được dập ra từ các tấm này, và không có gì bị bỏ phí: phần vật liệu còn thừa được nghiền nhỏ rồi ép thành gạch lát sàn và đế giày."
 groups:
   - type: summary
     form: table
@@ -48,4 +53,4 @@ groups:
       - {a: D, ev: "the job demands great skill", why: "Danh sách từ cho sẵn không lấy nguyên văn từ bài. Skill gần nghĩa nhất với experience.", pp: [[requires, demands], [experience, skill]]}
       - {a: C, ev: "a cut that goes too deep will injure the tree", why: "Injure là động từ, damage là danh từ cùng nghĩa. Danger không đi với there will be ... to the tree theo nghĩa này.", pp: [[damage, injure]]}
       - {a: E, ev: "the workers are among the best paid in farming", why: "Best paid là được trả công cao. Prices là giá hàng hóa, không phải tiền công.", pp: [[higher wages, best paid]]}
-gloss: {cork: nút bần, oak: cây sồi, patience: sự kiên nhẫn, irregular: không đều, stoppers: nút chai, onwards: trở đi, axe: rìu, injure: làm bị thương, sheets: tấm, punched out: dập ra, ground up: nghiền nhỏ, tiles: gạch lát, soles: đế giày, trunk: thân cây}
+gloss: {cork: "bần, lớp vỏ xốp của cây sồi bần", oak: cây sồi, patience: sự kiên nhẫn, irregular: không đều, stoppers: nút chai, onwards: trở đi, axe: rìu, injure: làm bị thương, sheets: tấm, punched out: dập ra, ground up: nghiền nhỏ, tiles: gạch lát, soles: đế giày, trunk: thân cây}

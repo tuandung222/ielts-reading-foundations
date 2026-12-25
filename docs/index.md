@@ -1,6 +1,6 @@
 # IELTS Reading Academic: từ vựng trước, kỹ thuật sau
 
-Giáo trình tiếng Việt cho người đang ở khoảng band 4.5 đến 5.5 phần Reading và nhắm tới **6.5**. Người học đọc tiếng Việt nhanh và hiểu tốt, nhưng đọc tiếng Anh thì vướng từ. Vì vậy repo này dành nhiều chỗ nhất cho từ vựng, còn kỹ thuật làm bài thì dạy gọn và cho tập ngay.
+Giáo trình tiếng Việt cho người đang ở khoảng band 4.5 đến 5.5 phần Reading và nhắm tới **6.5**. Người học đọc tiếng Việt nhanh và hiểu tốt, nhưng đọc tiếng Anh thì vướng từ. Vì vậy repo này dành nhiều chỗ nhất cho từ vựng và cho việc đọc hiểu từng câu, sau đó mới tới kỹ thuật cho từng dạng câu hỏi.
 
 ## Một câu hỏi thật ra kiểm tra cái gì
 
@@ -26,13 +26,24 @@ Không có mẹo nào thay được ba điều đó. Cả ba đều là chuyện
 
 | Phần | Nội dung |
 |---|---|
-| [Lộ trình](lo-trinh.md) | Lịch 3, 7 và 14 ngày, mỗi ngày làm gì |
+| [Lộ trình](lo-trinh.md) | Lịch 3 ngày, 7 ngày, 14 ngày và 4 tuần, mỗi ngày làm gì |
 | [Đề thi](de-thi/01-cau-truc.md) | Cấu trúc đề, cách tính band, bài kiểm tra vốn từ đầu vào |
-| [Từ vựng](tu-vung/index.md) | 780 từ và cụm từ chia 26 nhóm, mỗi nhóm có bảng từ, chỗ dễ nhầm và một đoạn văn dùng chính các từ đó. Có thẻ ôn theo lịch |
-| [Đọc câu dài](cau-dai.md) | Tách câu dài thành khung chính và phần phụ |
-| [Dạng câu hỏi](dang/index.md) | 11 dạng, mỗi dạng một bài giảng và một bài tập có chữa từng câu |
-| [Chiến thuật](chien-thuat/01-thoi-gian.md) | Chia 60 phút, các kiểu bẫy, thao tác khi thi trên máy |
-| [Luyện đọc](luyen/index.md) | 6 bài tăng dần từ 4.5 tới 6.5, có bản dịch, và 2 đề đủ 40 câu |
+| [Từ vựng](tu-vung/index.md) | 1.200 từ và cụm từ chia 40 nhóm, mỗi nhóm có bảng từ, chỗ dễ nhầm và một đoạn văn dùng chính các từ đó. Có thẻ ôn theo lịch, và sáu bài về cách xử lý từ |
+| [Kỹ năng đọc](ky-nang/index.md) | 11 bài: đọc lướt, đọc quét, tìm câu chủ đề, theo từ nối, tách câu dài |
+| [Dạng câu hỏi](dang/index.md) | 11 dạng, mỗi dạng một bài giảng dài và ba bài tập khó dần, chữa từng câu |
+| [Chiến thuật](chien-thuat/01-thoi-gian.md) | Chia 60 phút, các kiểu bẫy, thi trên máy, chép đáp án, xử lý bài khó, chữa đề |
+| [Luyện đọc](luyen/index.md) | 12 bài tăng dần từ 4.5 tới 6.5 và 4 đề đủ 40 câu, tất cả có bản dịch |
+
+## Chọn chỗ bắt đầu theo vấn đề đang gặp
+
+| Vấn đề | Đọc trước |
+|---|---|
+| Câu nào cũng vướng ba, bốn từ | [Cách học từ](tu-vung/index.md), rồi các nhóm nền |
+| Từ nào cũng biết mà không hiểu câu | [Tìm khung câu](ky-nang/09-cau-dai-1.md) |
+| Hiểu từng câu mà đọc xong không biết cả đoạn nói gì | [Câu chủ đề và ý chính](ky-nang/02-cau-chu-de.md) |
+| Không tìm ra chỗ có đáp án | [Đọc quét tìm đúng chỗ](ky-nang/04-doc-quet.md) |
+| Tìm đúng chỗ mà vẫn chọn sai | [Các kiểu bẫy](chien-thuat/02-bay.md), [Nhận ra ý được viết lại](tu-vung/dien-dat-lai.md) |
+| Hết giờ khi còn cả bài thứ ba | [Chia 60 phút](chien-thuat/01-thoi-gian.md) |
 
 ## Cách dùng trong buổi đầu tiên
 

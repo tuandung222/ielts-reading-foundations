@@ -1,0 +1,32 @@
+# Truyền thông, quảng cáo
+> Bài về báo chí, truyền hình, mạng xã hội và quảng cáo thường bàn hai chuyện: tin có đáng tin không, và người xem bị tác động ra sao. Nhóm này gồm từ gọi tên các loại tin, kênh đưa tin và các cách thuyết phục người mua.
+press | n | báo chí, giới báo chí (the press) | The story was widely reported in the national *press*. | newspapers, the media, journalists
+journalist | n | nhà báo | The *journalist* spent a year collecting facts for the article. | reporter, news writer, correspondent
+headline | n | tiêu đề bài báo; tin chính | The *headline* was so shocking that everyone bought the paper. | title of a news story, heading
+coverage | n | việc đưa tin; phạm vi phủ sóng, mức bao phủ | The election received a great deal of television *coverage*. | reporting, media attention
+circulation | n | số bản phát hành (của báo); sự lưu thông | The newspaper has a daily *circulation* of 200,000 copies. | number of copies sold, sales; flow
+broadcast | v, n | phát sóng; chương trình phát sóng | The concert was *broadcast* on radio and television. | transmit, show, air; programme
+live | adj, adv | (phát) trực tiếp; còn sống | Millions of people watched the *live* pictures of the moon landing. | shown as it happens, direct; living
+footage | n | cảnh quay, đoạn phim (không đếm được) | The news showed *footage* of the flooded streets. | film, video, recorded pictures
+documentary | n | phim tài liệu | The *documentary* follows a family of lions for a whole year. | factual film, factual programme
+viewer | n | người xem (truyền hình, video) | The final episode attracted ten million *viewers*. | person watching, member of the audience
+subscribe | v | đăng ký và trả tiền định kỳ để nhận (báo, kênh) | Readers must *subscribe* to see the full articles online. | sign up, pay regularly for
+outlet | n | cơ quan đưa tin (media outlet); cửa hàng bán lẻ | The story was picked up by every major news *outlet*. | organisation, channel, source; shop
+publicity | n | sự chú ý của báo chí và công chúng; việc quảng bá | The trial brought the company a lot of bad *publicity*. | media attention, press coverage, promotion
+censor | v | kiểm duyệt, cắt bỏ nội dung bị cấm | During the war, the army *censored* all letters sent home. | cut, ban, remove parts of
+propaganda | n | thông tin tuyên truyền (thường một chiều) | The posters were *propaganda* designed to make people support the war. | one-sided information, political advertising
+rumour | n | tin đồn | A false *rumour* about the bank spread quickly through the town. | unproved story, gossip, hearsay
+credible | adj | đáng tin, có thể tin được | The report is *credible* because it names all its sources. | believable, trustworthy, reliable
+distort | v | bóp méo, làm sai lệch | The article *distorts* the facts to make the story more exciting. | twist, misrepresent, give a false picture of
+portray | v | khắc họa, miêu tả (theo một cách nào đó) | The film *portrays* the king as a weak and foolish man. | show, represent, depict
+convey | v | truyền đạt (thông điệp, cảm xúc) | A good photograph can *convey* more than a page of text. | communicate, express, get across
+marketing | n | tiếp thị | The company spends more on *marketing* than on research. | promotion, advertising, selling
+slogan | n | khẩu hiệu (quảng cáo, chính trị) | The best *slogans* are short and easy to remember. | catchphrase, motto, advertising phrase
+billboard | n | biển quảng cáo lớn ngoài trời | Huge *billboards* line the road from the airport to the city. | large outdoor advertisement, hoarding
+target | v, n | nhắm tới; mục tiêu, đối tượng | The advert is *targeted* at parents of young children. | aim at, direct at; goal, aim
+appeal | v, n | hấp dẫn, thu hút (appeal to); lời kêu gọi | The bright packaging is designed to *appeal* to children. | attract, interest; request, call
+persuade | v | thuyết phục | Adverts try to *persuade* people to buy things they do not need. | convince, win over, talk into
+tempt | v | lôi kéo, cám dỗ | Low prices *tempt* shoppers to buy more than they planned. | attract, draw, encourage
+manipulate | v | thao túng, điều khiển (một cách khéo léo, không ngay thẳng) | Some adverts *manipulate* children by using their favourite cartoon characters. | influence unfairly, control, exploit
+loyalty | n | lòng trung thành, sự gắn bó (với thương hiệu) | The shop gives regular customers a discount to build *loyalty*. | faithfulness, commitment, lasting support
+reputation | n | danh tiếng, uy tín | The firm has a *reputation* for good service. | good name, standing, image

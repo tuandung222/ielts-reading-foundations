@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" font-family="Arial, sans-serif" font-size="14" fill="#222">
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 8 4 0 8z" fill="#222"/></marker></defs>
+  <rect x="0" y="250" width="760" height="100" fill="#dbe6ef"/>
+  <path d="M115 250 L175 250 L175 268 L320 268 L320 250 L356 250 L356 300 L160 300 Z" fill="#fff"/>
+  <path d="M312 250 A128 128 0 0 1 568 250 Z" fill="#fff3d6"/>
+  <path d="M290 250 A150 150 0 0 1 590 250 L568 250 A128 128 0 0 0 312 250 Z" fill="#f7fafc" stroke="#5b7a90" stroke-width="1.5"/>
+  <g stroke="#5b7a90" stroke-width="1.2">
+    <path d="M560.3 206.2 L581 198.7 M538.1 167.7 L554.9 153.6 M376 139.1 L365 120.1 M341.9 167.7 L325.1 153.6 M313.9 227.8 L292.3 224"/>
+  </g>
+  <path d="M417.8 123.9 L414 102.3 A150 150 0 0 1 466 102.3 L462.2 123.9 A128 128 0 0 0 417.8 123.9 Z" fill="#b5d0e6" stroke="#5b7a90" stroke-width="1.5"/>
+  <path d="M495 137.2 L506.8 113.2" stroke="#fff3d6" stroke-width="8"/>
+  <path d="M329.1 186 L310.1 175 A150 150 0 0 0 297.3 203.6 L318.3 210.4 A128 128 0 0 1 329.1 186 Z" fill="#8fd0ec" stroke="#2b6f97" stroke-width="1.5"/>
+  <path d="M440 250 L440 212 L562.2 212 A128 128 0 0 1 568 250 Z" fill="#e4edf4" stroke="#5b7a90" stroke-width="1.5"/>
+  <path d="M446 208 Q470 202 500 208 T556 208" fill="none" stroke="#8a5a2b" stroke-width="6" stroke-linecap="round"/>
+  <g fill="none" stroke="#5b7a90" stroke-width="1.5">
+    <path d="M0 250 H115 M175 250 H320 M356 250 H760"/>
+    <path d="M175 250 V268 H320 V250 M356 250 V300 H160 L115 250"/>
+  </g>
+  <path d="M404 240 Q418 256 432 240 Z" fill="#6b6b6b"/>
+  <path d="M418 239 q-5 -8 0 -15 q5 7 0 15z" fill="#f08a24"/>
+  <path d="M398 214 L411 236" stroke="#222" stroke-width="1"/>
+  <text x="392" y="208" text-anchor="middle" font-size="13">stone lamp</text>
+  <text x="364" y="267" font-size="13">floor</text>
+  <text x="640" y="322" font-size="13">packed snow</text>
+  <g stroke="#222" fill="none" marker-end="url(#a)">
+    <path d="M440 60 L440 99"/><path d="M574 71 L512 112"/><path d="M241 154 L300 187"/><path d="M500 186 L500 224"/><path d="M250 316 L250 290"/>
+  </g>
+  <g font-weight="bold" font-size="18" text-anchor="middle">
+    <g fill="#fff" stroke="#222"><circle cx="440" cy="46" r="14"/><circle cx="585" cy="62" r="14"/><circle cx="228" cy="148" r="14"/><circle cx="500" cy="172" r="14"/><circle cx="250" cy="330" r="14"/></g>
+    <text x="440" y="52">1</text><text x="585" y="68">2</text><text x="228" y="154">3</text><text x="500" y="178">4</text><text x="250" y="336">5</text>
+  </g>
+</svg>

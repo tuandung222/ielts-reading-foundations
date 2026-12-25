@@ -1,5 +1,5 @@
 site_name: IELTS Reading Foundations
-site_description: Giáo trình tiếng Việt về IELTS Academic Reading, lấy từ vựng làm trọng tâm, có thẻ ôn từ, 11 dạng câu hỏi, 6 bài đọc tăng dần và 2 đề đủ 40 câu.
+site_description: Giáo trình tiếng Việt về IELTS Academic Reading cho mục tiêu 6.5, gồm 1.200 từ có thẻ ôn, 11 bài kỹ năng đọc, 11 dạng câu hỏi, 45 bài luyện và 4 đề đủ 40 câu.
 site_url: https://tuandung222.github.io/ielts-reading-foundations/
 repo_url: https://github.com/tuandung222/ielts-reading-foundations
 repo_name: ielts-reading-foundations
@@ -72,6 +72,8 @@ nav:
           - Đoán từ qua cấu tạo: tu-vung/cau-tao-tu.md
           - Đoán nghĩa từ lạ: tu-vung/doan-nghia.md
           - Từ quen mà nghĩa lạ: tu-vung/nhieu-nghia.md
+          - Các cặp từ dễ nhầm: tu-vung/de-nham.md
+          - Cụm từ đi liền nhau: tu-vung/cum-tu-co-dinh.md
       - Nhóm nền:
           - 01. Nối ý: tu-vung/01-noi-y.md
           - 02. Số lượng, mức độ: tu-vung/02-muc-do.md
@@ -84,6 +86,10 @@ nav:
           - 24. Cụm động từ: tu-vung/24-cum-tu.md
           - 25. Từ phổ quát 1: tu-vung/25-pho-quat-1.md
           - 26. Từ phổ quát 2: tu-vung/26-pho-quat-2.md
+          - 27. Thời gian, trình tự: tu-vung/27-thoi-gian.md
+          - 28. So sánh, giống và khác: tu-vung/28-so-sanh.md
+          - 29. Thái độ của người viết: tu-vung/29-thai-do.md
+          - 30. Vấn đề, giải pháp: tu-vung/30-van-de.md
       - Nhóm chủ đề:
           - 09. Động vật: tu-vung/09-dong-vat.md
           - 10. Thực vật, nông nghiệp: tu-vung/10-thuc-vat.md
@@ -100,7 +106,32 @@ nav:
           - 21. Xã hội: tu-vung/21-xa-hoi.md
           - 22. Văn hóa: tu-vung/22-van-hoa.md
           - 23. Vật lý, không gian: tu-vung/23-khoa-hoc.md
-  - Câu dài: cau-dai.md
+          - 31. Giao thông, du lịch: tu-vung/31-giao-thong.md
+          - 32. Công việc, kinh doanh: tu-vung/32-cong-viec.md
+          - 33. Truyền thông, quảng cáo: tu-vung/33-truyen-thong.md
+          - 34. Thực phẩm, dinh dưỡng: tu-vung/34-thuc-pham.md
+          - 35. Khí hậu, thiên tai: tu-vung/35-khi-hau.md
+          - 36. Kiến trúc, xây dựng: tu-vung/36-kien-truc.md
+          - 37. Luật, chính quyền: tu-vung/37-luat.md
+          - 38. Não bộ, trí nhớ: tu-vung/38-nao-bo.md
+          - 39. Cơ thể, di truyền: tu-vung/39-co-the.md
+          - 40. Thể thao, vận động: tu-vung/40-the-thao.md
+  - Kỹ năng đọc:
+      - ky-nang/index.md
+      - Đọc cả bài:
+          - 1. Bài đọc được viết thế nào: ky-nang/01-bai-doc-hoc-thuat.md
+          - 2. Câu chủ đề và ý chính: ky-nang/02-cau-chu-de.md
+          - 3. Đọc lướt lấy khung bài: ky-nang/03-doc-luot.md
+          - 4. Đọc quét tìm đúng chỗ: ky-nang/04-doc-quet.md
+      - Đọc giữa các câu:
+          - 5. Từ nối và hướng đi của ý: ky-nang/05-tu-noi.md
+          - 6. Từ thay thế: ky-nang/06-tu-thay-the.md
+          - 7. Sự thật, ý kiến, mức độ chắc chắn: ky-nang/07-su-that-y-kien.md
+          - 8. Số, thời gian và so sánh: ky-nang/08-so-va-so-sanh.md
+      - Đọc câu dài:
+          - 9. Tìm khung câu: ky-nang/09-cau-dai-1.md
+          - 10. Bị động, danh từ hóa, phủ định: ky-nang/10-cau-dai-2.md
+          - 11. Nhượng bộ, điều kiện, đảo ngữ: ky-nang/11-cau-dai-3.md
   - Dạng câu hỏi:
       - dang/index.md
       - 1. Trắc nghiệm: dang/01-trac-nghiem.md
@@ -117,15 +148,28 @@ nav:
   - Chiến thuật:
       - Chia 60 phút: chien-thuat/01-thoi-gian.md
       - Các kiểu bẫy: chien-thuat/02-bay.md
-      - Thi trên máy: chien-thuat/03-thi-tren-may.md
+      - Thi trên máy và ngày thi: chien-thuat/03-thi-tren-may.md
+      - Chép đáp án không mất điểm: chien-thuat/04-chep-dap-an.md
+      - Khi gặp bài đọc không hiểu: chien-thuat/05-bai-kho.md
+      - Chữa đề: chien-thuat/06-chua-de.md
   - Luyện đọc:
       - luyen/index.md
-      - Bậc 1. Ong ở thành phố: luyen/bac-1.md
-      - Bậc 2. Kho hạt giống: luyen/bac-2.md
-      - Bậc 3. Bác sĩ rửa tay: luyen/bac-3.md
-      - Bậc 4. Nông trại nhiều tầng: luyen/bac-4.md
-      - Bậc 5. Bụi sa mạc: luyen/bac-5.md
-      - Bậc 6. Hoa tulip: luyen/bac-6.md
-      - Đề 1: luyen/de-1.md
-      - Đề 2: luyen/de-2.md
+      - Bài theo bậc:
+          - Bậc 1. Ong ở thành phố: luyen/bac-1.md
+          - Bậc 1. Con tem đầu tiên: luyen/bac-1b.md
+          - Bậc 2. Kho hạt giống: luyen/bac-2.md
+          - Bậc 2. Chim nhạn Bắc Cực: luyen/bac-2b.md
+          - Bậc 3. Bác sĩ rửa tay: luyen/bac-3.md
+          - Bậc 3. Phiến đá Rosetta: luyen/bac-3b.md
+          - Bậc 4. Nông trại nhiều tầng: luyen/bac-4.md
+          - Bậc 4. Thành phố nóng hơn vùng quê: luyen/bac-4b.md
+          - Bậc 5. Bụi sa mạc: luyen/bac-5.md
+          - Bậc 5. Thí nghiệm kẹo dẻo: luyen/bac-5b.md
+          - Bậc 6. Hoa tulip: luyen/bac-6.md
+          - Bậc 6. Đảo Phục Sinh: luyen/bac-6b.md
+      - Đề đầy đủ:
+          - Đề 1: luyen/de-1.md
+          - Đề 2: luyen/de-2.md
+          - Đề 3: luyen/de-3.md
+          - Đề 4: luyen/de-4.md
       - Nhật ký lỗi: luyen/nhat-ky.md

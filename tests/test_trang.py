@@ -41,7 +41,17 @@ def test_widget_tro_dung_du_lieu():
     assert used == names | quizzes
 
 
-@pytest.mark.parametrize("page", PAGES, ids=lambda p: p.stem)
+def test_trang_nao_cung_co_trong_muc_luc():
+    nav = (ROOT / "mkdocs.yml").read_text(encoding="utf-8")
+    thieu = [
+        str(p.relative_to(DOCS))
+        for p in DOCS.rglob("*.md")
+        if f"{p.relative_to(DOCS)}\n" not in nav
+    ]
+    assert thieu == []
+
+
+@pytest.mark.parametrize("page", PAGES, ids=lambda p: str(p.relative_to(ROOT)))
 def test_loi_van(page: Path):
     text = page.read_text(encoding="utf-8")
     assert not re.search(r"\b[Tt]ôi\b", text)

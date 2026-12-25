@@ -1,0 +1,32 @@
+# So sánh, giống và khác
+> Bài đọc học thuật liên tục đặt hai thứ cạnh nhau: hai loài, hai thời kỳ, hai nhóm người. Nhóm này cho biết chúng giống hay khác, bên nào hơn và hơn bao nhiêu. Đề rất hay đảo hai vế so sánh để hỏi True, False, Not Given.
+identical | adj | giống hệt nhau | The two keys looked *identical*, but only one opened the door. | exactly the same, exactly alike
+alike | adj, adv | giống nhau; như nhau | The twins look *alike* but have very different characters. | similar, the same; equally
+comparable | adj | tương đương, ngang nhau (comparable to, with) | The two cities are *comparable* in size. | similar, about the same, equivalent
+uniform | adj | đồng đều, như nhau ở mọi chỗ | The bricks are *uniform* in size and colour. | the same, even, consistent
+parallel | n, adj | điểm tương đồng; song song | There are clear *parallels* between the two stories. | similarity, likeness; side by side
+counterpart | n | người hoặc vật giữ vị trí tương ứng ở nơi khác | Workers in the north earn less than their *counterparts* in the south. | equivalent, person in the same position
+analogy | n | phép so sánh với một thứ tương tự để dễ hiểu | The teacher used the *analogy* of a pump to explain the heart. | comparison, likeness
+correspond | v | tương ứng với, khớp với (correspond to, with) | The numbers on the map *correspond* to the houses in the list. | match, agree with, relate to
+in common | phr | (có) chung, giống nhau ở điểm nào đó | The two languages have many words *in common*. | shared by both, share (= have in common)
+unlike | prep | khác với, không giống như | *Unlike* most birds, penguins cannot fly. | in contrast to, different from
+contrary to | phr | trái với | *Contrary to* popular belief, camels do not store water in their humps. | in contrast to, despite, against
+conversely | adv | ngược lại (đổi chỗ hai vế) | Rich soil gives large crops. *Conversely*, poor soil gives small ones. | on the other hand, in the opposite way
+reverse | n, v, adj | điều ngược lại; đảo ngược | People expected prices to fall, but the *reverse* happened. | opposite; turn round, undo
+vary | v | khác nhau, thay đổi tùy trường hợp | Prices *vary* from shop to shop. | differ, change, be different
+gap | n | khoảng cách, mức chênh lệch | The age *gap* between the two brothers is ten years. | difference, distance
+discrepancy | n | chỗ không khớp, sự chênh lệch (giữa hai số liệu) | There was a *discrepancy* between the two sets of figures. | difference, mismatch, inconsistency
+unique | adj | độc nhất; chỉ có ở một nơi (unique to) | This plant is *unique* to the island and grows nowhere else. | found only in, one of a kind, unlike any other
+exception | n | ngoại lệ, trường hợp không theo quy luật chung | Most mammals cannot fly. Bats are the *exception*. | special case, unusual case
+superior | adj | tốt hơn, vượt trội (superior to) | The new engine is *superior* to the old one in every way. | better than, of higher quality
+inferior | adj | kém hơn (inferior to) | Cheap copies are usually *inferior* to the original product. | worse than, of lower quality, poorer
+preferable | adj | đáng chọn hơn (preferable to) | For short journeys, walking is *preferable* to driving. | better, more suitable, more desirable
+outnumber | v | đông hơn, nhiều hơn về số lượng | In this village, sheep *outnumber* people by ten to one. | be more than, exceed in number
+outweigh | v | lớn hơn, quan trọng hơn (lợi so với hại) | The benefits of the plan *outweigh* its costs. | be greater than, be more important than
+outperform | v | làm tốt hơn, đạt kết quả cao hơn | Small classes *outperformed* large ones in the reading test. | do better than, beat
+surpass | v | vượt qua, hơn hẳn | Sales this year *surpassed* all earlier records. | exceed, go beyond, beat
+overtake | v | vượt lên trước (về số lượng, vị trí) | Online sales may soon *overtake* sales in shops. | pass, go past, move ahead of
+lag behind | phr | tụt lại phía sau, chậm hơn | Wages have *lagged behind* prices for several years. | fall behind, trail, be slower than
+rank | v, n | đứng thứ, xếp hạng; thứ hạng | The city *ranks* second in the country for air quality. | come, be placed; position
+marginally | adv | một chút, không đáng kể | The new model is only *marginally* faster than the old one. | slightly, a little, a bit
+by far | phr | hơn hẳn, vượt xa (đi với so sánh hơn hoặc so sánh nhất) | Russia is *by far* the largest country in the world. | easily, clearly, without doubt

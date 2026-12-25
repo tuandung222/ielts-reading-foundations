@@ -1,0 +1,32 @@
+# Cơ thể, di truyền, tiến hóa
+> Bài đọc về gen, hóa thạch người cổ, tuổi thọ hay cấy ghép nội tạng đều cần nhóm từ này. Phần lớn là tên bộ phận và quá trình trong cơ thể, phải học thuộc vì khó đoán từ ngữ cảnh.
+organism | n | sinh vật, cơ thể sống | Bacteria are among the smallest living *organisms*. | living thing, life form
+cell | n | tế bào; ô, ngăn; phòng giam | The human body is made of trillions of *cells*. | smallest unit of a living thing
+tissue | n | mô (của cơ thể); khăn giấy | Muscle *tissue* uses more energy than fat. | group of similar cells, body material
+organ | n | cơ quan, nội tạng; đàn organ | The skin is the largest *organ* of the human body. | body part with a special job
+transplant | n, v | ca cấy ghép; cấy ghép | The first human heart *transplant* took place in 1967. | organ replacement; move into another body
+hormone | n | hoóc-môn, nội tiết tố | Growth in children is controlled by *hormones* in the blood. | chemical messenger in the body
+metabolism | n | sự trao đổi chất | People with a fast *metabolism* burn energy quickly, even at rest. | way the body turns food into energy
+joint | n, adj | khớp xương; chung, cùng làm | Running on hard ground can damage the knee *joints*. | place where two bones meet; shared, done together
+skeleton | n | bộ xương; bộ khung | The *skeleton* of an adult human has 206 bones. | bones of the body; frame
+skull | n | hộp sọ | The *skull* protects the brain from injury. | bones of the head
+limb | n | chi (tay hoặc chân); cành lớn | Whales lost their back *limbs* as they adapted to life in water. | arm or leg; branch
+upright | adj, adv | thẳng đứng, đứng thẳng | Early humans began to walk *upright* millions of years ago. | on two legs, standing straight, vertical
+gene | n | gen | A single *gene* decides whether the pea plant is tall or short. | piece of DNA passed from parents
+genetic | adj | (thuộc) gen, di truyền | The disease is *genetic*, so it often appears in the same family. | inherited, passed on through genes
+inherit | v | thừa hưởng (gen, tài sản) | Children *inherit* half of their genes from each parent. | receive from parents, be born with
+hereditary | adj | di truyền (từ cha mẹ sang con) | Some forms of deafness are *hereditary*. | inherited, passed from parent to child
+trait | n | đặc điểm, tính trạng | Eye colour is a *trait* that children get from their parents. | characteristic, feature, quality
+innate | adj | bẩm sinh | Some scientists believe the ability to learn language is *innate*. | inborn, natural, present from birth
+nurture | n, v | sự nuôi dạy; nuôi dưỡng | Intelligence depends on both nature and *nurture*. | upbringing, care; raise, look after
+sibling | n | anh chị em ruột | On average, *siblings* share about half of their genes. | brother or sister
+mutation | n | đột biến | A *mutation* in their DNA allows many adults to digest milk. | change in a gene, genetic change
+pass on | phr | truyền lại (gen, bệnh, kiến thức) | Parents *pass on* their genes to their children. | hand down, transmit, give
+descendant | n | hậu duệ, con cháu | Birds are the *descendants* of small dinosaurs. | later generation, child or grandchild
+natural selection | n | chọn lọc tự nhiên | Darwin explained evolution by *natural selection* in a book of 1859. | survival of the best adapted
+primate | n | động vật linh trưởng | Monkeys, apes and humans are all *primates*. | member of the monkey and ape group
+embryo | n | phôi, phôi thai | The heart of a human *embryo* starts to beat within weeks. | unborn baby or animal at an early stage
+mature | adj, v | trưởng thành, chín chắn; lớn lên, chín | Elephants *mature* slowly and may live for sixty years. | fully grown, adult; grow up, develop
+lifespan | n | tuổi thọ, vòng đời | The *lifespan* of a mouse is short, usually only a year or two. | length of life
+ageing | n, adj | sự lão hóa; đang già đi | Regular exercise can slow some effects of *ageing*. | growing old, getting older
+mortality | n | tỷ lệ tử vong; sự phải chết | Clean water greatly reduced child *mortality* in the cities. | death rate, number of deaths

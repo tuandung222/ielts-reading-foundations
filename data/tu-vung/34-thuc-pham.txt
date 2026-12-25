@@ -1,0 +1,32 @@
+# Thực phẩm, dinh dưỡng
+> Bài đọc về sức khỏe, lịch sử món ăn hay công nghiệp thực phẩm đều dùng nhóm từ này. Nhiều từ là tên chất và tên bệnh, khó đoán nếu chưa gặp lần nào.
+nutritious | adj | bổ dưỡng, giàu dinh dưỡng | Beans are cheap, filling and highly *nutritious*. | nourishing, healthy
+protein | n | chất đạm | Meat, eggs and beans are good sources of *protein*. | body-building substance in meat and beans
+carbohydrate | n | chất bột đường | Rice and bread are rich in *carbohydrates*. | starch and sugar
+calorie | n | calo (đơn vị đo năng lượng trong thức ăn) | A gram of fat contains more *calories* than a gram of sugar. | unit of energy in food
+intake | n | lượng ăn uống vào, lượng nạp vào | Doctors advise most adults to reduce their salt *intake*. | amount eaten or drunk, consumption
+deficiency | n | sự thiếu hụt (một chất) | An iron *deficiency* makes people feel weak and tired. | lack, shortage
+supplement | n, v | chất bổ sung, phần thêm vào; bổ sung | Some people take vitamin *supplements* during the winter. | extra, addition; add to
+malnutrition | n | suy dinh dưỡng | Without enough protein and vitamins, children may suffer from *malnutrition*. | poor nutrition, lack of proper food
+starve | v | chết đói, đói lả | When the crops failed for a second year, many villagers *starved*. | die of hunger, go hungry
+appetite | n | sự thèm ăn; sự ham muốn | The illness caused a loss of *appetite*, so he ate very little. | desire to eat, hunger
+obesity | n | bệnh béo phì | *Obesity* increases the risk of heart disease. | being very overweight
+diabetes | n | bệnh tiểu đường | People with *diabetes* must control the level of sugar in their blood. | disease of high blood sugar
+allergy | n | dị ứng | Children with a nut *allergy* must check every snack they eat. | bad reaction to a food or substance
+staple | n, adj | lương thực chính, món chính; chủ yếu | Rice is the *staple* food of much of Asia. | main food; basic, main
+cereal | n | cây ngũ cốc (lúa mì, lúa gạo, ngô); ngũ cốc ăn sáng | Wheat, rice and maize are the world's most important *cereals*. | grain crop, grain
+dairy | n, adj | sản phẩm từ sữa; thuộc về sữa | *Dairy* products such as cheese are rich in calcium. | milk-based, made from milk
+beverage | n | đồ uống | Tea is one of the most popular *beverages* in the world. | drink
+vegetarian | n, adj | người ăn chay; (thuộc) ăn chay, không có thịt | Many *vegetarians* get their protein from beans and nuts. | person who eats no meat; meat-free
+ingredient | n | nguyên liệu, thành phần | Flour is the main *ingredient* of bread. | component, item in a recipe
+recipe | n | công thức nấu ăn | The *recipe* says to bake the cake for forty minutes. | cooking instructions
+cuisine | n | ẩm thực, phong cách nấu ăn (của một vùng) | Italian *cuisine* is known around the world for pasta and pizza. | style of cooking, food
+flavour | n, v | hương vị; tạo vị | Salt brings out the *flavour* of the meat. | taste
+bitter | adj | đắng; gay gắt, cay đắng | Many people add sugar because the tea tastes *bitter*. | sharp-tasting, not sweet; angry
+spice | n | gia vị (tiêu, quế, gừng...) | Traders brought pepper and other *spices* from Asia to Europe. | seasoning, flavouring
+edible | adj | ăn được | Not all wild mushrooms are *edible*; some are poisonous. | safe to eat, fit to eat
+raw | adj | sống, chưa nấu; thô, chưa chế biến | Carrots can be eaten *raw* or cooked. | uncooked; unprocessed
+processed | adj | đã qua chế biến công nghiệp | *Processed* foods often contain a lot of salt and sugar. | factory-made, treated
+additive | n | chất phụ gia | Chemical *additives* keep the bread soft for longer. | added substance, added chemical
+ferment | v | lên men | Milk is *fermented* to make yoghurt. | be changed by bacteria or yeast
+spoil | v | (thức ăn) hỏng, ôi; làm hỏng | Milk *spoils* quickly if it is left in the sun. | go bad, go off; ruin

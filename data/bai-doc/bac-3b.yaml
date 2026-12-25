@@ -1,0 +1,112 @@
+title: The stone that unlocked a language
+band: "5.5"
+minutes: 14
+paras:
+  - |
+    In the summer of 1799, French soldiers were repairing an old fort near the Egyptian town of Rosetta when they found a broken block of dark stone in a wall. One side was covered with writing. The officer in charge realised that it might be important and sent it to the scholars who had come to Egypt with the French army. Two years later the French were defeated, and the stone passed to the British. It has been in the British Museum in London since 1802.
+  - |
+    What made the stone so valuable was not its message but its form. The same text had been cut into it three times: once in hieroglyphs, the picture signs of the ancient Egyptians, once in a simpler Egyptian script used for everyday purposes, and once in ancient Greek. Scholars could read Greek without difficulty. Nobody, however, had been able to read hieroglyphs for more than a thousand years. Here, at last, was a translation to work from.
+  - |
+    The task proved far harder than expected, partly because of a mistaken belief. For centuries, Europeans had assumed that each hieroglyph was a symbol that stood for a whole idea, and not for a sound. An English scientist, Thomas Young, took the first steps away from this view. Earlier scholars had suggested that the oval rings drawn around some groups of signs contained royal names. By comparing one of these rings with the name of King Ptolemy in the Greek text, Young worked out the sounds of several signs. He believed, however, that signs were used in this way only for foreign names.
+  - |
+    The final step was taken by a young Frenchman, Jean-François Champollion. He had an advantage over Young: he had studied Coptic, a later form of the Egyptian language that was still used in the churches of Egypt. Working with royal names from the stone and from other monuments, he found that sound signs also appeared in the names of Egyptian kings who had ruled long before the Greeks arrived. In 1822 he presented his discovery in Paris. Hieroglyphic writing, he went on to show, was a mixture in which some signs stood for sounds and others for ideas. His knowledge of Coptic then helped him to recognise the Egyptian words that the sounds spelled.
+  - |
+    In the years that followed, texts that had been silent since ancient times could be read again, and the modern study of ancient Egypt began. The message on the stone itself turned out to be rather ordinary. It is an official announcement, made by a group of priests in 196 BC, which praises the young king for his gifts to the temples. Its last lines order that copies should be set up in temples in all three kinds of writing. Without that order, the stone would have been of little use to anyone.
+vi:
+  - "Mùa hè năm 1799, lính Pháp đang sửa một pháo đài cũ gần thị trấn Rosetta của Ai Cập thì thấy một khối đá sẫm màu đã vỡ nằm trong một bức tường. Một mặt của nó phủ kín chữ. Viên sĩ quan chỉ huy nhận ra nó có thể quan trọng và gửi nó cho các học giả đã theo quân đội Pháp tới Ai Cập. Hai năm sau quân Pháp bị đánh bại, và phiến đá chuyển sang tay người Anh. Từ năm 1802 nó nằm ở Bảo tàng Anh tại London."
+  - "Thứ làm cho phiến đá quý giá đến vậy không phải nội dung mà là hình thức của nó. Cùng một văn bản được khắc lên đá ba lần: một lần bằng chữ tượng hình, tức các ký hiệu hình vẽ của người Ai Cập cổ, một lần bằng một kiểu chữ Ai Cập đơn giản hơn dùng cho việc thường ngày, và một lần bằng tiếng Hy Lạp cổ. Các học giả đọc tiếng Hy Lạp không khó khăn gì. Thế nhưng đã hơn một nghìn năm không ai đọc được chữ tượng hình. Giờ đây, cuối cùng cũng có một bản dịch để dựa vào."
+  - "Việc này hóa ra khó hơn dự tính rất nhiều, một phần vì một niềm tin sai. Suốt nhiều thế kỷ, người châu Âu cho rằng mỗi chữ tượng hình là một biểu tượng thay cho cả một ý, chứ không thay cho một âm. Một nhà khoa học người Anh, Thomas Young, đi những bước đầu tiên ra khỏi quan niệm này. Các học giả trước đó đã gợi ý rằng những vòng hình ô van vẽ quanh một số nhóm ký hiệu chứa tên vua chúa. Bằng cách so một vòng như thế với tên vua Ptolemy trong bản tiếng Hy Lạp, Young tìm ra âm của vài ký hiệu. Tuy vậy, ông tin rằng ký hiệu chỉ được dùng theo cách này cho tên nước ngoài."
+  - "Bước cuối cùng do một người Pháp trẻ tuổi, Jean-François Champollion, thực hiện. Ông có một lợi thế so với Young: ông đã học tiếng Copt, một dạng về sau của tiếng Ai Cập vẫn còn được dùng trong các nhà thờ ở Ai Cập. Làm việc với tên vua chúa trên phiến đá và trên các công trình cổ khác, ông phát hiện ký hiệu ghi âm cũng xuất hiện trong tên của những vị vua Ai Cập trị vì từ rất lâu trước khi người Hy Lạp tới. Năm 1822 ông trình bày phát hiện của mình ở Paris. Sau đó ông chứng minh tiếp rằng chữ tượng hình là một hệ pha trộn, trong đó một số ký hiệu ghi âm còn số khác ghi ý. Vốn hiểu biết về tiếng Copt giúp ông nhận ra các từ Ai Cập mà những âm đó ghép thành."
+  - "Trong những năm sau đó, các văn bản đã im lặng từ thời cổ đại lại đọc được, và ngành nghiên cứu Ai Cập cổ hiện đại ra đời. Còn nội dung khắc trên phiến đá hóa ra khá bình thường. Đó là một thông cáo chính thức do một nhóm thầy tế đưa ra năm 196 trước Công nguyên, ca ngợi vị vua trẻ vì những món ông ban cho các đền thờ. Mấy dòng cuối ra lệnh dựng các bản sao trong đền thờ bằng cả ba kiểu chữ. Không có lệnh đó thì phiến đá chẳng giúp được gì nhiều cho ai."
+groups:
+  - type: heading
+    options:
+      - "A quarrel between two scholars"
+      - "An ordinary message with one useful instruction"
+      - "A lucky find that soon changed owners"
+      - "How Egyptian priests learned to write"
+      - "A wrong idea and the first signs of progress"
+      - "The knowledge that made the last step possible"
+      - "One text written in three ways"
+      - "The difficulty of reading ancient Greek"
+    items:
+      - q: "Paragraph A"
+        a: iii
+        ev: "Two years later the French were defeated, and the stone passed to the British"
+        why: "Đoạn có hai việc: lính Pháp thấy phiến đá trong lúc sửa pháo đài, rồi hai năm sau nó chuyển sang tay người Anh. Tiêu đề iii gộp đủ cả hai. Chữ lucky không có trong bài, phải hiểu từ chỗ họ đang sửa tường chứ không đi tìm."
+        pp: [["find", "found a broken block"], ["changed owners", "passed to the British"], ["soon", "Two years later"]]
+      - q: "Paragraph B"
+        a: vii
+        ev: "The same text had been cut into it three times"
+        why: "Câu đầu nói giá trị nằm ở hình thức, câu thứ hai nói rõ hình thức đó: một văn bản, ba kiểu chữ. Tiêu đề viii trái với bài, vì các học giả đọc tiếng Hy Lạp không khó khăn gì."
+        pp: [["one text", "The same text"], ["in three ways", "three times"]]
+      - q: "Paragraph C"
+        a: v
+        ev: "partly because of a mistaken belief"
+        why: "Nửa đầu đoạn nói về niềm tin sai kéo dài nhiều thế kỷ, nửa sau nói Young đi những bước đầu tiên ra khỏi nó. Tiêu đề i là bẫy: đoạn C và D có tên hai học giả, nhưng bài không kể cuộc cãi vã nào giữa họ."
+        pp: [["a wrong idea", "a mistaken belief"], ["the first signs of progress", "took the first steps"]]
+      - q: "Paragraph D"
+        a: vi
+        ev: "He had an advantage over Young: he had studied Coptic"
+        why: "Câu đầu nói tới bước cuối cùng, câu thứ hai nói lợi thế của Champollion là biết tiếng Copt, và câu cuối đoạn quay lại đúng ý này. Ý nào có ở cả đầu và cuối đoạn thì thường là ý chính."
+        pp: [["the last step", "The final step"], ["the knowledge", "His knowledge of Coptic"]]
+      - q: "Paragraph E"
+        a: ii
+        ev: "The message on the stone itself turned out to be rather ordinary"
+        why: "Đoạn nói nội dung văn bản khá bình thường, nhưng mấy dòng cuối ra lệnh dựng bản sao bằng cả ba kiểu chữ, và nhờ lệnh đó phiến đá mới có ích. Tiêu đề vii chỉ khớp với một chi tiết ở cuối đoạn này. Đoạn mà ba kiểu chữ là ý chính là đoạn B."
+        pp: [["ordinary message", "rather ordinary"], ["instruction", "order"]]
+  - type: summary
+    form: notes
+    limit: ONE WORD ONLY
+    title: The Rosetta Stone
+    text: |
+      The find:
+      - discovered in 1799 by French {} who were working on a fort
+      - held in London since 1802
+      The writing:
+      - one text in three scripts, of which experts could already read the {} one
+      Thomas Young:
+      - matched a ring of signs with the name Ptolemy
+      - thought that signs stood for sounds only in {} names
+      Champollion:
+      - had learned {}, a later form of Egyptian
+      - showed that some signs stand for sounds and others for ideas
+      The message:
+      - an announcement made by {} in 196 BC
+    items:
+      - a: [soldiers]
+        ev: "French soldiers were repairing an old fort"
+        why: "Working on a fort là repairing an old fort. Scholars cũng tới Ai Cập cùng quân Pháp, nhưng họ là người nhận phiến đá chứ không phải người sửa pháo đài."
+        pp: [["discovered", "found"], ["working on a fort", "repairing an old fort"]]
+      - a: [Greek]
+        ev: "Scholars could read Greek without difficulty"
+        why: "Experts là scholars. Could already read khớp với could read ... without difficulty. Hai kiểu chữ Ai Cập thì lúc đó chưa ai đọc được."
+        pp: [["experts", "Scholars"], ["could already read", "could read Greek without difficulty"]]
+      - a: [foreign]
+        ev: "signs were used in this way only for foreign names"
+        why: "Đoạn C có hai loại tên. Royal names là thứ nằm trong các vòng ô van. Foreign names là giới hạn mà Young tin. Ghi chú có thought và only, khớp với He believed ... only for foreign names, nên điền foreign chứ không điền royal."
+        pp: [["thought", "believed"], ["stood for sounds", "worked out the sounds of several signs"]]
+      - a: [Coptic]
+        ev: "he had studied Coptic, a later form of the Egyptian language"
+        why: "Had learned là had studied. Cụm sau dấu phẩy giải thích Coptic là gì, và ghi chú giữ gần nguyên cụm đó. Không cần biết từ Coptic vẫn điền được nhờ vị trí của nó trong câu."
+        pp: [["had learned", "had studied"]]
+      - a: [priests]
+        ev: "made by a group of priests in 196 BC"
+        why: "Năm 196 BC là chữ neo để quét. Sau by cần danh từ chỉ người. Viết số nhiều như trong bài."
+        pp: [["announcement", "an official announcement"]]
+gloss:
+  fort: "pháo đài"
+  scholars: "học giả"
+  defeated: "bị đánh bại"
+  hieroglyphs: "chữ tượng hình Ai Cập"
+  script: "kiểu chữ viết"
+  mistaken belief: "niềm tin sai"
+  assumed: "cho rằng (mà không kiểm chứng)"
+  stood for: "biểu thị, thay cho"
+  oval: "hình ô van"
+  royal: "thuộc về vua chúa"
+  monuments: "công trình cổ để tưởng niệm"
+  mixture: "sự pha trộn"
+  priests: "thầy tế"
+  praises: "ca ngợi"
+  temples: "đền thờ"

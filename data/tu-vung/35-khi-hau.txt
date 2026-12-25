@@ -1,0 +1,32 @@
+# Khí hậu, thời tiết, thiên tai
+> Bão, lũ, động đất và biến đổi khí hậu là đề tài quen của bài đọc khoa học phổ thông. Nhóm này gồm tên hiện tượng, từ tả kiểu khí hậu, và từ nói về thiệt hại, cứu hộ.
+precipitation | n | lượng mưa và tuyết rơi (giáng thủy) | Deserts receive very little *precipitation* each year. | rainfall, rain and snow
+evaporate | v | bốc hơi | Water *evaporates* from the sea and later falls as rain. | turn into gas, dry up
+frost | n | sương giá, băng giá | A late *frost* in spring can kill young plants. | freezing weather, thin layer of ice
+thaw | v, n | tan băng, rã đông; kỳ băng tan | The frozen ground *thaws* in early summer. | melt, unfreeze
+lightning | n | sét, tia chớp | *Lightning* hit the tallest tree and started a fire. | flash of electricity in a storm
+tropical | adj | (thuộc) nhiệt đới | *Tropical* forests are warm and wet all year. | of the hot regions near the equator
+temperate | adj | ôn hòa, (thuộc) ôn đới | Britain has a *temperate* climate, neither very hot nor very cold. | mild, moderate
+arid | adj | khô cằn | Almost nothing grows in this *arid* region without irrigation. | very dry, desert-like
+mild | adj | ôn hòa, dịu; nhẹ | Winters on the coast are *mild*, and snow is rare. | gentle, not severe
+harsh | adj | khắc nghiệt | Polar animals have thick fur to protect them from the *harsh* cold. | severe, extreme, tough
+extreme | adj | cực đoan, khắc nghiệt; ở mức cao nhất | *Extreme* weather, such as floods and heatwaves, is becoming more common. | very severe, unusual
+monsoon | n | gió mùa; mùa mưa | Farmers in India wait for the *monsoon* to bring rain. | rainy season, seasonal wind
+hurricane | n | bão lớn (ở Đại Tây Dương) | The *hurricane* destroyed thousands of homes along the coast. | violent tropical storm, cyclone
+tsunami | n | sóng thần | An earthquake under the sea can cause a *tsunami*. | giant sea wave
+landslide | n | lở đất | Heavy rain caused a *landslide* that blocked the mountain road. | fall of earth and rock
+wildfire | n | cháy rừng, cháy đồng cỏ (lan nhanh) | Hot, dry winds helped the *wildfire* to spread. | forest fire, bushfire
+forecast | n, v | dự báo | The weather *forecast* warned of heavy snow. | prediction; predict
+meteorologist | n | nhà khí tượng học | *Meteorologists* use satellites to follow storms. | weather scientist, weather forecaster
+magnitude | n | độ lớn (của động đất); tầm cỡ | An earthquake of *magnitude* 7 can destroy a city. | size, strength, scale
+sea level | n | mực nước biển | When ice on land melts, the *sea level* rises. | height of the sea
+devastate | v | tàn phá | The flood *devastated* farms across the valley. | destroy, ruin, wreck
+catastrophe | n | thảm họa | The 2004 tsunami was a *catastrophe* for coastal villages. | disaster, tragedy
+debris | n | mảnh vỡ, đống đổ nát | After the storm, the streets were covered in *debris*. | wreckage, broken pieces, rubble
+casualty | n | người chết hoặc bị thương | The early warning kept the number of *casualties* low. | victim, person killed or injured
+evacuate | v | sơ tán | Thousands of people were *evacuated* before the volcano erupted. | move to safety, move out
+flee | v | bỏ chạy, chạy trốn | Families *fled* to higher ground as the water rose. | run away, escape
+shelter | n, v | nơi trú ẩn; trú, che chở | Schools were used as *shelters* for people who had lost their homes. | refuge, safe place; protect
+rescue | v, n | cứu; cuộc cứu hộ | Helicopters *rescued* people from the roofs of their houses. | save
+relief | n | sự cứu trợ, hàng cứu trợ; sự nhẹ nhõm | *Relief* reached the island three days after the storm. | aid, help; comfort
+withstand | v | chịu được, chống chịu | The new sea wall can *withstand* very large waves. | resist, survive, stand up to

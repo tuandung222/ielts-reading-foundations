@@ -1,0 +1,68 @@
+title: The brake that made tall buildings possible
+minutes: 8
+paras:
+  - |
+    Machines for lifting heavy loads are very old, and by the middle of the nineteenth century hoists driven by steam were common in factories and warehouses. They carried goods, not people. Every hoist hung from a rope, and if the rope broke, the platform and everything on it crashed to the bottom of the shaft. Few people were prepared to take that risk.
+  - |
+    In 1852 Elisha Otis, a mechanic at a bed factory near New York, was asked to build a hoist to move heavy equipment to an upper floor. Because he was worried about the men who would ride on it, he added a simple device. A spring fixed to the top of the platform was held bent by the pull of the rope. If the rope broke, the spring was released and forced metal bars into a row of teeth cut into the rails on either side, locking the platform in place.
+  - |
+    At first he received few orders, so Otis turned to showmanship. At a great exhibition in New York in 1854, he stood on a platform raised high above the crowd and ordered the rope to be cut. The platform dropped a few centimetres and stopped. "All safe, gentlemen," he announced. Sales increased, and in 1857 a department store in the city installed what is usually called the first safety lift for passengers.
+  - |
+    The effects went far beyond convenience. While stairs were the only way up, buildings rarely had more than five or six floors, and the highest rooms were the cheapest, since nobody wanted the climb. The lift turned this arrangement upside down. Tenants now paid most for the top floors, which offered light, clean air and distance from the noise of the street. Together with the steel frame, which appeared in the 1880s, the safe lift made the skyscraper possible.
+vi:
+  - "Máy nâng vật nặng đã có từ rất lâu, và tới giữa thế kỷ mười chín, các tời nâng chạy bằng hơi nước đã phổ biến trong nhà máy và nhà kho. Chúng chở hàng, không chở người. Tời nào cũng treo trên một sợi dây, và nếu dây đứt thì cả sàn nâng lẫn mọi thứ trên đó rơi thẳng xuống đáy giếng thang. Ít ai sẵn lòng chấp nhận rủi ro đó."
+  - "Năm 1852, Elisha Otis, một thợ máy ở một xưởng làm giường gần New York, được giao dựng một chiếc tời để đưa thiết bị nặng lên tầng trên. Vì lo cho những người sẽ đứng trên đó, ông gắn thêm một bộ phận đơn giản. Một chiếc lò xo gắn trên đỉnh sàn nâng bị sức kéo của dây giữ ở thế cong. Nếu dây đứt, lò xo được thả ra và đẩy các thanh kim loại vào một hàng răng khía trên thanh ray ở hai bên, khóa cứng sàn nâng tại chỗ."
+  - "Lúc đầu ông nhận được ít đơn đặt hàng, nên Otis chuyển sang trình diễn trước đám đông. Tại một cuộc triển lãm lớn ở New York năm 1854, ông đứng trên một sàn nâng được kéo lên cao phía trên đám đông rồi ra lệnh cắt dây. Sàn nâng tụt xuống vài xăng-ti-mét rồi dừng lại. \"Tất cả an toàn, thưa các ngài\", ông tuyên bố. Hàng bán chạy hơn, và năm 1857 một cửa hàng bách hóa trong thành phố lắp chiếc thang máy thường được coi là thang máy an toàn chở khách đầu tiên."
+  - "Tác động của nó vượt xa chuyện tiện lợi. Khi cầu thang còn là lối duy nhất để lên cao, các tòa nhà hiếm khi có quá năm hay sáu tầng, và những phòng cao nhất là rẻ nhất, vì không ai muốn leo. Thang máy đảo ngược trật tự này. Giờ người thuê trả nhiều tiền nhất cho các tầng trên cùng, nơi có ánh sáng, không khí sạch và cách xa tiếng ồn của đường phố. Cùng với khung thép, thứ xuất hiện vào những năm 1880, thang máy an toàn đã khiến nhà chọc trời trở thành điều làm được."
+groups:
+  - type: ending
+    options:
+      - "lowering the price of his hoists."
+      - "were valued for being far from the street."
+      - "he feared for the workers who would stand on it."
+      - "were considered too dangerous for passengers."
+      - "having the rope cut while he was on the platform."
+      - "were let at the lowest rents."
+      - "the rope no longer pulled on it."
+    items:
+      - q: "Before Otis's invention, the hoists used in factories"
+        a: D
+        ev: "They carried goods, not people"
+        why: "Nửa đầu kết thúc bằng một chủ ngữ số nhiều, nên đuôi phải mở đầu bằng động từ: chỉ còn B, D, F. Bài nói tời chỉ chở hàng vì dây đứt thì rơi, ít ai dám liều. B và F nói về tầng nhà, không ghép được với hoists."
+        pp: [["too dangerous for passengers", "Few people were prepared to take that risk"]]
+      - q: "Otis added a safety device to his hoist because"
+        a: C
+        ev: "Because he was worried about the men who would ride on it"
+        why: "Sau because phải là một mệnh đề có chủ ngữ và động từ: chỉ còn C và G. G là điều kiện làm lò xo bật ra, không phải lý do Otis gắn thêm thiết bị."
+        pp: [["feared for", "was worried about"], ["the workers who would stand on it", "the men who would ride on it"]]
+      - q: "The spring in the device was set free when"
+        a: G
+        ev: "If the rope broke, the spring was released"
+        why: "Sau when cũng cần một mệnh đề: C hoặc G. Lò xo bị sức kéo của dây giữ cong, nên khi dây đứt, tức dây không còn kéo nữa, lò xo bật ra. Bài không dùng chữ nào của đuôi G ngoài rope."
+        pp: [["was set free", "was released"], ["no longer pulled on it", "held bent by the pull of the rope ... If the rope broke"]]
+      - q: "At the exhibition, Otis won the confidence of the public by"
+        a: E
+        ev: "ordered the rope to be cut"
+        why: "Sau by là động từ thêm ing: chỉ còn A và E. A nghe hợp lý với người muốn bán hàng, nhưng bài không nói ông giảm giá. Ông cho cắt dây khi chính ông đang đứng trên sàn nâng."
+        pp: [["having the rope cut", "ordered the rope to be cut"], ["while he was on the platform", "he stood on a platform raised high above the crowd"]]
+      - q: "After lifts became common, the top floors of buildings"
+        a: B
+        ev: "which offered light, clean air and distance from the noise of the street"
+        why: "F đúng sự thật trong bài, nhưng đúng với thời chưa có thang máy: the highest rooms were the cheapest. Nửa đầu nói After lifts became common, lúc đó tầng trên cùng đắt nhất và được chuộng vì xa đường phố."
+        pp: [["being far from the street", "distance from the noise of the street"], ["were valued", "Tenants now paid most for the top floors"]]
+gloss:
+  hoists: "tời nâng, thang nâng hàng"
+  warehouses: "nhà kho"
+  shaft: "giếng thang"
+  mechanic: "thợ máy"
+  spring: "lò xo"
+  held bent: "bị giữ ở thế cong"
+  released: "được thả ra"
+  rails: "thanh ray"
+  showmanship: "tài trình diễn trước đám đông"
+  exhibition: "cuộc triển lãm"
+  department store: "cửa hàng bách hóa"
+  convenience: "sự tiện lợi"
+  upside down: "lộn ngược"
+  tenants: "người thuê nhà"
+  skyscraper: "nhà chọc trời"

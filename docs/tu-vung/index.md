@@ -16,23 +16,32 @@ Nghiên cứu của Laufer và Ravenhorst-Kalovski (2010) đưa ra hai ngưỡng
 
 ## Danh sách của repo giúp được tới đâu
 
-Để biết thật, repo đo trên 150 bài bách khoa về các chủ đề hay gặp trong IELTS, lấy 1.500 chữ đầu mỗi bài, bỏ tên riêng và số:
+Để biết thật, repo đo trên 150 bài bách khoa về các chủ đề hay gặp trong IELTS, lấy 1.500 chữ đầu mỗi bài, bỏ tên riêng và số. Danh sách của repo có 1.200 mục, trong đó 1.125 là từ đơn, phần còn lại là cụm từ không tính vào phép đo này.
 
 | Người đọc | Số chữ nhận ra |
 |---|---|
 | Biết 1.500 từ gốc thông dụng nhất | 74% |
-| Biết thêm 720 từ đơn của repo | 80% |
+| Biết 1.500 từ đó và học hết từ đơn của repo | 82% |
 | Biết 3.000 từ gốc thông dụng nhất | 83% |
-| Biết thêm 720 từ đơn của repo | 86% |
+| Biết 3.000 từ đó và học hết từ đơn của repo | 87% |
 
 Hai điều rút ra:
 
 1. Học hết danh sách thì có tiến bộ rõ, nhưng **vẫn còn từ lạ trong mọi bài đọc**. Đây là chuyện bình thường. Band 6.5 không đòi hiểu hết bài.
-2. Bài bách khoa có nhiều thuật ngữ hơn bài IELTS. Trên các bài đọc của chính repo, hai con số cuối là 92% và 93%.
+2. Bài bách khoa có nhiều thuật ngữ hơn bài IELTS. Trên các bài đọc của chính repo, hai con số cuối của bảng là 92% và 93%.
 
 Khoảng 60 từ ở nhóm 25 và 26 được chọn nhờ chính 150 bài này, nên phép đo có phần thuận lợi cho danh sách.
 
-Vì vậy cần ba thứ đi cùng nhau: danh sách từ, [cách đoán nghĩa](doan-nghia.md) và [cách nhận ra từ bị viết lại](dien-dat-lai.md).
+Vì vậy danh sách từ phải đi cùng kỹ năng xử lý từ. Có sáu trang cho phần này:
+
+| Trang | Dùng khi |
+|---|---|
+| [Nhận ra ý được viết lại](dien-dat-lai.md) | Biết cả hai từ mà không nhận ra chúng nói cùng một ý |
+| [Đoán từ qua cấu tạo](cau-tao-tu.md) | Từ dài, có phần đầu hoặc phần cuối quen mắt |
+| [Đoán nghĩa từ lạ](doan-nghia.md) | Từ lạ hẳn, phải dựa vào câu xung quanh |
+| [Từ quen mà nghĩa lạ](nhieu-nghia.md) | Từ nào cũng biết mà câu vẫn vô lý |
+| [Các cặp từ dễ nhầm](de-nham.md) | Đọc nhầm từ này thành từ khác vì mặt chữ giống nhau |
+| [Cụm từ đi liền nhau](cum-tu-co-dinh.md) | Đọc từng chữ thì chậm, cần nhận cả cụm một lần |
 
 ## Học để nhận mặt, không cần học để viết
 
@@ -61,9 +70,9 @@ Trang [Ôn từ mỗi ngày](on-moi-ngay.md) làm sẵn ba bước này và tự
 5. **5 phút.** Đọc đoạn văn ở cuối trang, trả lời hai câu.
 6. **2 phút.** Bấm *Che nghĩa* ở bảng từ, lướt lại các từ vừa quên.
 
-## 26 nhóm từ
+## Bốn mươi nhóm từ
 
-**Lớp nền, học trước.** Các từ này có mặt ở mọi chủ đề.
+**Lớp nền, học trước.** Các từ này có mặt ở mọi chủ đề. Thẻ ôn cũng đưa ra theo thứ tự này.
 
 | Nhóm | Vì sao cần |
 |---|---|
@@ -77,7 +86,13 @@ Trang [Ôn từ mỗi ngày](on-moi-ngay.md) làm sẵn ba bước này và tự
 | [08. Động từ học thuật](08-dong-tu.md) | Gặp ở mọi bài |
 | [24. Cụm động từ](24-cum-tu.md) | Hay được dùng để viết lại |
 | [25](25-pho-quat-1.md) và [26. Từ phổ quát](26-pho-quat-2.md) | Chọn theo số liệu đếm từ |
+| [27. Thời gian, trình tự](27-thoi-gian.md) | Biết việc nào xảy ra trước, còn kéo dài hay đã xong |
+| [28. So sánh, giống và khác](28-so-sanh.md) | Đọc câu so sánh hai vật, hai nhóm, hai thời kỳ |
+| [29. Thái độ của người viết](29-thai-do.md) | Trả lời câu hỏi về quan điểm |
+| [30. Vấn đề, giải pháp](30-van-de.md) | Theo được bài nêu khó khăn rồi nêu cách xử lý |
 
-**Lớp chủ đề, học sau.** [09. Động vật](09-dong-vat.md), [10. Thực vật, nông nghiệp](10-thuc-vat.md), [11. Môi trường](11-moi-truong.md), [12. Trái Đất, đại dương](12-trai-dat.md), [13. Năng lượng, vật liệu](13-nang-luong.md), [14. Công nghệ](14-cong-nghe.md), [15. Lịch sử](15-lich-su.md), [16. Đô thị](16-do-thi.md), [17. Kinh tế](17-kinh-te.md), [18. Tâm lý](18-tam-ly.md), [19. Giáo dục, ngôn ngữ](19-giao-duc.md), [20. Y học](20-y-hoc.md), [21. Xã hội](21-xa-hoi.md), [22. Văn hóa](22-van-hoa.md), [23. Vật lý, không gian](23-khoa-hoc.md).
+**Lớp chủ đề, học sau.** [09. Động vật](09-dong-vat.md), [10. Thực vật, nông nghiệp](10-thuc-vat.md), [11. Môi trường](11-moi-truong.md), [12. Trái Đất, đại dương](12-trai-dat.md), [13. Năng lượng, vật liệu](13-nang-luong.md), [14. Công nghệ](14-cong-nghe.md), [15. Lịch sử](15-lich-su.md), [16. Đô thị](16-do-thi.md), [17. Kinh tế](17-kinh-te.md), [18. Tâm lý](18-tam-ly.md), [19. Giáo dục, ngôn ngữ](19-giao-duc.md), [20. Y học](20-y-hoc.md), [21. Xã hội](21-xa-hoi.md), [22. Văn hóa](22-van-hoa.md), [23. Vật lý, không gian](23-khoa-hoc.md), [31. Giao thông, du lịch](31-giao-thong.md), [32. Công việc, kinh doanh](32-cong-viec.md), [33. Truyền thông, quảng cáo](33-truyen-thong.md), [34. Thực phẩm, dinh dưỡng](34-thuc-pham.md), [35. Khí hậu, thiên tai](35-khi-hau.md), [36. Kiến trúc, xây dựng](36-kien-truc.md), [37. Luật, chính quyền](37-luat.md), [38. Não bộ, trí nhớ](38-nao-bo.md), [39. Cơ thể, di truyền](39-co-the.md), [40. Thể thao, vận động](40-the-thao.md).
+
+Ít ngày thì chỉ học lớp nền. Mười lăm nhóm này là 450 mục, và mọi bài đọc đều dùng tới chúng. Lớp chủ đề chỉ có ích khi đề rơi đúng chủ đề đó.
 
 Trong bảng từ, cột *Cách nói khác* ghi những từ gần nghĩa mà đề có thể dùng để viết lại. Chúng gần nghĩa chứ không phải lúc nào cũng thay được cho nhau.

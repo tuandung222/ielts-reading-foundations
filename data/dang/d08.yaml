@@ -9,6 +9,11 @@ paras:
     This tangle of roots is of great value to other living things. Young fish hide there from larger ones, and many of the species caught by local fishing boats spend the first months of their lives among mangroves. The trees also protect people. In a storm they reduce the height of the waves, and the villages behind them suffer less damage.
   - |
     Even so, large areas have been cut down since the 1980s, above all to make ponds for shrimp farming. The ponds are often abandoned after a few years because of disease, and by then the soil may be too acid for the trees to return without help.
+vi:
+  - "Cây ngập mặn là những loài cây mọc ở nơi ít loài cây nào khác sống nổi, trên các bờ biển nhiệt đới lầy bùn bị nước mặn phủ lên hai lần mỗi ngày. Một số loài chặn phần lớn muối lại ngay ở rễ. Những loài khác hút muối vào rồi đẩy ra qua lá, và lá của chúng thường phủ những tinh thể trắng li ti."
+  - "Lớp bùn nơi chúng đứng gần như không có oxy. Vì vậy nhiều loài cây ngập mặn mọc lên những chiếc rễ đặc biệt, giống các ngón tay mảnh, lấy không khí trực tiếp khi triều xuống. Những rễ khác cong xuống từ thân cây và giữ cây đứng vững trong nền đất mềm."
+  - "Mớ rễ đan vào nhau này có giá trị lớn với các sinh vật khác. Cá con trốn ở đó để tránh cá lớn hơn, và nhiều loài mà tàu cá địa phương đánh bắt sống những tháng đầu đời giữa các cây ngập mặn. Những cái cây này cũng bảo vệ con người. Khi có bão, chúng làm giảm độ cao của sóng, và các ngôi làng phía sau chịu ít thiệt hại hơn."
+  - "Dù vậy, từ những năm 1980 nhiều diện tích lớn đã bị chặt, trước hết là để làm ao nuôi tôm. Các ao này thường bị bỏ hoang sau vài năm vì dịch bệnh, và tới lúc đó đất có thể đã quá chua khiến cây không thể mọc lại nếu không có trợ giúp."
 groups:
   - type: sentence
     limit: ONE WORD ONLY

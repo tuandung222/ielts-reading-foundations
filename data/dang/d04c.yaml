@@ -1,0 +1,73 @@
+title: The vegetable that Europe refused to eat
+minutes: 10
+paras:
+  - |
+    High in the Andes of South America, people were growing potatoes thousands of years before any European saw one. Farmers there even made use of the bitter cold of mountain nights. They left small potatoes outside to freeze, pressed the water out with their feet and dried what remained in the sun. This food, known as chuño, could be stored for years, so a village still had something to eat after a poor harvest.
+  - |
+    Spanish ships brought the plant to Europe in the second half of the sixteenth century, but for generations most Europeans would not eat it. Some feared it because it belongs to the same family as deadly nightshade, a well-known poisonous plant, and its own leaves are harmful. Others were troubled because the plant is not mentioned in the Bible, or believed that its lumpy shape was a sign that it caused disease. In many places it was grown only as food for animals.
+  - |
+    In France, opinion changed largely through the efforts of one man. Antoine-Augustin Parmentier, an army pharmacist, was taken prisoner during a war with Prussia and given little except potatoes to eat. To his surprise, he came out of prison in good health. Back in France, he is said to have placed soldiers around a potato field during the day and removed them at night, so that local people, sure that anything guarded must be valuable, would creep in and steal the plants.
+  - |
+    Rulers had practical reasons for supporting such efforts. A field of potatoes feeds far more people than the same field planted with wheat, and the plant does well in poor soil and cool, wet summers. It also suited an age of frequent wars. Soldiers marching through the countryside burned or trampled fields of grain, but a crop hidden under the ground was much harder to destroy.
+  - |
+    No country came to rely on the potato more than Ireland, where by the 1840s a large part of the population ate little else. In 1845 a plant disease called blight, which had arrived from North America, turned the potatoes black and rotten in the fields. It returned in the following years. About a million people died, and at least a million more left the country.
+  - |
+    The damage was so complete because of the way potatoes are grown. A farmer does not sow seeds but plants pieces of last year's potatoes, so each new plant is an exact copy of its parent. Irish fields were filled with a single variety, and a disease that could kill one plant could kill them all. In the Andes, by contrast, farmers have always grown many different kinds side by side, and some usually survive when others fail.
+vi:
+  - "Trên vùng núi Andes cao của Nam Mỹ, con người đã trồng khoai tây từ hàng nghìn năm trước khi có người châu Âu nào nhìn thấy nó. Nông dân ở đó còn biết tận dụng cái lạnh buốt của đêm vùng núi. Họ để những củ khoai nhỏ ngoài trời cho đóng băng, dùng chân ép cho ra hết nước rồi phơi phần còn lại dưới nắng. Món này, gọi là chuño, có thể cất giữ nhiều năm, nên sau một vụ thu hoạch kém, cả làng vẫn có cái ăn."
+  - "Tàu Tây Ban Nha mang loài cây này về châu Âu vào nửa sau thế kỷ mười sáu, nhưng suốt nhiều thế hệ, phần lớn người châu Âu không chịu ăn nó. Có người sợ vì nó cùng họ với cà dược (deadly nightshade), một loài cây độc ai cũng biết, và lá của chính nó cũng có hại. Những người khác thì băn khoăn vì loài cây này không được nhắc tới trong Kinh Thánh, hoặc tin rằng hình dạng sần sùi của nó là dấu hiệu cho thấy nó gây bệnh. Ở nhiều nơi, người ta chỉ trồng nó làm thức ăn cho gia súc."
+  - "Ở Pháp, cách nghĩ thay đổi phần lớn nhờ công sức của một người. Antoine-Augustin Parmentier, một dược sĩ quân đội, bị bắt làm tù binh trong một cuộc chiến với nước Phổ và hầu như chỉ được cho ăn khoai tây. Ông ngạc nhiên khi ra tù mà vẫn khỏe mạnh. Về lại Pháp, người ta kể rằng ông cho lính canh quanh một ruộng khoai tây vào ban ngày rồi rút lính đi vào ban đêm, để dân quanh vùng, vốn tin chắc rằng thứ gì được canh gác hẳn phải quý, lẻn vào nhổ trộm cây."
+  - "Giới cầm quyền có những lý do thực tế để ủng hộ các nỗ lực như vậy. Một cánh đồng khoai tây nuôi được nhiều người hơn hẳn so với chính cánh đồng ấy trồng lúa mì, và loài cây này mọc tốt trên đất xấu, trong những mùa hè mát và ẩm. Nó cũng hợp với một thời đại hay có chiến tranh. Lính hành quân qua vùng quê đốt hoặc giẫm nát các ruộng ngũ cốc, còn một loại cây trồng nằm khuất dưới đất thì khó phá hủy hơn nhiều."
+  - "Không nước nào trở nên phụ thuộc vào khoai tây nhiều như Ireland, nơi tới những năm 1840 một phần lớn dân số hầu như không ăn gì khác. Năm 1845, một bệnh của cây gọi là bệnh tàn rụi, vốn đến từ Bắc Mỹ, làm khoai tây đen lại và thối ngay ngoài đồng. Bệnh quay lại trong những năm sau đó. Khoảng một triệu người chết, và ít nhất một triệu người nữa rời bỏ đất nước."
+  - "Thiệt hại trọn vẹn tới vậy là do cách người ta trồng khoai tây. Nông dân không gieo hạt mà trồng những miếng cắt từ củ khoai năm trước, nên mỗi cây mới là một bản sao y hệt cây mẹ. Ruộng đồng Ireland chỉ toàn một giống duy nhất, và một bệnh giết được một cây thì giết được tất cả. Ngược lại, ở vùng Andes, nông dân xưa nay vẫn trồng nhiều loại khác nhau cạnh nhau, và khi loại này hỏng thì thường vẫn có loại khác sống sót."
+groups:
+  - type: info
+    note: "You may use any letter more than once."
+    options: [A, B, C, D, E, F]
+    items:
+      - q: "a reason why one disease was able to destroy every plant in a field"
+        a: F
+        ev: "so each new plant is an exact copy of its parent"
+        why: "Đoạn E và đoạn F cùng nói về bệnh tàn rụi, nhưng đoạn E chỉ kể bệnh xuất hiện và số người chết. Lý do bệnh diệt được mọi cây nằm ở đoạn F: cây nào cũng là bản sao của cây mẹ, cả cánh đồng chỉ có một giống."
+        pp: [["a reason", "because of the way potatoes are grown"], ["destroy every plant", "could kill them all"]]
+      - q: "a description of a method of preserving food"
+        a: A
+        ev: "They left small potatoes outside to freeze, pressed the water out with their feet and dried what remained in the sun"
+        why: "Mô tả một cách làm thì có các bước nối nhau: để đóng băng, ép nước, phơi khô. Preserving là giữ cho thức ăn không hỏng, khớp với could be stored for years."
+        pp: [["preserving food", "could be stored for years"]]
+      - q: "an account of a personal experience that showed one man the value of the potato"
+        a: C
+        ev: "To his surprise, he came out of prison in good health"
+        why: "An account là lời kể một chuyện đã xảy ra. Parmentier hầu như chỉ ăn khoai tây trong tù mà ra tù vẫn khỏe, và chính chuyện đó cho ông thấy khoai tây là thức ăn tốt. Đoạn B và đoạn D nói về ý kiến của nhiều người, không kể trải nghiệm của riêng ai."
+        pp: [["a personal experience", "taken prisoner ... given little except potatoes to eat"], ["the value of the potato", "came out of prison in good health"]]
+      - q: "an explanation of why potatoes suffered less than other crops in wartime"
+        a: D
+        ev: "a crop hidden under the ground was much harder to destroy"
+        why: "Đoạn C có war và soldiers nhưng không nói gì về việc chiến tranh phá hoại mùa màng. Lời giải thích ở đoạn D: lính đốt và giẫm nát ruộng ngũ cốc, còn củ khoai nằm khuất dưới đất."
+        pp: [["other crops", "fields of grain"], ["in wartime", "an age of frequent wars"], ["suffered less", "much harder to destroy"]]
+      - q: "a reference to a religious reason for distrusting the potato"
+        a: B
+        ev: "the plant is not mentioned in the Bible"
+        why: "Đoạn B nêu ba lý do khiến người ta ngờ vực khoai tây. Chữ hạn định religious chỉ khớp với một lý do: không có trong Kinh Thánh. A reference to chỉ đòi bài nhắc tới, nên bằng chứng có thể ngắn như ở đây."
+        pp: [["distrusting", "were troubled"], ["religious", "the Bible"]]
+      - q: "an example of a trick intended to make a crop seem valuable"
+        a: C
+        ev: "sure that anything guarded must be valuable"
+        why: "Mẹo là cho lính canh ban ngày rồi rút đi ban đêm để dân tưởng khoai tây quý. Đoạn C được dùng lần thứ hai, lời dẫn cho phép. Đoạn E không khớp câu nào: dạng này không bắt đoạn nào cũng phải được chọn."
+        pp: [["a trick", "placed soldiers around a potato field during the day and removed them at night"], ["seem valuable", "must be valuable"]]
+gloss:
+  bitter cold: "cái lạnh buốt"
+  harvest: "vụ thu hoạch"
+  deadly nightshade: "cây cà dược, một loài cây độc"
+  poisonous: "có độc"
+  troubled: "băn khoăn, lo ngại"
+  lumpy: "sần sùi, lổn nhổn"
+  pharmacist: "dược sĩ"
+  taken prisoner: "bị bắt làm tù binh"
+  creep in: "lẻn vào"
+  trampled: "giẫm nát"
+  rely on: "phụ thuộc vào"
+  blight: "bệnh tàn rụi ở cây trồng"
+  rotten: "thối"
+  sow: "gieo (hạt)"
+  variety: "giống (cây trồng)"

@@ -1,26 +1,34 @@
 # Luyện đọc
 
-## Sáu bài tăng dần
+## Mười hai bài theo bậc
 
-Mỗi bài có đồng hồ, chữa từng câu, trích câu làm bằng chứng và bảng đối chiếu cách nói trong đề với cách nói trong bài. Nộp bài xong thì mở được bản dịch từng đoạn.
+Mỗi bậc có hai bài. Bài nào cũng có đồng hồ, chữa từng câu, trích câu làm bằng chứng và bảng đối chiếu cách nói trong đề với cách nói trong bài. Nộp bài xong thì mở được bản dịch từng đoạn.
 
-| Bài | Chủ đề | Mức |
+| Mức | Bài 1 | Bài 2 |
 |---|---|---|
-| [Bậc 1](bac-1.md) | Ong ở thành phố | 4.5 đến 5.0 |
-| [Bậc 2](bac-2.md) | Kho hạt giống Svalbard | 5.0 |
-| [Bậc 3](bac-3.md) | Bác sĩ rửa tay | 5.5 |
-| [Bậc 4](bac-4.md) | Nông trại nhiều tầng | 5.5 đến 6.0 |
-| [Bậc 5](bac-5.md) | Bụi sa mạc nuôi rừng | 6.0 |
-| [Bậc 6](bac-6.md) | Cơn sốt hoa tulip | 6.5 |
+| 4.5 đến 5.0 | [Ong ở thành phố](bac-1.md) | [Con tem đầu tiên](bac-1b.md) |
+| 5.0 | [Kho hạt giống Svalbard](bac-2.md) | [Chim nhạn Bắc Cực](bac-2b.md) |
+| 5.5 | [Bác sĩ rửa tay](bac-3.md) | [Phiến đá Rosetta](bac-3b.md) |
+| 5.5 đến 6.0 | [Nông trại nhiều tầng](bac-4.md) | [Thành phố nóng hơn vùng quê](bac-4b.md) |
+| 6.0 | [Bụi sa mạc nuôi rừng](bac-5.md) | [Thí nghiệm kẹo dẻo](bac-5b.md) |
+| 6.5 | [Cơn sốt hoa tulip](bac-6.md) | [Đảo Phục Sinh](bac-6b.md) |
 
-## Hai đề đầy đủ
+Làm bài 1 của một bậc trước. Nếu đúng dưới hai phần ba số câu thì chữa kỹ, học các từ đã lưu, rồi làm bài 2 của cùng bậc trước khi lên bậc tiếp theo.
+
+## Bốn đề đầy đủ
 
 | Đề | Ba bài đọc |
 |---|---|
 | [Đề 1](de-1.md) | Lịch sử xe đạp, hải ly trở lại nước Anh, có quá nhiều lựa chọn |
 | [Đề 2](de-2.md) | Bê tông, cách học để nhớ lâu, ngôn ngữ và suy nghĩ |
+| [Đề 3](de-3.md) | Người Hà Lan và biển, thuần hóa cáo bạc, hiệu ứng Mozart |
+| [Đề 4](de-4.md) | Lịch sử của giấy, rạn san hô, quy tắc 10.000 giờ |
 
-Mỗi đề 40 câu, 60 phút, độ dài nằm trong khoảng 2.150 đến 2.750 từ như đề thật.
+Mỗi đề 40 câu, 60 phút, độ dài nằm trong khoảng 2.150 đến 2.750 từ như đề thật. Không làm hai đề trong một ngày: chữa một đề cho kỹ mất nhiều thời gian hơn làm nó.
+
+## Bài tập theo từng dạng
+
+Mỗi bài giảng trong mục [Dạng câu hỏi](../dang/index.md) có ba bài tập ngắn, khó dần, chỉ luyện đúng một dạng. Khi nhật ký lỗi cho thấy một dạng sai nhiều, quay lại ba bài tập của dạng đó trước khi làm thêm đề.
 
 ## Cách chữa một bài
 
@@ -32,6 +40,8 @@ Phần này quan trọng hơn phần làm.
 4. **Chọn lý do sai** ở ô bên dưới mỗi câu. [Nhật ký lỗi](nhat-ky.md) sẽ cộng dồn lại.
 5. **Bấm từ lạ, lưu từ đáng lưu**, tối đa 10 từ mỗi bài.
 6. **Đọc lại cả bài** một lần nữa, đối chiếu bản dịch ở những câu còn vướng.
+
+Trang [Chữa đề](../chien-thuat/06-chua-de.md) dạy kỹ hơn: từng loại lỗi thì phải làm gì tiếp theo.
 
 ## Phần luyện này so với đề thật
 

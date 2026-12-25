@@ -21,7 +21,7 @@ Bộ sách Cambridge IELTS gồm các đề do chính nhà ra đề phát hành.
 
 ## Giới hạn cần biết
 
-1. **IELTS không công bố danh sách từ theo band.** 780 từ và cụm từ ở đây do repo chọn: các từ nền cho mọi bài học thuật, các từ theo chủ đề hay gặp, và khoảng 60 từ bổ sung nhờ đếm trên 150 bài bách khoa. Ba bậc chia theo tần suất trong tiếng Anh nói chung (thư viện `wordfreq`).
+1. **IELTS không công bố danh sách từ theo band.** 1.200 từ và cụm từ ở đây do repo chọn: các từ nền cho mọi bài học thuật, các từ theo chủ đề hay gặp, và khoảng 60 từ bổ sung nhờ đếm trên 150 bài bách khoa. Ba bậc chia theo tần suất trong tiếng Anh nói chung (thư viện `wordfreq`).
 2. **Bài đọc do repo soạn**, dựa trên sự kiện có thật đã được công bố rộng rãi, viết lại theo khuôn đề. Chúng không phải đề chính thức, chưa được hiệu chuẩn độ khó trên thí sinh. Không nên trích dẫn chúng làm nguồn.
 3. **Đoạn văn ở các trang nhóm từ** có mục đích luyện từ. Một số tình huống là ví dụ giả định, số liệu chỉ để minh họa.
 4. **Mốc 27 câu cho band 6.5** là nội suy giữa hai mốc chính thức, không phải con số do IELTS công bố.

@@ -10,4 +10,5 @@ Bài lập luận: câu chuyện phổ biến được kể trước rồi bị 
 
 <div data-bai="bac-6"></div>
 
-[Tiếp theo: Đề 1](de-1.md){ .md-button .md-button--primary }
+[Bài 2 của bậc này: Đảo Phục Sinh](bac-6b.md){ .md-button .md-button--primary }
+[Sang Đề 1](de-1.md){ .md-button }

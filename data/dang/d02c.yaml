@@ -1,0 +1,75 @@
+title: "Six dots: Louis Braille and his alphabet"
+minutes: 10
+paras:
+  - |
+    Louis Braille was born in 1809 in Coupvray, a village east of Paris, where his father made leather goods for horses. At the age of three he injured one eye while playing with a sharp tool in his father's workshop. The wound became infected, the infection spread to the other eye, and by the age of five he could see nothing at all.
+  - |
+    At ten, Louis won a place at a school for blind children in Paris, one of the first of its kind. Its pupils were taught to read by running their fingers over ordinary letters pressed into thick paper. Each letter had to be traced separately, so reading was painfully slow, and the books were enormous and few in number. Above all, the pupils had no means of writing anything themselves.
+  - |
+    In 1821 the school was shown a code devised by a former army officer, Charles Barbier, and known as 'night writing'. It was made up of raised dots, which could be read by touch in the dark, and the pupils found dots far easier to feel than letters. But the code had weaknesses. Its symbols stood for sounds, not letters, so words could not be spelt, and a single symbol could contain as many as twelve dots, too many to feel at one touch.
+  - |
+    Braille, then aged twelve, set out to do better. Over the next three years he cut the twelve dots down to six, arranged in two columns of three, a shape small enough to fit under a fingertip. Each pattern stood for a letter or a punctuation mark. A simple pointed tool was all that was needed to press the dots into paper, so its users could write as well as read. He published the system in 1829, when he was twenty.
+  - |
+    The pupils adopted it at once. The school did not: for a time one director even banned it, and the pupils went on using it in secret. Braille, who had become a teacher there, died of a lung disease in 1852, aged forty-three. The school gave his system official approval only two years later. It then spread from country to country. In 1952 his body was moved to the Panthéon in Paris, where France honours its greatest citizens.
+vi:
+  - "Louis Braille sinh năm 1809 ở Coupvray, một ngôi làng phía đông Paris, nơi cha ông làm đồ da cho ngựa. Lên ba tuổi, ông làm một mắt bị thương khi đang nghịch một dụng cụ nhọn trong xưởng của cha. Vết thương bị nhiễm trùng, chỗ nhiễm trùng lan sang mắt kia, và tới năm lên năm thì ông không còn nhìn thấy gì nữa."
+  - "Lên mười, Louis giành được một suất học ở một trường dành cho trẻ mù tại Paris, một trong những trường đầu tiên thuộc loại này. Học trò ở đó được dạy đọc bằng cách lướt ngón tay trên những chữ cái thông thường được dập nổi trên giấy dày. Phải lần theo từng chữ một nên đọc chậm tới mức khổ sở, sách thì to khổng lồ và có rất ít cuốn. Trên hết, học trò không có cách nào tự viết ra bất cứ thứ gì."
+  - "Năm 1821, nhà trường được xem một bộ mã do một cựu sĩ quan quân đội là Charles Barbier nghĩ ra, được gọi là 'chữ viết ban đêm'. Nó gồm những chấm nổi, có thể đọc bằng cách sờ trong bóng tối, và học trò thấy chấm dễ sờ hơn chữ cái rất nhiều. Nhưng bộ mã có điểm yếu. Các ký hiệu của nó thay cho âm chứ không thay cho chữ cái nên không viết được đúng chính tả của từ, và một ký hiệu có thể chứa tới mười hai chấm, quá nhiều để nhận ra bằng một lần chạm."
+  - "Braille, khi đó mười hai tuổi, bắt tay vào làm cho tốt hơn. Trong ba năm tiếp theo, ông giảm mười hai chấm xuống còn sáu, xếp thành hai cột, mỗi cột ba chấm, một hình đủ nhỏ để nằm gọn dưới đầu ngón tay. Mỗi kiểu chấm thay cho một chữ cái hoặc một dấu câu. Chỉ cần một dụng cụ nhọn đơn giản để ấn các chấm lên giấy, nên người dùng vừa đọc được vừa viết được. Ông công bố hệ thống này năm 1829, khi hai mươi tuổi."
+  - "Học trò dùng nó ngay. Nhà trường thì không: có thời gian một vị hiệu trưởng còn cấm hẳn, và học trò vẫn lén dùng. Braille, lúc này đã thành thầy giáo ở trường, mất vì một bệnh phổi năm 1852, ở tuổi bốn mươi ba. Phải tới hai năm sau nhà trường mới chính thức công nhận hệ thống của ông. Sau đó nó lan từ nước này sang nước khác. Năm 1952, thi hài ông được chuyển về điện Panthéon ở Paris, nơi nước Pháp tôn vinh những công dân vĩ đại nhất của mình."
+groups:
+  - type: tfng
+    items:
+      - q: "The tool in the workshop injured both of Braille's eyes."
+        a: "FALSE"
+        ev: "he injured one eye while playing with a sharp tool"
+        why: "Dụng cụ nhọn chỉ làm một mắt bị thương (one eye). Mắt còn lại hỏng về sau vì nhiễm trùng lan sang. Kết quả cuối cùng đúng là mù cả hai mắt, nhưng câu hỏi nói về vết thương do dụng cụ gây ra, và vết thương đó chỉ ở một mắt."
+        pp: [["the tool in the workshop", "a sharp tool in his father's workshop"]]
+      - q: "Braille's father had taught him how to use the tools in the workshop."
+        a: "NOT GIVEN"
+        ev: "while playing with a sharp tool in his father's workshop"
+        why: "Bài chỉ nói cậu bé nghịch một dụng cụ trong xưởng của cha. Không có câu nào về việc người cha dạy hay không dạy. Nghe hợp lý hay không hợp lý đều không phải là căn cứ."
+      - q: "The raised letters used at the school allowed pupils to read but not to write."
+        a: "TRUE"
+        ev: "the pupils had no means of writing anything themselves"
+        why: "Học trò đọc được bằng chữ dập nổi (were taught to read), nhưng không có cách nào để tự viết. Had no means of là không có phương tiện, không có cách."
+        pp: [["raised letters", "ordinary letters pressed into thick paper"], ["not to write", "had no means of writing"]]
+      - q: "Barbier's code had already been used by soldiers."
+        a: "NOT GIVEN"
+        ev: "a code devised by a former army officer"
+        why: "Người nghĩ ra bộ mã từng là sĩ quan, và mã đọc được trong bóng tối, nên rất dễ tự điền thêm rằng lính đã dùng nó. Bài không nói ai đã dùng bộ mã này trước khi nó tới trường."
+      - q: "Each symbol in Barbier's code represented a letter of the alphabet."
+        a: "FALSE"
+        ev: "Its symbols stood for sounds, not letters"
+        why: "Bài nói rõ ký hiệu thay cho âm, không thay cho chữ cái. Stood for và represented cùng nghĩa, câu hỏi chỉ đổi đúng một chữ: sounds thành letter."
+        pp: [["represented", "stood for"]]
+      - q: "Braille's design used half as many dots as the largest of Barbier's symbols."
+        a: "TRUE"
+        ev: "he cut the twelve dots down to six"
+        why: "Ký hiệu lớn nhất của Barbier có mười hai chấm (as many as twelve), Braille giảm còn sáu. Sáu là một nửa của mười hai. Đề thay con số bằng một phép tính."
+        pp: [["half as many", "twelve dots down to six"], ["the largest", "as many as twelve dots"]]
+      - q: "Braille's system was first published when he was fifteen."
+        a: "FALSE"
+        ev: "He published the system in 1829, when he was twenty"
+        why: "Mười lăm là tuổi ông làm xong phần chính: bắt đầu năm mười hai tuổi, làm trong ba năm. Còn công bố là năm hai mươi tuổi. Câu hỏi ghép con số của việc này vào việc kia."
+      - q: "The school officially accepted Braille's system after his death."
+        a: "TRUE"
+        ev: "The school gave his system official approval only two years later"
+        why: "Ông mất năm 1852, trường công nhận hai năm sau đó. Gave official approval được viết lại thành officially accepted."
+        pp: [["officially accepted", "gave his system official approval"], ["after his death", "only two years later"]]
+gloss:
+  injured: "làm bị thương"
+  wound: "vết thương"
+  infected: "bị nhiễm trùng"
+  traced: "được lần theo, dò theo"
+  painfully: "tới mức khổ sở"
+  devised: "nghĩ ra, chế ra"
+  raised: "nổi lên"
+  stood for: "thay cho, là ký hiệu của"
+  spelt: "được đánh vần, viết đúng chính tả"
+  set out to: "bắt tay vào (làm việc gì)"
+  columns: "cột"
+  fingertip: "đầu ngón tay"
+  adopted: "bắt đầu dùng, tiếp nhận"
+  banned: "cấm"
+  approval: "sự chấp thuận"

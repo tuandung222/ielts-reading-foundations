@@ -1,0 +1,32 @@
+# Vấn đề và giải pháp
+> Rất nhiều bài đọc đi theo một khuôn: nêu vấn đề, giải thích nguyên nhân, rồi kể các cách đã thử. Nhóm này gồm từ gọi tên khó khăn, từ cho biết tình hình nặng thêm hay nhẹ bớt, và từ nói về cách xử lý.
+crisis | n | khủng hoảng (số nhiều: crises) | The long drought caused a food *crisis* in the region. | emergency, disaster, time of great difficulty
+setback | n | bước lùi, trở ngại làm chậm tiến độ | The fire was a serious *setback* for the building project. | difficulty, problem, blow
+burden | n | gánh nặng | High rents are a heavy *burden* on young families. | load, weight, strain
+lack | n, v | sự thiếu; thiếu, không có | Many villages *lack* clean drinking water. | be without, have no; shortage, absence
+shortcoming | n | thiếu sót, điểm yếu | The main *shortcoming* of the plan is its high cost. | weakness, fault, drawback
+limitation | n | mặt hạn chế, giới hạn | One *limitation* of the study is that it included only men. | weakness, restriction, limit
+constraint | n | điều ràng buộc, hạn chế (về tiền, thời gian) | Because of time *constraints*, only two tests were carried out. | limit, restriction, limitation
+arise | v | nảy sinh, xuất hiện | Problems *arise* when too many people use the same road. | appear, occur, come up
+pose | v | gây ra, đặt ra (mối nguy, vấn đề) | Plastic waste *poses* a serious threat to sea birds. | present, create, be
+confront | v | đối mặt với, đứng trước (khó khăn) | The new mayor was *confronted* with a housing shortage. | face, be faced with
+disrupt | v | làm gián đoạn, làm rối loạn | Heavy snow *disrupted* train services for three days. | interrupt, disturb, upset
+undermine | v | làm suy yếu dần | Repeated delays *undermined* public trust in the project. | weaken, damage, reduce
+worsen | v | trở nên tệ hơn; làm tệ hơn | Air quality *worsened* as the number of cars grew. | get worse, deteriorate, decline
+exacerbate | v | làm (vấn đề đã có) trầm trọng thêm | Cutting down trees *exacerbated* the flooding. | make worse, worsen, intensify
+urgent | adj | cấp bách, cần làm ngay | There is an *urgent* need for more doctors in rural areas. | pressing, immediate, critical
+underlying | adj | nằm bên dưới, là gốc rễ (nguyên nhân) | The *underlying* cause of the accidents was poor training. | basic, root, real
+resolve | v | giải quyết dứt điểm | The two sides met to *resolve* the dispute over water. | settle, solve, sort out
+remedy | n, v | cách khắc phục, phương thuốc; khắc phục | There is no simple *remedy* for traffic problems in old cities. | solution, cure, answer; fix
+alleviate | v | làm dịu, làm nhẹ bớt | Extra buses were provided to *alleviate* the problem of crowded trains. | ease, relieve, reduce
+ease | v | làm dịu, giảm bớt; dịu đi | The new road has *eased* the pressure on the town centre. | reduce, relieve, lessen
+minimise | v | giảm xuống mức thấp nhất | Workers wear masks to *minimise* the risk of infection. | reduce as far as possible, keep to a minimum
+combat | v | chống lại, tìm cách đẩy lùi | The city planted trees to *combat* air pollution. | fight, tackle, act against
+curb | v | kiềm chế, hạn chế | The government raised the tax on cigarettes to *curb* smoking. | limit, control, hold back
+implement | v | thực hiện, đưa vào áp dụng | The plan was approved in 2010 but never *implemented*. | carry out, put into practice, apply
+initiative | n | sáng kiến, chương trình mới (để giải quyết vấn đề) | A local *initiative* helps older people learn to use computers. | scheme, programme, project
+scheme | n | chương trình, kế hoạch chính thức | Under the new *scheme*, families can borrow bicycles for free. | programme, plan, project
+intervention | n | sự can thiệp | Without government *intervention*, the factory would have closed. | action, involvement, stepping in
+feasible | adj | khả thi, làm được | Building a tunnel under the sea was not *feasible* at the time. | possible, practical, workable
+viable | adj | khả thi, có thể đứng vững lâu dài (nhất là về tiền) | Solar power is now a *viable* alternative to coal. | workable, practical, realistic
+compromise | n, v | thỏa hiệp, giải pháp mỗi bên nhường một ít; làm tổn hại | After long talks, the two groups reached a *compromise*. | agreement, middle way, deal

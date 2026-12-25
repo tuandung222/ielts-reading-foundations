@@ -1,0 +1,84 @@
+title: Tinned food and the missing opener
+minutes: 8
+paras:
+  - |
+    In the 1790s, it is said, the French government offered a prize to anyone who could find a reliable way of keeping food fresh for its soldiers and sailors. In 1810 the money went to Nicolas Appert, a Paris cook. He showed that food sealed in glass bottles and then heated in boiling water would stay good for months. Appert could not say why his method worked, since nobody then knew that heat kills the tiny living things which make food go bad.
+  - |
+    Glass, however, was heavy and easily broken. That same year a British merchant, Peter Durand, was granted a patent for a container made of iron covered with a thin layer of tin. Durand did not go into the food business himself. He sold the patent to two men, who opened a factory in London and were soon supplying the navy with tinned meat.
+  - |
+    The early cans were strong but far from convenient. Each was made by hand from thick metal, and some weighed more than the food inside. Even a skilled worker could finish only a few in an hour, so tinned food was expensive and bought mainly by armies and explorers. Nor was there any special tool for getting at the contents. The instructions on one tin advised the user to cut round the top with a chisel and hammer.
+  - |
+    Almost fifty years passed before anyone solved the problem. By then cans were being made of thinner metal, and in the 1850s the first can openers were patented. These were simple blades that were pushed into the lid and forced around it, and they left a dangerously sharp edge. In 1870 an American, William Lyman, patented an opener with a wheel that rolled around the top of the can, the ancestor of the modern kind.
+vi:
+  - "Người ta kể rằng trong thập niên 1790, chính phủ Pháp treo giải cho ai tìm ra một cách đáng tin cậy để giữ thức ăn tươi cho binh lính và thủy thủ của nước này. Năm 1810, số tiền thưởng về tay Nicolas Appert, một đầu bếp ở Paris. Ông cho thấy thức ăn đậy kín trong chai thủy tinh rồi đun trong nước sôi sẽ giữ được nhiều tháng. Appert không nói được vì sao cách của mình có hiệu quả, vì khi đó chưa ai biết rằng nhiệt giết chết những sinh vật nhỏ xíu làm thức ăn bị hỏng."
+  - "Tuy nhiên, thủy tinh nặng và dễ vỡ. Cũng trong năm đó, một thương gia người Anh là Peter Durand được cấp bằng sáng chế cho một loại hộp đựng làm bằng sắt phủ một lớp thiếc mỏng. Durand không tự mình bước vào ngành thực phẩm. Ông bán bằng sáng chế cho hai người, hai người này mở một nhà máy ở London và chẳng bao lâu đã cung cấp thịt hộp cho hải quân."
+  - "Những chiếc hộp đầu tiên chắc chắn nhưng còn lâu mới tiện dụng. Mỗi chiếc được làm bằng tay từ kim loại dày, có chiếc nặng hơn cả phần thức ăn bên trong. Ngay cả thợ lành nghề cũng chỉ làm xong vài chiếc mỗi giờ, vì vậy đồ hộp đắt và chủ yếu do quân đội và các nhà thám hiểm mua. Cũng chưa có dụng cụ riêng nào để lấy thứ đựng bên trong ra. Lời hướng dẫn trên một chiếc hộp khuyên người dùng cắt vòng quanh mặt trên bằng đục và búa."
+  - "Gần năm mươi năm trôi qua mới có người giải được bài toán này. Lúc ấy hộp đã được làm bằng kim loại mỏng hơn, và trong thập niên 1850 những chiếc đồ khui hộp đầu tiên được cấp bằng sáng chế. Đó là những lưỡi dao đơn giản, được ấn thủng nắp rồi dùng sức đẩy đi một vòng, và chúng để lại một mép sắc tới mức nguy hiểm. Năm 1870, một người Mỹ là William Lyman đăng ký sáng chế một đồ khui có bánh xe lăn quanh mặt trên của hộp, tiền thân của loại ngày nay."
+groups:
+  - type: mc
+    items:
+      - q: "What does the writer say about Appert's method of keeping food?"
+        o:
+          - "It was first tried out on French sailors."
+          - "It was based on a scientific discovery about heat."
+          - "Its inventor was unable to explain its success."
+          - "It kept food fresh for only a few weeks."
+        a: "C"
+        ev: "Appert could not say why his method worked"
+        why: "Could not say why nghĩa là không giải thích được. B trái với bài: thời đó chưa ai biết nhiệt diệt các sinh vật làm hỏng thức ăn. D cũng trái với bài: thức ăn giữ được nhiều tháng (for months). A mượn chữ sailors ở câu đầu, nhưng bài không nói cách này được thử trên ai."
+        pp: [["unable to explain", "could not say why"], ["its success", "his method worked"]]
+      - q: "What are we told about Peter Durand?"
+        o:
+          - "He improved a container first designed by Appert."
+          - "He left the production of tinned food to other people."
+          - "He set up a canning factory in London."
+          - "He worked for the British navy."
+        a: "B"
+        ev: "Durand did not go into the food business himself"
+        why: "Durand không tự làm đồ hộp mà bán bằng sáng chế cho người khác. C và D là ghép nhầm: người mở nhà máy ở London là hai người mua bằng sáng chế, còn hải quân chỉ là khách mua hàng của họ. A không có trong bài: Appert dùng chai thủy tinh, và bài không nói Durand sửa lại thứ gì của Appert."
+        pp: [["left the production to other people", "did not go into the food business himself ... sold the patent"]]
+      - q: "According to the writer, tinned food was costly at first because"
+        o:
+          - "its main buyers were armies and explorers."
+          - "the metal used for cans was hard to obtain."
+          - "the food had to be cooked for several months."
+          - "each can took a long time to produce."
+        a: "D"
+        ev: "Even a skilled worker could finish only a few in an hour, so tinned food was expensive"
+        why: "Chữ so nối nguyên nhân với kết quả: thợ giỏi mỗi giờ cũng chỉ làm xong vài hộp, vì vậy đồ hộp đắt. A có trong bài nhưng là kết quả của giá cao, không phải nguyên nhân. B không có trong bài. C ghép chữ months ở đoạn 1 vào một việc bài không hề nói."
+        pp: [["costly", "expensive"], ["took a long time to produce", "could finish only a few in an hour"]]
+      - q: "The writer mentions the instructions on one tin in order to show that"
+        o:
+          - "no tool had yet been made for the purpose of opening cans."
+          - "early cans were dangerous to handle."
+          - "manufacturers gave their customers very little information."
+          - "tinned food was sold only to soldiers."
+        a: "A"
+        ev: "Nor was there any special tool for getting at the contents"
+        why: "Câu hỏi về mục đích thì đọc câu ngay trước ví dụ. Câu đó nói chưa có dụng cụ riêng để mở hộp, và lời hướng dẫn dùng đục với búa minh họa cho ý ấy. B mượn ý về mép sắc ở đoạn 4, vốn là chuyện của đồ khui đời đầu. D quá mức: người mua chủ yếu (mainly) là quân đội và nhà thám hiểm, không phải chỉ có lính."
+        pp: [["no tool made for the purpose", "Nor was there any special tool"], ["opening cans", "getting at the contents"]]
+      - q: "What does the writer say about the can openers of the 1850s?"
+        o:
+          - "They were designed by William Lyman."
+          - "They cut the lid by means of a rolling wheel."
+          - "They left the can with an edge that could cut the user."
+          - "They were sold together with the cans."
+        a: "C"
+        ev: "they left a dangerously sharp edge"
+        why: "A dangerously sharp edge là mép sắc tới mức nguy hiểm, tức là có thể làm đứt tay. A và B là ghép nhầm: bánh xe lăn là sáng chế của Lyman năm 1870, ra đời sau các đồ khui đầu tiên. D không có trong bài."
+        pp: [["an edge that could cut the user", "a dangerously sharp edge"]]
+gloss:
+  reliable: "đáng tin cậy"
+  sealed: "được đậy kín"
+  merchant: "thương gia"
+  patent: "bằng sáng chế"
+  layer: "lớp"
+  supplying: "cung cấp"
+  convenient: "tiện dụng"
+  skilled: "lành nghề"
+  explorers: "nhà thám hiểm"
+  contents: "thứ đựng bên trong"
+  chisel: "cái đục"
+  blades: "lưỡi dao"
+  lid: "nắp"
+  ancestor: "tổ tiên, tiền thân"

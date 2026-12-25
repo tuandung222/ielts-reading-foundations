@@ -501,14 +501,20 @@
     return { node, items, next: no };
   }
 
-  const limitOf = (l) => (/THREE/.test(l) ? 3 : /TWO/.test(l) ? 2 : 1) + (/NUMBER/.test(l) ? 1 : 0);
+  /* "AND/OR A NUMBER" chỉ cho thêm một chỗ khi câu trả lời thật sự có con số */
+  const NUMBER = /\d|^(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|\w+teen|(twen|thir|for|fif|six|seven|eigh|nine)ty(-\w+)?|hundred|thousand|million|billion)$/i;
+  const tooLong = (text, limit) => {
+    const words = text.split(/\s+/).filter(Boolean);
+    const max = /THREE/.test(limit) ? 3 : /TWO/.test(limit) ? 2 : 1;
+    return words.length > max + (/NUMBER/.test(limit) && words.some((w) => NUMBER.test(w)) ? 1 : 0);
+  };
   function judge(q) {
     const got = q.get().trim();
     if (q.type === "mc2") return { got, ok: q.any.includes(got), want: q.any.join(", ") };
     if (Array.isArray(q.it.a)) {
       const n = norm(got);
       const ok = n !== "" && q.it.a.some((a) => norm(String(a)) === n);
-      const over = got && got.split(/\s+/).length > limitOf(q.group.limit);
+      const over = tooLong(got, q.group.limit);
       return { got, ok: ok && !over, over, want: [...new Set(q.it.a.map((a) => String(a)))].join(" / ") };
     }
     return { got, ok: got === String(q.it.a), want: String(q.it.a) };
@@ -634,7 +640,7 @@
     };
     const ADVICE = {
       "Không biết từ": "Lưu các từ đó khi chữa bài, rồi ôn ở trang Ôn từ mỗi ngày.",
-      "Hiểu sai câu dài": "Học lại bài Đọc câu dài và làm bài tập ở cuối bài.",
+      "Hiểu sai câu dài": "Học lại ba bài Câu dài trong phần Kỹ năng đọc và làm bài tập ở cuối mỗi bài.",
       "Tìm sai chỗ": "Trước khi tìm, đoán xem từ khóa có thể được viết lại thành gì. Xem trang Nhận ra ý được viết lại.",
       "Mắc bẫy": "Đọc trang Các kiểu bẫy rồi tìm xem mình hay vướng kiểu nào nhất.",
       "Sai chính tả, số từ": "Chép lại từ trong bài từng chữ, kiểm tra số ít, số nhiều và giới hạn từ.",

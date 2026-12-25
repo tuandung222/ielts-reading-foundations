@@ -7,6 +7,10 @@ paras:
     Shelf height matters too. The most profitable brands tend to be found at eye level, while cheaper versions of the same product are placed near the floor, where shoppers have to bend down to reach them. Breakfast cereals for children are an exception. They are frequently put on lower shelves because that is where children, rather than their parents, are looking.
   - |
     Some shoppers feel annoyed when they learn about these methods. Yet nobody is forced to buy anything, and the methods lose much of their power over a customer who arrives with a written list. The real lesson is not that shops are dishonest but that we make fewer free choices than we like to believe.
+vi:
+  - "Phần lớn siêu thị trông như được sắp xếp vì sự thuận tiện của khách hàng. Thực ra, vị trí của gần như mọi món hàng đều được chọn rất kỹ. Hàng thiết yếu như sữa và trứng thường được đặt ở cuối cửa hàng. Một phần là vì các phòng kho lạnh nằm ở đó, nhưng điều này cũng có nghĩa là bất kỳ ai cần một chai sữa đều phải đi ngang qua hàng trăm sản phẩm khác mới lấy được."
+  - "Độ cao của kệ cũng quan trọng. Những nhãn hàng sinh lời nhất thường nằm ngang tầm mắt, còn các phiên bản rẻ hơn của cùng sản phẩm được đặt gần sàn, nơi người mua phải cúi xuống mới với tới. Ngũ cốc ăn sáng cho trẻ em là một ngoại lệ. Chúng thường được xếp ở các kệ thấp vì đó là nơi trẻ em, chứ không phải bố mẹ các em, đang nhìn vào."
+  - "Một số người mua thấy bực mình khi biết về những cách làm này. Thế nhưng không ai bị ép mua thứ gì, và các cách này mất đi phần lớn sức mạnh trước một khách hàng mang theo danh sách viết sẵn. Bài học thật sự không phải là cửa hàng không trung thực, mà là con người đưa ra ít lựa chọn tự do hơn mình vẫn muốn tin."
 groups:
   - type: mc
     items:

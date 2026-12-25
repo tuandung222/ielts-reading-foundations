@@ -1,0 +1,72 @@
+title: The stones that travelled
+minutes: 9
+paras:
+  - |
+    Stonehenge, the ring of standing stones on a plain in southern England, was built in stages, and its main circle is about 4,500 years old. Visitors usually notice only the huge blocks known as sarsens, which weigh around twenty-five tonnes each and were dragged from about twenty-five kilometres away. Among them, however, stand a number of smaller stones of a different rock. These bluestones weigh between two and five tonnes, and their story is stranger.
+  - |
+    In 1923 the geologist Herbert Thomas compared the bluestones with rocks from other parts of Britain. He found that they matched rocks in the Preseli Hills of west Wales, more than two hundred kilometres away. Archaeologists have since gone further. On two hillsides there, they have identified the very places from which pillars of stone were removed, together with stone tools that the workers left behind.
+  - |
+    How did the stones cover such a distance? For a long time, some scientists argued that people had not moved them at all. In their view, a river of ice had carried the rocks east during an ice age and dropped them near the site. Most archaeologists no longer accept this. If ice had done the work, similar pieces of Welsh rock should lie scattered across the surrounding countryside, and they do not.
+  - |
+    Attempts to copy the journey have had mixed results. In 2000 volunteers set out to take a single bluestone from Wales to Stonehenge by land and sea. The stone slipped from its raft and sank near the Welsh coast. A land route looks more promising. In a later experiment, a stone of about one tonne was tied to a wooden sledge that ran over a track of logs, and ten people were enough to pull it along.
+  - |
+    None of this explains why the builders took so much trouble when good stone lay much nearer. They left no writing. One suggestion is that the Welsh rocks were believed to cure illness. Another is that they stood for the ancestors of families who had moved east and wished to bring their past with them. Neither idea can be proved, and the true reason may never be known.
+vi:
+  - "Stonehenge, vòng đá dựng đứng trên một đồng bằng ở miền nam nước Anh, được xây theo từng giai đoạn, và vòng tròn chính của nó có tuổi khoảng 4.500 năm. Khách tham quan thường chỉ để ý tới những khối đá khổng lồ gọi là sarsen, mỗi khối nặng chừng hai mươi lăm tấn và được kéo về từ nơi cách đó khoảng hai mươi lăm kilômét. Thế nhưng xen giữa chúng còn có một số tảng đá nhỏ hơn, thuộc một loại đá khác. Những tảng đá xanh này nặng từ hai tới năm tấn, và câu chuyện của chúng lạ hơn."
+  - "Năm 1923, nhà địa chất Herbert Thomas đem đá xanh so với đá ở những vùng khác của nước Anh. Ông thấy chúng trùng khớp với đá ở dãy đồi Preseli miền tây xứ Wales, cách đó hơn hai trăm kilômét. Từ đó tới nay các nhà khảo cổ còn đi xa hơn. Trên hai sườn đồi ở đó, họ đã xác định được đúng những chỗ mà các cột đá bị lấy đi, cùng với những dụng cụ bằng đá mà người thợ để lại."
+  - "Những tảng đá đã vượt quãng đường xa như vậy bằng cách nào? Trong một thời gian dài, một số nhà khoa học cho rằng con người không hề di chuyển chúng. Theo họ, một dòng sông băng đã mang đá về phía đông trong một kỷ băng hà rồi thả xuống gần địa điểm này. Phần lớn các nhà khảo cổ giờ không còn chấp nhận ý đó. Nếu băng đã làm việc này thì những mảnh đá xứ Wales tương tự phải nằm rải rác khắp vùng quê xung quanh, mà thực tế thì không."
+  - "Những lần thử lặp lại chuyến đi cho kết quả không đồng đều. Năm 2000, một nhóm tình nguyện viên bắt tay vào đưa một tảng đá xanh từ xứ Wales tới Stonehenge bằng đường bộ và đường biển. Tảng đá trượt khỏi bè và chìm gần bờ biển xứ Wales. Đường bộ có vẻ khả quan hơn. Trong một thí nghiệm về sau, một tảng đá nặng khoảng một tấn được buộc vào một chiếc xe trượt bằng gỗ chạy trên một đường lót gỗ tròn, và mười người là đủ để kéo nó đi."
+  - "Tất cả những điều này vẫn không giải thích được vì sao những người xây lại bỏ nhiều công sức tới vậy trong khi đá tốt nằm gần hơn nhiều. Họ không để lại chữ viết nào. Có ý kiến cho rằng người xưa tin đá xứ Wales chữa được bệnh. Ý kiến khác cho rằng chúng tượng trưng cho tổ tiên của những gia đình đã dời về phía đông và muốn mang quá khứ theo cùng. Không ý nào chứng minh được, và lý do thật có thể sẽ không bao giờ được biết."
+groups:
+  - type: heading
+    options:
+      - "A natural explanation that has lost support"
+      - "A successful journey by sea"
+      - "Two kinds of stone in one monument"
+      - "An unanswered question about motive"
+      - "The builders' own account of their work"
+      - "Tracing the smaller stones to a distant source"
+      - "Modern attempts to repeat an ancient journey"
+      - "Why tourists prefer the larger stones"
+    items:
+      - q: "Paragraph A"
+        a: iii
+        ev: "Among them, however, stand a number of smaller stones of a different rock"
+        why: "Cả đoạn giới thiệu hai loại đá: sarsen to và đá xanh nhỏ hơn. Tiêu đề viii chỉ bám vào một chi tiết là khách chỉ để ý tới đá to, và bài không hề giải thích vì sao."
+        pp: [["two kinds of stone", "sarsens ... bluestones"], ["one monument", "Stonehenge"]]
+      - q: "Paragraph B"
+        a: vi
+        ev: "He found that they matched rocks in the Preseli Hills of west Wales"
+        why: "Mọi câu trong đoạn đều phục vụ một việc: tìm ra đá xanh đến từ đâu, từ vùng đồi cho tới đúng chỗ lấy đá. Distant là hơn hai trăm kilômét."
+        pp: [["tracing ... to a source", "matched rocks in the Preseli Hills"], ["distant", "more than two hundred kilometres"], ["the smaller stones", "the bluestones"]]
+      - q: "Paragraph C"
+        a: i
+        ev: "Most archaeologists no longer accept this"
+        why: "Lời giải thích dựa vào tự nhiên là băng mang đá đi. Nửa sau đoạn cho biết ý này không còn được chấp nhận và nêu lý do. Ý chính nằm ở giữa đoạn, không ở câu đầu."
+        pp: [["a natural explanation", "a river of ice had carried the rocks"], ["has lost support", "no longer accept this"]]
+      - q: "Paragraph D"
+        a: vii
+        ev: "Attempts to copy the journey have had mixed results"
+        why: "Đoạn kể hai lần thử: một lần năm 2000 và một thí nghiệm về sau. Tiêu đề ii dùng lại chữ sea của đoạn nhưng nói ngược: tảng đá chìm, chuyến đi biển thất bại."
+        pp: [["repeat", "copy"], ["attempts", "Attempts ... a later experiment"]]
+      - q: "Paragraph E"
+        a: iv
+        ev: "the true reason may never be known"
+        why: "Motive là lý do khiến người ta làm một việc. Đoạn nêu hai phỏng đoán rồi kết rằng có thể không bao giờ biết. Tiêu đề v trái với câu They left no writing."
+        pp: [["motive", "why the builders took so much trouble"], ["an unanswered question", "the true reason may never be known"]]
+gloss:
+  standing stones: "những tảng đá dựng đứng"
+  plain: "đồng bằng"
+  in stages: "theo từng giai đoạn"
+  dragged: "bị kéo lê"
+  geologist: "nhà địa chất"
+  matched: "trùng khớp với"
+  pillars: "cột (đá)"
+  ice age: "kỷ băng hà"
+  scattered: "nằm rải rác"
+  mixed results: "kết quả không đồng đều, có được có hỏng"
+  raft: "bè"
+  sledge: "xe trượt không bánh"
+  logs: "khúc gỗ tròn"
+  took so much trouble: "bỏ nhiều công sức như vậy"
+  ancestors: "tổ tiên"

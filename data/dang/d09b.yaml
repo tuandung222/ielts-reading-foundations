@@ -1,0 +1,95 @@
+title: From tree to tyre
+minutes: 10
+paras:
+  - |
+    Rubber begins as latex, a white liquid that runs from the bark of certain tropical trees when it is cut. The most important of these trees is native to the Amazon rainforest. Long before Europeans arrived, the peoples of Central and South America were shaping latex into balls for their games and spreading it on cloth to keep out the rain.
+  - |
+    In Europe the material was at first little more than a curiosity. In 1770 the English scientist Joseph Priestley noticed that a piece of it would rub out pencil marks, and this is how rubber got its English name. About fifty years later a Scottish chemist, Charles Macintosh, placed a thin layer of rubber between two sheets of cloth and so produced the first modern raincoats.
+  - |
+    Early rubber goods had a serious weakness. In summer they turned soft and sticky, and in winter they became hard and cracked. The answer was found in 1839 by an American, Charles Goodyear, who discovered that rubber heated together with sulphur stayed firm and elastic in any weather. The discovery, it is said, was an accident: some of his mixture fell onto a hot stove. Goodyear earned little from it and died deeply in debt.
+  - |
+    For years, most rubber came from wild trees, above all those of Brazil. In 1876 an Englishman, Henry Wickham, shipped thousands of seeds to London, and the young plants raised from them were sent on to Asia. When air-filled tyres arrived, first for bicycles and then for cars, they created a demand that wild trees could not meet. By the 1920s the plantations of South-East Asia were producing far more rubber than the Amazon, and the region still supplies most of the world's natural rubber.
+  - |
+    The method of collection has changed little. Before dawn, when the latex flows most freely, a worker removes a thin strip of bark, cutting in a sloping line around half of the trunk. The liquid runs down the cut and drips into a cup fixed below it. Acid is later added to make the latex solid, and the soft mass is squeezed between rollers into sheets, which are hung up to dry.
+vi:
+  - "Cao su khởi đầu là mủ (latex), một chất lỏng màu trắng chảy ra từ vỏ của một số loài cây nhiệt đới khi vỏ bị rạch. Loài quan trọng nhất trong số đó có gốc ở rừng mưa Amazon. Từ rất lâu trước khi người châu Âu tới, các dân tộc ở Trung và Nam Mỹ đã nặn mủ thành những quả bóng để chơi và phết mủ lên vải để chống mưa."
+  - "Ở châu Âu, lúc đầu chất liệu này chỉ là một thứ lạ mắt. Năm 1770 nhà khoa học người Anh Joseph Priestley nhận thấy một mẩu của nó có thể tẩy vết bút chì, và tên tiếng Anh của cao su (rubber, từ rub là chà xát) ra đời từ đó. Khoảng năm mươi năm sau, một nhà hóa học người Scotland là Charles Macintosh đặt một lớp cao su mỏng vào giữa hai lớp vải và nhờ vậy làm ra những chiếc áo mưa hiện đại đầu tiên."
+  - "Đồ cao su thời đầu có một nhược điểm lớn. Mùa hè chúng mềm ra và dính, mùa đông chúng cứng lại và nứt. Lời giải được một người Mỹ là Charles Goodyear tìm ra năm 1839: ông phát hiện rằng cao su được nung cùng lưu huỳnh thì giữ được độ chắc và đàn hồi trong mọi thời tiết. Người ta kể rằng phát hiện này là tình cờ: một ít hỗn hợp của ông rơi lên một cái bếp lò đang nóng. Goodyear kiếm được rất ít từ phát hiện đó và qua đời trong cảnh nợ nần chồng chất."
+  - "Suốt nhiều năm, phần lớn cao su lấy từ những cây mọc hoang, nhất là ở Brazil. Năm 1876 một người Anh là Henry Wickham chở hàng nghìn hạt giống về London, và những cây non ươm từ các hạt đó được gửi tiếp sang châu Á. Khi lốp bơm hơi ra đời, lúc đầu cho xe đạp rồi tới ô tô, nó tạo ra một nhu cầu mà cây mọc hoang không đáp ứng nổi. Tới thập niên 1920, các đồn điền ở Đông Nam Á đã cho nhiều cao su hơn hẳn vùng Amazon, và tới nay vùng này vẫn cung cấp phần lớn cao su thiên nhiên của thế giới."
+  - "Cách thu mủ hầu như không đổi. Trước lúc rạng sáng, khi mủ chảy dễ nhất, người thợ bóc đi một dải vỏ mỏng, rạch theo một đường dốc quanh nửa thân cây. Chất lỏng chảy dọc theo vết rạch rồi nhỏ giọt vào một cái chén gắn bên dưới. Sau đó người ta thêm axit để mủ đông lại, và khối mềm này được ép giữa các trục lăn thành từng tấm, rồi treo lên cho khô."
+groups:
+  - type: summary
+    form: notes
+    limit: ONE WORD ONLY
+    title: Rubber before the motor car
+    text: |
+      Early use in the Americas:
+      - latex was made into {} for games
+      - cloth was treated with it to keep people dry
+      Europe:
+      - 1770: Priestley found that it removed marks made with a {}
+      - Macintosh: rubber between layers of cloth, used for {}
+      Goodyear, 1839:
+      - rubber was heated with {}
+      - story: the discovery happened when the mixture landed on a {}
+      - he made little money and died in debt
+    items:
+      - a: [balls]
+        ev: "shaping latex into balls for their games"
+        why: "Was made into là shaping into. Dòng ghi chú kế bên đã nói tới cloth, nên chỗ trống này là công dụng còn lại. Giữ s ở cuối: balls."
+        pp: [["was made into", "shaping latex into"], ["to keep people dry", "to keep out the rain"]]
+      - a: [pencil]
+        ev: "would rub out pencil marks"
+        why: "Removed là rub out. Bài viết pencil marks, ghi chú đảo lại thành marks made with a pencil. Sau a cần danh từ số ít, và marks đã có sẵn trong ghi chú."
+        pp: [["removed", "rub out"]]
+      - a: [raincoats]
+        ev: "so produced the first modern raincoats"
+        why: "Used for hỏi sản phẩm làm ra. Cloth và rubber là nguyên liệu, đã có sẵn trong ghi chú. Bài viết số nhiều raincoats, ghi raincoat là sai."
+        pp: [["between layers of cloth", "between two sheets of cloth"]]
+      - a: [sulphur]
+        ev: "rubber heated together with sulphur stayed firm and elastic"
+        why: "Chỗ trống đứng sau heated with nên cần tên một chất. Từ này lạ nhưng không cần hiểu, chỉ cần chép đúng từng chữ cái."
+        pp: [["heated with", "heated together with"]]
+      - a: [stove]
+        ev: "some of his mixture fell onto a hot stove"
+        why: "Landed on là fell onto. Bài viết a hot stove, nhưng đề chỉ cho một từ và trước chỗ trống đã có a, nên bỏ hot, giữ danh từ stove."
+        pp: [["landed on", "fell onto"], ["story", "it is said"]]
+  - type: summary
+    form: summary
+    limit: ONE WORD ONLY
+    title: Collecting latex today
+    text: |
+      Workers begin before sunrise, because this is when the latex runs best. A narrow piece of {} is cut away from the tree in a sloping line. The latex flows down and is caught in a {}. Later, {} is used to turn the liquid into a solid. This is then pressed into {} and left to dry.
+    items:
+      - a: [bark]
+        ev: "a worker removes a thin strip of bark"
+        why: "A narrow piece of là a thin strip of. Strip chính là piece, đã có trong câu, nên từ cần điền là thứ bị cắt đi: bark. Trunk là thân cây, nơi vết rạch chạy quanh, không phải thứ bị bóc."
+        pp: [["a narrow piece of", "a thin strip of"], ["is cut away", "removes"], ["before sunrise", "Before dawn"]]
+      - a: [cup]
+        ev: "drips into a cup fixed below it"
+        why: "Is caught in là drips into. Sau a cần danh từ số ít chỉ vật hứng. Cut cũng là danh từ trong câu đó, nhưng mủ chảy dọc theo cut chứ không được hứng trong cut."
+        pp: [["flows down", "runs down"], ["is caught in", "drips into"]]
+      - a: [acid]
+        ev: "Acid is later added to make the latex solid"
+        why: "Turn the liquid into a solid là make the latex solid. Chỗ trống đứng trước is used nên cần một danh từ không đếm được hoặc số ít."
+        pp: [["is used", "is later added"], ["turn the liquid into a solid", "make the latex solid"]]
+      - a: [sheets]
+        ev: "squeezed between rollers into sheets"
+        why: "Pressed into là squeezed into. Rollers là dụng cụ ép (between rollers), sheets mới là thứ được tạo thành (into sheets). Hai giới từ between và into phân biệt hai từ này."
+        pp: [["pressed", "squeezed"], ["left to dry", "hung up to dry"]]
+gloss:
+  latex: "mủ cao su"
+  bark: "vỏ cây"
+  native to: "có gốc ở"
+  curiosity: "vật lạ mắt"
+  rub out: "tẩy, xóa"
+  sulphur: "lưu huỳnh"
+  elastic: "đàn hồi"
+  stove: "bếp lò"
+  in debt: "mắc nợ"
+  demand: "nhu cầu"
+  plantations: "đồn điền"
+  dawn: "rạng sáng"
+  strip: "dải dài và hẹp"
+  trunk: "thân cây"
+  rollers: "trục lăn"

@@ -1,0 +1,32 @@
+# Não bộ, trí nhớ, giấc ngủ
+> Cách não ghi nhớ, vì sao phải ngủ và vì sao hay quên là đề tài quen của bài đọc khoa học. Nhóm này nối tiếp nhóm tâm lý, đi sâu vào bộ não, trí nhớ và giấc ngủ.
+neuron | n | tế bào thần kinh, nơ-ron | The human brain contains billions of *neurons*. | nerve cell, brain cell
+hemisphere | n | bán cầu (não, Trái Đất) | In most people, language is controlled by the left *hemisphere*. | half of the brain, half of the Earth
+scan | n, v | ảnh chụp (não, cơ thể); chụp, quét, đọc quét | Brain *scans* show which areas are active during sleep. | image; examine, look over quickly
+sense | n, v | giác quan, cảm giác; cảm nhận | Dogs have a much better *sense* of smell than humans. | ability to see, hear or smell; feel
+stimulus | n | tác nhân kích thích (số nhiều là stimuli) | The eye reacts at once to a *stimulus* such as bright light. | something that causes a reaction
+stimulate | v | kích thích; thúc đẩy | Bright colours and new sounds *stimulate* a baby's brain. | activate, excite, encourage
+reflex | n | phản xạ | Pulling your hand away from a hot surface is a *reflex*. | automatic reaction
+involuntary | adj | không chủ ý, tự động | The heartbeat is *involuntary*: we cannot stop it by choice. | automatic, not controlled
+coordinate | v | điều phối, phối hợp | The brain *coordinates* the movements of the arms and legs. | organise, make work together
+conscious | adj | tỉnh táo; có ý thức, biết rõ | The patient was *conscious* and able to answer questions. | awake; aware, deliberate
+unconscious | adj | bất tỉnh; vô thức | Many habits are *unconscious*: we do them without noticing. | not awake; automatic, not aware
+intuition | n | trực giác | With no time to think, the pilot trusted her *intuition*. | gut feeling, instinct
+reasoning | n | sự suy luận, lập luận | Solving the puzzle requires careful *reasoning*, not memory. | logical thinking, logic
+illusion | n | ảo giác, ảo ảnh; ảo tưởng | The two lines are equal, but an *illusion* makes one look longer. | false impression, trick of the eye
+attention span | n | khoảng thời gian tập trung được | Young children have a short *attention span* and need frequent breaks. | time someone can concentrate
+alert | adj, v | tỉnh táo, cảnh giác; báo động | Coffee helps night workers to stay *alert*. | wide awake, watchful; warn
+overload | n, v | sự quá tải; làm quá tải | Too many messages at once cause information *overload*. | too much to deal with; give too much to
+memorise | v | học thuộc, ghi nhớ | Actors must *memorise* hundreds of lines for each play. | learn by heart, commit to memory
+retrieve | v | lấy lại, gọi lại (thông tin, ký ức) | The brain stores many facts but cannot always *retrieve* them quickly. | recall, bring back, get back
+remind | v | nhắc, gợi nhớ | The song *reminded* her of her childhood. | make someone remember, bring to mind
+vivid | adj | sống động, rõ nét | He still has *vivid* memories of his first day at school. | clear, detailed, lifelike
+vague | adj | mơ hồ, lờ mờ | She has only a *vague* memory of the accident. | unclear, faint, not exact
+fade | v | phai mờ, nhạt dần | Memories of early childhood *fade* as people grow older. | weaken, slowly disappear
+impair | v | làm suy giảm | Too much alcohol *impairs* a driver's ability to react. | damage, weaken, reduce
+dementia | n | chứng sa sút trí tuệ | *Dementia* mainly affects people over the age of sixty-five. | serious loss of memory and thinking ability
+fatigue | n | sự mệt mỏi (kéo dài) | Driver *fatigue* is a common cause of road accidents. | tiredness, exhaustion
+deprive | v | lấy đi, làm cho thiếu (deprive someone of something) | Night work *deprives* many nurses of sleep. | take away from, leave without
+insomnia | n | chứng mất ngủ | People with *insomnia* lie awake for hours each night. | inability to sleep, sleeplessness
+nap | n, v | giấc ngủ ngắn; chợp mắt | A short *nap* after lunch can improve attention in the afternoon. | short sleep, doze
+rhythm | n | nhịp, nhịp điệu; chu kỳ đều đặn | Daylight helps to set the body's daily *rhythm* of sleeping and waking. | regular pattern, beat, cycle

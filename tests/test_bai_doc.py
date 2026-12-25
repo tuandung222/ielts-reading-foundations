@@ -1,20 +1,22 @@
-"""Bài đọc, bài tập theo dạng và hai đề: đáp án phải kiểm chứng được trong bài."""
+"""Bài đọc, bài tập theo dạng và các đề: đáp án phải kiểm chứng được trong bài."""
 
 import re
 from collections import Counter
 
 import pytest
 
-from scripts.build import read_exercises
+from scripts.build import DOCS, read_exercises
 
 EX = read_exercises()
 ROMAN = ["i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x", "xi", "xii"]
-TESTS = {"de-1": ["de-1a", "de-1b", "de-1c"], "de-2": ["de-2a", "de-2b", "de-2c"]}
+TESTS = {f"de-{n}": [f"de-{n}{c}" for c in "abc"] for n in (1, 2, 3, 4)}
 LIMITS = {
     "ONE WORD ONLY": (1, False),
     "ONE WORD AND/OR A NUMBER": (1, True),
     "NO MORE THAN TWO WORDS": (2, False),
     "NO MORE THAN TWO WORDS AND/OR A NUMBER": (2, True),
+    "NO MORE THAN THREE WORDS": (3, False),
+    "NO MORE THAN THREE WORDS AND/OR A NUMBER": (3, True),
 }
 TEXT = {"sentence", "summary", "short", "diagram"}
 
@@ -91,15 +93,21 @@ def test_nhom_cau_hoi(name):
             assert len({i["a"] for i in g["items"]}) == n
 
 
-@pytest.mark.parametrize(
-    "name", [n for n in EX if not n.startswith("d0") and not n.startswith("d1")]
-)
+@pytest.mark.parametrize("name", EX)
 def test_ban_dich_du_doan(name):
     d = EX[name]
-    if "vi" in d:
-        assert len(d["vi"]) == len(d["paras"])
+    assert len(d["vi"]) == len(d["paras"])
     for w in d.get("gloss") or {}:
         assert w.lower() in " ".join(d["paras"]).lower(), w
+
+
+@pytest.mark.parametrize("name", EX)
+def test_so_do_co_hinh(name):
+    for g in EX[name]["groups"]:
+        if g["type"] == "diagram":
+            assert (DOCS / f"assets/hinh/{g['svg']}.svg").exists(), g["svg"]
+        if g["type"] == "summary":
+            assert g.get("form") in {"notes", "table", "flow", "summary"}, name
 
 
 @pytest.mark.parametrize("test", TESTS)

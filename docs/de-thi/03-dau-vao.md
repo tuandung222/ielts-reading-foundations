@@ -2,7 +2,7 @@
 
 ## Vốn từ
 
-Bài kiểm tra lấy ngẫu nhiên 42 từ trong 780 từ của repo, 14 từ mỗi bậc.
+Bài kiểm tra lấy ngẫu nhiên 42 từ trong 1.200 từ và cụm từ của repo, 14 từ mỗi bậc.
 
 <div data-von-tu></div>
 
@@ -28,6 +28,6 @@ Cách này mất thêm 20 phút nhưng cho biết chính xác nên học gì.
 | Kết quả | Nghĩa là |
 |---|---|
 | Lần hai tăng nhiều | Vướng ở từ vựng và tốc độ. Dồn sức cho phần từ vựng |
-| Lần hai gần như không tăng | Biết từ rồi vẫn sai, tức là vướng ở câu dài hoặc cách hiểu câu hỏi. Học [Đọc câu dài](../cau-dai.md) và [các kiểu bẫy](../chien-thuat/02-bay.md) trước |
+| Lần hai gần như không tăng | Biết từ rồi vẫn sai, tức là vướng ở câu dài hoặc cách hiểu câu hỏi. Học ba bài câu dài, bắt đầu từ [Tìm khung câu](../ky-nang/09-cau-dai-1.md), và [các kiểu bẫy](../chien-thuat/02-bay.md) trước |
 
 [Bài tiếp theo: Cách học từ](../tu-vung/index.md){ .md-button .md-button--primary }

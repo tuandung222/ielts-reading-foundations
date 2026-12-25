@@ -1,0 +1,65 @@
+title: "Lines in the sand: the story of the barcode"
+minutes: 8
+paras:
+  - |
+    In 1948 Bernard Silver, a student at a college in Philadelphia, happened to hear the head of a local food chain asking a senior member of the college for help. The businessman wanted a way of recording automatically what each customer bought at the checkout. The college was not interested, but Silver mentioned the request to his friend Norman Woodland, and the two decided to work on it themselves.
+  - |
+    The idea came to Woodland some months later, while he was sitting on a beach in Florida. He had learnt Morse code as a boy, and he began drawing its dots and dashes in the sand. Then he pulled his fingers downwards, turning them into narrow and wide lines. Such lines, he realised, could carry information that a machine might read. The friends received a patent in 1952. One of its drawings showed the lines bent into circles, one inside another, so that the code could be read from any direction.
+  - |
+    The invention was ahead of its time. Reading the lines required a strong, narrow beam of light and a computer small enough to stand in a shop, and neither existed. The two men sold their patent for a modest sum, and it ran out in 1969 before a single shop had used it. Silver had died six years earlier, aged thirty-eight.
+  - |
+    By the early 1970s lasers and cheaper computers had changed that. American supermarket chains agreed on a single code, choosing a design of straight lines developed at IBM, where Woodland himself was then employed. Circles had been tested and rejected, because ink tended to spread during printing and made them hard to read. In June 1974, at a supermarket in Ohio, a packet of chewing gum became the first product to be sold using a barcode.
+vi:
+  - "Năm 1948, Bernard Silver, một sinh viên ở một trường đại học tại Philadelphia, tình cờ nghe được người đứng đầu một chuỗi cửa hàng thực phẩm trong vùng nhờ một người có chức vụ cao của trường giúp đỡ. Vị doanh nhân này muốn có một cách tự động ghi lại những thứ mỗi khách mua tại quầy tính tiền. Nhà trường không quan tâm, nhưng Silver kể lại lời đề nghị ấy với bạn mình là Norman Woodland, và hai người quyết định tự làm việc đó."
+  - "Vài tháng sau, ý tưởng đến với Woodland khi ông đang ngồi trên một bãi biển ở Florida. Hồi nhỏ ông đã học mã Morse, và ông bắt đầu vẽ các chấm và gạch của nó lên cát. Rồi ông kéo các ngón tay xuống phía dưới, biến chúng thành những vạch hẹp và vạch rộng. Ông nhận ra rằng những vạch như vậy có thể mang thông tin mà một cái máy đọc được. Hai người bạn được cấp bằng sáng chế năm 1952. Một hình vẽ trong đó cho thấy các vạch được uốn thành những vòng tròn lồng vào nhau, để mã có thể được đọc từ bất kỳ hướng nào."
+  - "Phát minh này đi trước thời đại. Muốn đọc các vạch cần một chùm sáng mạnh và hẹp cùng một máy tính đủ nhỏ để đặt trong cửa hàng, mà cả hai thứ đều chưa có. Hai ông bán bằng sáng chế với một khoản tiền khiêm tốn, và nó hết hạn năm 1969 khi chưa có lấy một cửa hàng nào dùng tới. Silver đã qua đời trước đó sáu năm, ở tuổi ba mươi tám."
+  - "Tới đầu thập niên 1970, tia laser và máy tính rẻ hơn đã làm điều đó thay đổi. Các chuỗi siêu thị Mỹ thống nhất dùng chung một loại mã, và chọn một thiết kế gồm các vạch thẳng được phát triển tại IBM, nơi chính Woodland đang làm việc lúc đó. Kiểu vòng tròn đã được thử và bị loại, vì mực thường loang ra khi in và làm chúng khó đọc. Tháng 6 năm 1974, tại một siêu thị ở bang Ohio, một gói kẹo cao su trở thành món hàng đầu tiên được bán nhờ mã vạch."
+groups:
+  - type: tfng
+    items:
+      - q: "A shop owner asked Silver to design a new system for his checkouts."
+        a: "FALSE"
+        ev: "happened to hear the head of a local food chain asking a senior member of the college for help"
+        why: "Người được nhờ là một người có chức vụ ở trường. Silver chỉ tình cờ nghe thấy (happened to hear), rồi hai người bạn tự quyết định làm (decided to work on it themselves). Câu hỏi giữ đúng các nhân vật nhưng đổi người được nhờ."
+        pp: [["a shop owner", "the head of a local food chain"]]
+      - q: "Woodland's knowledge of an existing code helped him to find a solution."
+        a: "TRUE"
+        ev: "He had learnt Morse code as a boy, and he began drawing its dots and dashes in the sand"
+        why: "An existing code là mã Morse, thứ ông đã học từ nhỏ. Từ chấm và gạch của mã này ông kéo thành vạch hẹp và vạch rộng."
+        pp: [["an existing code", "Morse code"], ["knowledge", "had learnt"], ["find a solution", "The idea came to Woodland"]]
+      - q: "Woodland travelled to Florida in order to work on the problem."
+        a: "NOT GIVEN"
+        ev: "while he was sitting on a beach in Florida"
+        why: "Chữ quyết định là in order to. Bài chỉ cho biết ý tưởng đến lúc ông đang ở Florida, không có chữ nào về lý do ông tới đó. Không chỉ được vào câu nào cho thấy ông tới vì việc khác, nên cũng không thể là FALSE."
+      - q: "The circular pattern in the patent could be read whichever way it was facing."
+        a: "TRUE"
+        ev: "so that the code could be read from any direction"
+        why: "Whichever way it was facing là cách nói khác của from any direction."
+        pp: [["circular pattern", "bent into circles"], ["whichever way it was facing", "from any direction"]]
+      - q: "Silver lived long enough to see barcodes being used in shops."
+        a: "FALSE"
+        ev: "it ran out in 1969 before a single shop had used it. Silver had died six years earlier"
+        why: "Phải ghép hai câu. Tới năm 1969 chưa cửa hàng nào dùng mã vạch, mà Silver mất trước mốc đó sáu năm. Ông không thể thấy mã vạch được dùng trong cửa hàng."
+        pp: [["lived long enough to see", "had died six years earlier"], ["being used in shops", "before a single shop had used it"]]
+      - q: "Woodland took part in designing the code that was developed at IBM."
+        a: "NOT GIVEN"
+        ev: "where Woodland himself was then employed"
+        why: "Bài chỉ nói lúc đó Woodland làm việc ở IBM. Làm cùng công ty chưa có nghĩa là tham gia thiết kế, và bài cũng không nói ông đứng ngoài. Đây là kiểu suy luận hợp lý mà bài không viết."
+      - q: "The circular design was given up because of a difficulty with printing."
+        a: "TRUE"
+        ev: "Circles had been tested and rejected, because ink tended to spread during printing and made them hard to read"
+        why: "Given up là rejected. Khó khăn khi in là mực loang làm vòng tròn khó đọc."
+        pp: [["given up", "rejected"], ["a difficulty with printing", "ink tended to spread during printing"]]
+gloss:
+  happened to hear: "tình cờ nghe được"
+  checkout: "quầy tính tiền"
+  dashes: "dấu gạch"
+  patent: "bằng sáng chế"
+  ahead of its time: "đi trước thời đại"
+  beam: "chùm (ánh sáng)"
+  modest sum: "khoản tiền khiêm tốn"
+  ran out: "hết hạn"
+  employed: "được thuê làm việc"
+  rejected: "bị loại bỏ"
+  tended to: "thường hay"
+  spread: "lan ra, loang ra"
